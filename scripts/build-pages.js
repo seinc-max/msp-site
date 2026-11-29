@@ -93,7 +93,8 @@ const LANDING = new Set([
   'speed-to-lead-for-property-managers.html',
   'appointment-reminders-for-property-managers.html',
 ]);
-const INFO = new Set(['about.html', 'terms.html', 'privacy.html']);
+// Ben t2120u 2026-11-29: free-tools.html is the Free Tools hub (calm info shell, no form, no call button in the body).
+const INFO = new Set(['about.html', 'terms.html', 'privacy.html', 'free-tools.html']);
 const PAGE = new Set([
   '404.html',
   'thank-you.html',
@@ -513,6 +514,23 @@ function aboutModel(html) {
   };
 }
 
+// Free Tools hub (Ben t2120u 2026-11-29): calm legal-head intro, then one card per tool.
+function freeToolsModel(html) {
+  const main = inner(html.slice(html.indexOf('<main')), 'main');
+  const title = must(main, /<h1>([\s\S]*?)<\/h1>/, 'free-tools title');
+  const lede = must(main, /<p class="about-intro-text">([\s\S]*?)<\/p>/, 'free-tools intro');
+  const list = main.match(/<ul class="tool-list">[\s\S]*?<\/ul>/);
+  if (!list) throw new Error('Missing free-tools tool list');
+  return {
+    kicker: '',
+    title,
+    lede,
+    body: infoArticle(list[0]),
+    plainLegal: true,
+    closingHtml: '', // one goal: pick a tool. No form, no call box.
+  };
+}
+
 function topLevelElements(html) {
   const out = [];
   let i = 0;
@@ -603,9 +621,9 @@ function buildOne(rel) {
   let beforeSticky = parts.beforeSticky;
   let bodyOpen = parts.bodyOpen;
   if (template === 'info') {
-    const model = rel === 'about.html' ? aboutModel(source) : legalModel(source, rel.replace('.html', ''));
+    const model = rel === 'about.html' ? aboutModel(source) : rel === 'free-tools.html' ? freeToolsModel(source) : legalModel(source, rel.replace('.html', ''));
     beforeSticky = replaceElement(beforeSticky, 'main', infoMain(model));
-    bodyOpen = bodyOpen.replace('<body', rel === 'about.html' ? '<body class="info-page page-about"' : '<body class="info-page"');
+    bodyOpen = bodyOpen.replace('<body', rel === 'about.html' ? '<body class="info-page page-about"' : rel === 'free-tools.html' ? '<body class="info-page page-free-tools"' : '<body class="info-page"');
   }
   beforeSticky = expandIncludes(beforeSticky);
   beforeSticky = applyConversations(beforeSticky);
@@ -614,7 +632,7 @@ function buildOne(rel) {
   const header = filterNav(headerPartial(variant), rel);
   const footer = partial('footer.html');
   let sticky = partial(parts.stickyKind === 'consultation' ? 'sticky-consultation.html' : 'sticky-call.html');
-  if (template === 'info' && rel !== 'about.html') {
+  if (template === 'info' && rel !== 'about.html' && rel !== 'free-tools.html') {
     // Ben t1908u/t1910u: plain Call link only on Terms and Privacy. The shared partial is not edited.
     sticky = sticky.replace(/\n\s*<span>[^<]*<\/span>/, '');
     if (/<span>/.test(sticky)) throw new Error('Sticky tagline still present on ' + rel);

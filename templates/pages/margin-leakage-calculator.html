@@ -115,6 +115,8 @@ body{ font-family: 'DM Sans', sans-serif; color: var(--text); background: var(--
     color: #fff; line-height: 1;
   }
 .output-value.highlight{ color: #f97316; }
+.example-tag{ display: inline-block; margin-left: 8px; padding: 2px 8px; border: 1px solid rgba(255,255,255,0.45); border-radius: 4px; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #fff; vertical-align: middle; }
+.example-tag[hidden]{ display: none; }
 .output-sub{
     font-size: 0.9rem; color: #cbd5e1; margin-top: 8px;
   }
@@ -264,8 +266,9 @@ body{ font-family: 'DM Sans', sans-serif; color: var(--text); background: var(--
     
     <div class="calc-outputs">
       <div class="output-group">
-        <div class="output-label">Unbilled time a year</div>
+        <div class="output-label">Unbilled time a year <span class="example-tag" id="out-example-tag">Example</span></div>
         <div class="output-value highlight" id="out-leakage">—</div>
+        <div class="output-sub" id="out-leakage-note">Based on salary cost.</div>
       </div>
       <div class="output-group">
         <div class="output-label">Prompts a month</div>
@@ -425,7 +428,14 @@ body{ font-family: 'DM Sans', sans-serif; color: var(--text); background: var(--
     lead.innerHTML = 'That\'s about <span id="out-cta-amt"></span> a year in unbilled time.';
     calculateMargin();
   }
+  // The opening number comes from the default inputs. Label it Example until the visitor changes an input.
+  function clearExample() {
+    var tag = document.getElementById('out-example-tag');
+    if (tag) tag.hidden = true;
+  }
   ['employees', 'salary', 'ai-adoption'].forEach(function (id) {
+    document.getElementById(id).addEventListener('input', clearExample);
+    document.getElementById(id).addEventListener('change', clearExample);
     document.getElementById(id).addEventListener('input', startEstimate);
     document.getElementById(id).addEventListener('change', startEstimate);
   });
