@@ -75,7 +75,9 @@ const homeMenu = [
   '/ai-receptionist-for-salons',
   '/google-review-requests-for-salons',
   '/appointment-reminders-for-salons', // 2026-11-26 Ben t1861u: salon menu link moved to the salon version
-  '/for-law-firms-accountants-and-advisors',
+  // 2026-11-29 (Ben t2121u): the "For Professional Firms" nav-services-hub subheading is removed because it repeated the
+  // "Professional Services" group heading, so the hub URL is no longer required in every nav. The hub page stays live.
+  // The 404 audience-recovery link check below is unchanged.
 ];
 
 function bodyClass(html) {

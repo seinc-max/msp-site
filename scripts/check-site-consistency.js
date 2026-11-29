@@ -132,7 +132,8 @@ function navOf(html) {
 }
 function navLinks(nav) {
   // Ben voice 2026-11-27 staging review C5: a Blog link may sit after </details>, before the closing </div>.
-  const m = nav.match(/<div class="nav-links">[\s\S]*<\/details>\s*(?:<a href="\/blog"[^>]*>Blog<\/a>\s*)?<\/div>/);
+  // Ben t2120u 2026-11-29: Blog and Free Tools (either order) may sit after </details>, before the closing </div>.
+  const m = nav.match(/<div class="nav-links">[\s\S]*<\/details>\s*(?:<a href="\/(?:blog|free-tools)"[^>]*>(?:Blog|Free Tools)<\/a>\s*){0,2}<\/div>/);
   if (!m) return null;
   return [...new Set([...m[0].matchAll(/href="([^"]+)"/g)].map((x) => x[1]))].sort();
 }
@@ -144,7 +145,10 @@ if (!homeLinks) err("index.html", "home nav has no nav-links block");
 for (const n of NEW_PAGES) if (homeLinks && !homeLinks.includes(n)) err("index.html", "Services menu missing " + n);
 // 2026-11-26 (Ben t1892u): the three repeated hub subheadings are gone from the menu. "For Professional Firms" stays.
 for (const n of ["/for-home-services", "/for-appointment-businesses", "/for-property-managers"]) if (homeLinks && homeLinks.includes(n)) err("index.html", "Services menu must not carry the hub subheading " + n + " (Ben t1892u)");
-if (homeLinks && !homeLinks.includes("/for-law-firms-accountants-and-advisors")) err("index.html", "Services menu must keep For Professional Firms (Ben t1892u)");
+// Ben t2121u 2026-11-29 4:44 PM ET: this replaces the t1892u rule that kept "For Professional Firms" in the menu.
+// The hub subheading repeated the "Professional Services" group heading, so it is removed. The hub page itself stays live.
+if (homeLinks && homeLinks.includes("/for-law-firms-accountants-and-advisors")) err("index.html", "Services menu must not carry the hub subheading /for-law-firms-accountants-and-advisors (Ben t2121u)");
+if (/nav-services-hub/.test(homeNav)) err("index.html", "Services menu must not carry any nav-services-hub link (repeating hub subheading, Ben t2121u)");
 for (const f of pages) {
   const nav = navOf(read(f));
   if (!nav) { err(f, "no <nav class=\"tl-nav\">"); continue; }
@@ -154,6 +158,10 @@ for (const f of pages) {
   // Ben voice 2026-11-27 staging review C5: Blog in the header nav and in the footer on every page.
   if (!links.includes("/blog")) err(f, "header nav must link to /blog (C5)");
   if (!/<footer[\s\S]*href="\/blog"[\s\S]*<\/footer>/.test(read(f))) err(f, "footer must link to /blog (C5)");
+  // Ben t2120u 2026-11-29: Free Tools sits after Blog in the header nav and in the footer links row on every page.
+  if (!links.includes("/free-tools")) err(f, "header nav must link to /free-tools (t2120u)");
+  if (!/<footer[\s\S]*href="\/free-tools"[\s\S]*<\/footer>/.test(read(f))) err(f, "footer must link to /free-tools (t2120u)");
+  if (/nav-services-hub/.test(nav)) err(f, "nav must not carry a nav-services-hub subheading (Ben t2121u)");
   if (homeLinks && links.join("|") !== homeLinks.join("|")) {
     const miss = homeLinks.filter((l) => !links.includes(l));
     const extra = links.filter((l) => !homeLinks.includes(l));

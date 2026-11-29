@@ -68,6 +68,7 @@ for-appointment-businesses.html
 for-home-services.html
 for-law-firms-accountants-and-advisors.html
 fractional-ai-officer.html
+free-tools.html
 google-review-requests-for-salons.html
 google-review-requests.html
 index.html
