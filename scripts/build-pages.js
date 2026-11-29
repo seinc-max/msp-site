@@ -390,34 +390,6 @@ function inner(html, tag) {
   return html.slice(openEnd, end - ('</' + tag + '>').length);
 }
 
-function sharedInfoHero() {
-  const about = read(path.join(PAGE_ROOT, 'about.html'));
-  const main = inner(about.slice(about.indexOf('<main')), 'main');
-  const trusts = [...main.matchAll(/<div class="trust-item">\s*(<svg[\s\S]*?<\/svg>)?\s*([^<]+?)\s*<\/div>/g)].map((m) => ({
-    // Ben voice 2026-11-21 5:17 PM ET: no icons on the info pages; the trust line is plain text.
-    icon: '',
-    text: m[2].trim(),
-  }));
-  if (trusts.length !== 4) throw new Error('Expected 4 trust chips, got ' + trusts.length);
-  return { trusts };
-}
-
-function infoHero(model) {
-  const shared = sharedInfoHero();
-  const chips = shared.trusts.map((item) => `<div class="trust-item">${item.icon}${item.text}</div>`).join('\n');
-  return `<header class="info-hero">
-  <div class="info-wrap">
-    <p class="info-kicker">${model.kicker}</p>
-    <h1>${model.title}</h1>
-    <p class="info-lede">${model.lede}</p>
-    <div class="hero-actions">${CALL}${model.showDownCue ? '\n    <div class="hero-down-cue" aria-hidden="true"></div>' : ''}</div>${model.hideTrust ? '' : `
-    <div class="hero-trust">
-${chips}
-    </div>`}
-  </div>
-</header>`;
-}
-
 function infoArticle(inner) {
   return `<article class="info-body">\n  <div class="info-wrap">\n${inner.trim()}\n  </div>\n</article>`;
 }
@@ -441,14 +413,13 @@ function legalHead(model) {
   return `<header class="legal-head">
   <div class="info-wrap">
     <h1>${model.title}</h1>
-    <p class="legal-updated">${model.kicker}</p>
-    <p class="legal-intro">${model.lede}</p>
+${model.kicker ? `    <p class="legal-updated">${model.kicker}</p>\n` : ''}    <p class="legal-intro">${model.lede}</p>
   </div>
 </header>`;
 }
 
 function infoMain(model) {
-  const head = model.plainLegal ? legalHead(model) : infoHero(model);
+  const head = legalHead(model);
   const closing = model.closingHtml !== undefined ? model.closingHtml : infoCta(model);
   return `<main id="main" tabindex="-1">
 ${head}
@@ -490,10 +461,11 @@ function must(html, re, label) {
 
 function aboutModel(html) {
   const main = inner(html.slice(html.indexOf('<main')), 'main');
-  const kicker = must(main, /<div class="hero-pre">([\s\S]*?)<\/div>/, 'about kicker');
+  // Ben t2041u 2026-11-28: About now uses the calm legal-head intro (H1 + one paragraph). No Call button, no trust chips,
+  // no closing call box, no "Last updated" line. The navy hero is gone, so the 4-trust-chip requirement is removed.
+  const kicker = '';
   const title = must(main, /<h1>([\s\S]*?)<\/h1>/, 'about title');
-  const lede = must(main, /<p class="hero-sub">([\s\S]*?)<\/p>/, 'about lede');
-  const shared = sharedInfoHero();
+  const lede = must(main, /<p class="about-intro-text">([\s\S]*?)<\/p>/, 'about intro');
   const blocks = [...main.matchAll(/<section class="(contact-section|hub-section)"([^>]*)>([\s\S]*?)<\/section>/g)];
   const parts = [];
   for (const block of blocks) {
@@ -531,17 +503,13 @@ function aboutModel(html) {
   flush();
   // Ben voice 2026-11-21 5:17 PM ET: one closing call box (info-cta) on About, Terms and Privacy; About drops its info-band.
   if (/id="contact"/.test(body)) throw new Error('About should not carry its own contact band (shared info-cta closes the page)');
-  if (body.includes('<li>' + shared.trusts[0].text)) throw new Error('Trust list duplicated in the About body');
   return {
     kicker,
     title,
     lede,
     body: body.trim(),
-    ctaLabel: '',
-    ctaHeading: 'Questions?',
-    ctaSub: '',
-    ctaNote: '',
-    showDownCue: false, // 2026-11-21: reviewers (Claude r1) - cue split the call button from the line below it (that line was removed 2026-11-26, Ben t1907u).
+    plainLegal: true,
+    closingHtml: '', // Ben t2041u 2026-11-28: no closing "Questions?" Call box on About.
   };
 }
 
