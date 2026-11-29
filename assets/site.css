@@ -1693,3 +1693,21 @@ html.tl-calc-visible .sticky-mobile-cta { display: none !important; }
 .also-useful{ max-width: 760px; margin: 0 auto; font-size: 0.95rem; line-height: 1.6; color: var(--text-muted, #5a6a8a); text-align: center; overflow-wrap: anywhere; }
 .also-useful a{ color: var(--blue, #2563eb); text-decoration: underline; font-weight: 600; }
 @media (max-width: 480px){ .also-useful-wrap{ padding: 20px 16px; } .also-useful{ font-size: 0.9rem; text-align: left; } }
+
+/* Free Tools hub (Ben t2120u 2026-11-29). Calm intro like About, then one card per tool. */
+body.page-free-tools .legal-head{padding:48px 5% 0}
+body.page-free-tools .legal-head .info-wrap{max-width:1080px;margin:0 auto}
+body.page-free-tools .legal-head h1{font-family:Fraunces,serif;font-size:clamp(2rem,4.4vw,2.75rem);line-height:1.15;margin:0 0 8px;color:#1a2744}
+body.page-free-tools .legal-head .legal-intro{max-width:760px;margin:0;color:#42506e;line-height:1.6}
+body.page-free-tools .info-body{padding:32px 5% 72px}
+body.page-free-tools .info-body .info-wrap{max-width:1080px}
+body.page-free-tools .tool-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+body.page-free-tools .tool-card{background:#f5f8fe;border:1px solid #dde6f5;border-radius:16px;padding:24px 24px 8px;margin:0;position:relative}
+body.page-free-tools .tool-card h2{margin:0 0 10px;font-size:1.3rem}
+body.page-free-tools .tool-card h2 a{color:#1a2744;text-decoration:none}
+body.page-free-tools .tool-card h2 a::after{content:"";position:absolute;inset:0;border-radius:16px}
+body.page-free-tools .tool-card h2 a:hover,body.page-free-tools .tool-card h2 a:focus-visible{text-decoration:underline;text-underline-offset:3px}
+body.page-free-tools .tool-card:focus-within{outline:3px solid #f97316;outline-offset:2px}
+body.page-free-tools .tool-card h2 a:focus-visible{outline:none}
+body.page-free-tools .tool-card p{margin:0 0 16px;color:#42506e}
+@media (max-width:820px){body.page-free-tools .tool-list{grid-template-columns:1fr}}
