@@ -21,14 +21,14 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <link rel="canonical" href="https://truelineit.com/ai-exposure-score" />
 
 <!-- SEO: Meta -->
-<meta name="description" content="Take the AI exposure score for professional firms. Answer 15 yes-or-no questions about shadow AI, client data and your written AI policy." />
+<meta name="description" content="AI exposure score for professional firms. Answer 15 yes-or-no questions on shadow AI, client data and your AI policy. Get a score and an action checklist." />
 <meta name="robots" content="index, follow" />
 
 <!-- SEO: Open Graph -->
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://truelineit.com/ai-exposure-score" />
 <meta property="og:title" content="AI Exposure Score for Professional Firms | Trueline IT" />
-<meta property="og:description" content="Take the AI exposure score for professional firms. Answer 15 yes-or-no questions about shadow AI, client data and your written AI policy." />
+<meta property="og:description" content="AI exposure score for professional firms. Answer 15 yes-or-no questions on shadow AI, client data and your AI policy. Get a score and an action checklist." />
 <meta property="og:image" content="https://truelineit.com/og-image-professional.jpg" />
 <meta property="og:image:width" content="2400" />
 <meta property="og:image:height" content="1260" />
@@ -37,7 +37,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <!-- SEO: Twitter Card -->
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="AI Exposure Score for Professional Firms | Trueline IT" />
-<meta name="twitter:description" content="Take the AI exposure score for professional firms. Answer 15 yes-or-no questions about shadow AI, client data and your written AI policy." />
+<meta name="twitter:description" content="AI exposure score for professional firms. Answer 15 yes-or-no questions on shadow AI, client data and your AI policy. Get a score and an action checklist." />
 <meta name="twitter:image" content="https://truelineit.com/og-image-professional.jpg" />
 
 <script type="application/ld+json">{
@@ -93,7 +93,23 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
    "name": "What do I do after I get my AI exposure score?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Start with the questions you answered No. If you want to talk them over, send your name and email in the form at the bottom of this page."
+    "text": "Work through the action checklist under your score, starting with the first three actions. Each No answer has one action. Copy, print or download the checklist, give each action an owner and a date, and take the quiz again in three months."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Is this legal or compliance advice?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "No. It is a self-check. Privacy and professional rules differ by profession and by province or state. Ask your regulator, professional body or lawyer what applies to your firm."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Who should take the quiz?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "A partner, owner or office manager who knows how the firm handles client files, with whoever manages IT. Answer for how the firm works today, not how it plans to work."
    }
   },
   {
@@ -101,7 +117,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
    "name": "Are my answers sent anywhere?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "No. The score is worked out in your browser from your answers."
+    "text": "No. The score is worked out in your browser from your answers. Nothing is sent or saved."
    }
   }
  ]
@@ -148,7 +164,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <main id="main" tabindex="-1" class="tool-main">
 <div class="tool-crumbs" role="navigation" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/free-tools">Free Tools</a></li><li aria-current="page">AI Exposure Score</li></ol></div>
 <h1>AI exposure score for professional firms</h1>
-<p class="tool-lede">Answer 15 yes-or-no questions about how your firm uses AI. Your AI exposure score shows on this page and your answers stay in your browser.</p>
+<p class="tool-lede">Answer 15 yes-or-no questions about how your firm uses AI. You get a score, and a checklist of what to do about each No, to copy, print or save. Your answers stay in your browser.</p>
 <section class="tool-panel" id="exposure-tool" aria-label="AI exposure score questions">
 <fieldset class="tool-q"><legend>1. Do you know which public AI tools, such as ChatGPT or Claude, your people use on the firm's network?</legend><div class="tool-options"><label class="tool-option"><input type="radio" name="q1" value="1"> <span>Yes</span></label><label class="tool-option"><input type="radio" name="q1" value="0"> <span>No</span></label></div></fieldset>
 <fieldset class="tool-q"><legend>2. Do you have a written AI use policy that your people have signed?</legend><div class="tool-options"><label class="tool-option"><input type="radio" name="q2" value="1"> <span>Yes</span></label><label class="tool-option"><input type="radio" name="q2" value="0"> <span>No</span></label></div></fieldset>
@@ -167,9 +183,26 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <fieldset class="tool-q"><legend>15. Does your cyber insurance cover a breach or a claim that starts with someone at the firm misusing AI?</legend><div class="tool-options"><label class="tool-option"><input type="radio" name="q15" value="1"> <span>Yes</span></label><label class="tool-option"><input type="radio" name="q15" value="0"> <span>No</span></label></div></fieldset>
 <div class="tool-actions"><button type="button" class="tool-btn tool-btn-ghost" id="exposure-reset">Start again</button></div>
 </section>
-<section class="tool-result" aria-labelledby="exposure-h" aria-live="polite">
+<section class="tool-result tool-printable" aria-labelledby="exposure-h" aria-live="polite">
 <h2 id="exposure-h">Your score</h2>
 <div id="exposure-result-body"></div>
+<div class="tool-actions tool-noprint"><button type="button" class="tool-btn" id="exposure-copy" disabled>Copy summary</button><button type="button" class="tool-btn tool-btn-ghost" id="exposure-download" disabled>Download as text</button><button type="button" class="tool-btn tool-btn-ghost" id="exposure-print">Print</button></div>
+</section>
+<section class="tool-section">
+<h2>How to use the result</h2>
+<ol>
+<li><strong>Read the band, then go to the checklist.</strong> The score is a quick read of your gaps. The checklist is the useful part.</li>
+<li><strong>Start with the first three actions.</strong> They are listed in a suggested order: know what tools people use, set the rules, then close the gaps in vendors, training and insurance. Reorder them to suit your firm.</li>
+<li><strong>Give each action an owner and a date.</strong> Paste the checklist into your task tool or print it and write names beside each line.</li>
+<li><strong>Take the quiz again in three months.</strong> Your score should go up as you close the gaps. Keep the earlier copy for comparison.</li>
+</ol>
+</section>
+<section class="tool-section">
+<h2>Worked example</h2>
+<div class="tool-example-box">
+<p><strong>Made-up firm.</strong> A small bookkeeping practice answers Yes to five questions: it knows which public AI tools staff use, it has trained staff on the risks, it keeps a list of outside apps, it has turned off vendor AI training in Zoom, and it has reviewed what staff paste into outside tools. That is 5 of 15, in the Critical Risk band.</p>
+<p>The first three actions in its checklist are to write a one-page AI use policy and have each person sign it, to decide which client data must never go into a public AI tool, and to decide how the firm will know what staff type into those tools. The owner gives each action a name and a date, and takes the quiz again in three months.</p>
+</div>
 </section>
 <section class="tool-section">
 <h2>How is the AI exposure score worked out?</h2>
@@ -187,8 +220,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <h2>Common questions</h2>
 <details><summary>What does the AI exposure score measure?</summary><p>The AI exposure score measures your firm's AI exposure across 15 yes-or-no questions about public tools, a written policy, client data, Copilot settings, training, vendors and cyber insurance. It covers shadow AI use, client data leaking into public tools, PIPEDA gaps and cyber insurance readiness.</p></details>
 <details><summary>How is the score worked out?</summary><p>Each yes answer is one point. The score is the number of yes answers, from 0 to 15.</p></details>
-<details><summary>What do I do after I get my AI exposure score?</summary><p>Start with the questions you answered No. If you want to talk them over, send your name and email in the form at the bottom of this page.</p></details>
-<details><summary>Are my answers sent anywhere?</summary><p>No. The score is worked out in your browser from your answers.</p></details>
+<details><summary>What do I do after I get my AI exposure score?</summary><p>Work through the action checklist under your score, starting with the first three actions. Each No answer has one action. Copy, print or download the checklist, give each action an owner and a date, and take the quiz again in three months.</p></details>
+<details><summary>Is this legal or compliance advice?</summary><p>No. It is a self-check. Privacy and professional rules differ by profession and by province or state. Ask your regulator, professional body or lawyer what applies to your firm.</p></details>
+<details><summary>Who should take the quiz?</summary><p>A partner, owner or office manager who knows how the firm handles client files, with whoever manages IT. Answer for how the firm works today, not how it plans to work.</p></details>
+<details><summary>Are my answers sent anywhere?</summary><p>No. The score is worked out in your browser from your answers. Nothing is sent or saved.</p></details>
 </section>
 <section class="tool-section tool-sources">
 <h2>Sources</h2>
@@ -199,62 +234,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <li>57% of solo law firms have no written AI policy (<a href="https://www.clio.com/blog/solo-small-law-firm-ai-time-savings/" rel="noopener" target="_blank">Clio, 2026</a>).</li>
 </ul>
 </section>
-<section class="tool-cta" id="contact">
-<h2>Send your name and email.</h2>
-<p>Your score comes from your answers to the 15 questions above. Send your name and email when you want a person to look at it with you.</p>
-<div class="form-card">
-<!-- GOVERNANCE FORM (restored 2026-10-12; fields: name, email) -->
-<div class="gov-form-wrap" style="max-width:480px;margin:0 auto 20px;text-align:left;">
-  <form id="discovery-form" class="hs-do-not-collect" novalidate>
-    <div style="margin-bottom:14px;"><label for="firstname" style="display:block;font-weight:600;font-size:0.9rem;margin-bottom:6px;color:inherit;">Name</label><input type="text" id="firstname" name="firstname" autocomplete="name" placeholder="Jane Smith" required style="width:100%;padding:12px 14px;border:1.5px solid #cbd5e1;border-radius:8px;font-size:1rem;box-sizing:border-box;background:#fff;color:#0f172a;"></div>
-    <div style="margin-bottom:14px;"><label for="email" style="display:block;font-weight:600;font-size:0.9rem;margin-bottom:6px;color:inherit;">Business email</label><input type="email" id="email" name="email" autocomplete="email" placeholder="jane@company.com" required oninput="document.getElementById('email-error').style.display='none'" style="width:100%;padding:12px 14px;border:1.5px solid #cbd5e1;border-radius:8px;font-size:1rem;box-sizing:border-box;background:#fff;color:#0f172a;"><div id="email-error" style="display:none;color:#ef4444;font-size:0.875rem;font-weight:700;margin-top:0.5rem;">Please enter a valid email address.</div></div>
-    <button type="submit" class="btn-submit btn-primary" style="width:100%;padding:14px 0;font-size:1.05rem;font-weight:700;border:0;border-radius:8px;cursor:pointer;">Book My AI Consultation</button>
-    <p class="form-note" style="margin-top:10px;font-size:0.95rem;font-weight:600;text-align:center;">We'll email you to set up a call.</p>
-    <p class="form-consent" style="font-size:0.82rem;line-height:1.5;margin-top:8px;text-align:center;">By submitting, you consent to Trueline IT using your name and email to reply to your inquiry. See our <a href="/privacy">Privacy Policy</a>.</p>
-  </form>
-        <noscript><p class="form-note">JavaScript is required to send this form. Call (647) 360-5774 or email hello@truelineit.com.</p></noscript>
-  <div id="form-success" style="display:none;text-align:center;padding:16px 0;"><h4 style="font-size:1.4rem;margin-bottom:8px;">Request received. &#10004;</h4><p style="font-size:1.05rem;">Thanks. We'll email you to set up a call.</p></div>
-</div>
-<script>
-(function(){
-  var form=document.getElementById('discovery-form'); if(!form) return;
-  var LABEL='Book My AI Consultation';
-  form.addEventListener('submit', async function(e){
-    e.preventDefault();
-    var btn=form.querySelector('.btn-submit');
-    var firstname=document.getElementById('firstname').value.trim();
-    var email=document.getElementById('email').value.trim();
-    if(!firstname||!email||!form.checkValidity()){ form.reportValidity(); return; }
-    var em=email.toLowerCase(); var lp=em.split('@')[0]||''; if(!/^[^\s@]+@[^\s@]+\.[a-z]{2,}$/i.test(em)||lp.length>64||em.length>254||em.indexOf('..')>-1){ var ee=document.getElementById('email-error'); if(ee){ee.textContent='Please enter a valid email address.';ee.style.display='block';} return; }
-    var userEmail=em;
-    if(btn){btn.textContent='Sending...';btn.disabled=true;}
-    try{
-      var F=[
-          {objectTypeId:'0-1',name:'firstname',value:firstname},
-          {objectTypeId:'0-1',name:'email',value:email}
-        ];
-      var gclid=sessionStorage.getItem('google_ads_gclid');
-      if(gclid){ F.push({objectTypeId:'0-1',name:'hs_google_click_id',value:gclid}); }
-      var CTX={pageUri:window.location.href,pageName:document.title}; var hm=document.cookie.match(/(?:^|;\s*)hubspotutk=([^;]+)/); if(hm) CTX.hutk=hm[1];
-      var post=function(fl){return (/^(www\.)?truelineit\.com$/.test(location.hostname)?fetch:function(){console.info('HubSpot submit skipped on non-production host');return Promise.resolve(new Response('{}',{status:200}));})('https://api.hsforms.com/submissions/v3/integration/submit/343087614/e66cbddb-8b74-4166-ab13-6ea81df11466',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({fields:fl,context:CTX})});};
-      var res=await post(F);
-      if(res.status===400){ /* drop only fields HubSpot says are not on the form, then resend once so the lead is kept */
-        var bad=[]; try{var e=await res.json(); (e.errors||[]).forEach(function(x){if(x.errorType==='FIELD_NOT_IN_FORM_DEFINITION'){var m=(x.message||'').match(/fields\.(?:[0-9-]+\/)?([a-z_0-9]+)/i); if(m)bad.push(m[1]);}});}catch(_){ }
-        if(bad.length){ res=await post(F.filter(function(x){return bad.indexOf(x.name)<0;})); }
-      }
-      if(res.ok){
-        form.style.display='none'; document.getElementById('form-success').style.display='block';
-        window.dataLayer=window.dataLayer||[];
-        window.dataLayer.push({'event':'form_submission_success','conversion_type':'discovery_audit_lead'});
-        try{sessionStorage.setItem('tl_lead_submitted','1');}catch(_){ }
-        window.location.assign('/thank-you');
-      } else { if(btn){btn.textContent=LABEL;btn.disabled=false;} alert('Something went wrong. Please try again in a moment, or email hello@truelineit.com.'); }
-    }catch(err){ if(btn){btn.textContent=LABEL;btn.disabled=false;} alert('Something went wrong. Please try again in a moment, or email hello@truelineit.com.'); }
-  });
-})();
-</script>
-</div>
-</section>
+<p class="tool-softlink">Trueline IT also offers <a href="/ai-governance">AI governance support</a> for professional firms.</p>
 </main>
 
 <footer class="site-footer">
@@ -262,52 +242,122 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </footer>
 
 <script>
+var TL = {
+  esc: function (s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); },
+  copy: function (text, btn) {
+    var label = btn ? (btn.getAttribute('data-label') || btn.textContent) : '';
+    if (btn) btn.setAttribute('data-label', label);
+    function done(ok) {
+      if (!btn) return;
+      btn.textContent = ok ? 'Copied' : 'Select the text and press Ctrl+C';
+      setTimeout(function () { btn.textContent = label; }, 2200);
+    }
+    function fallback() {
+      var t = document.createElement('textarea');
+      t.value = text; t.setAttribute('readonly', ''); t.style.position = 'fixed'; t.style.opacity = '0';
+      document.body.appendChild(t); t.select();
+      var ok = false;
+      try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+      document.body.removeChild(t); done(ok);
+    }
+    if (navigator.clipboard && window.isSecureContext) {
+      navigator.clipboard.writeText(text).then(function () { done(true); }, fallback);
+    } else { fallback(); }
+  },
+  download: function (name, text) {
+    var blob = new Blob([text], { type: 'text/plain;charset=utf-8' });
+    var url = URL.createObjectURL(blob);
+    var a = document.createElement('a');
+    a.href = url; a.download = name;
+    document.body.appendChild(a); a.click(); document.body.removeChild(a);
+    setTimeout(function () { URL.revokeObjectURL(url); }, 1000);
+  },
+  fmt: function (n) { return new Intl.NumberFormat('en-CA').format(n); }
+};
+
 (function () {
   var total = 15;
   var root = document.getElementById('exposure-tool');
   var result = document.getElementById('exposure-result-body');
   if (!root || !result) return;
   var BANDS = [
-    { max: 5, name: 'Critical Risk', cls: 'is-critical', text: '0–5 (Critical Risk): Your business is vulnerable. Setting clear AI rules now lowers that risk.' },
-    { max: 10, name: 'Moderate Risk', cls: 'is-moderate', text: '6–10 (Moderate Risk): You have some controls, but major gaps remain. Urgent action needed.' },
-    { max: 15, name: 'Well Managed', cls: 'is-well', text: '11–15 (Well Managed): Based on your answers, your AI and data practices look solid. You have strong controls in place. Keep reviewing them as your tools, team and obligations change.' }
+    { name: 'Critical Risk', cls: 'is-critical', text: '0–5 (Critical Risk): Your business is vulnerable. Setting clear AI rules now lowers that risk.' },
+    { name: 'Moderate Risk', cls: 'is-moderate', text: '6–10 (Moderate Risk): You have some controls, but major gaps remain.' },
+    { name: 'Well Managed', cls: 'is-well', text: '11–15 (Well Managed): Based on your answers, your AI and data practices look solid. Keep reviewing them as your tools, team and obligations change.' }
   ];
-  function esc(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); }
+  // One action per question, same order as the questions.
+  var ACTIONS = [
+    'Ask staff which AI tools they use for work, in a short no-blame survey or a team chat. Write the list. Check browser extensions and app installs on firm devices.',
+    'Write a one-page AI use policy and have each person sign it. See the AI policy template guide on this site for what to include.',
+    'Decide which client data must never go into a public AI tool, and write it in the policy. For any tool you do allow, read its terms and settings to see whether your inputs are used to train its models.',
+    'Review who can open which files in Microsoft 365 or Google Workspace before you turn on assistant features. Assistants can show what a person already has access to, so loose sharing settings become visible. Tighten them first.',
+    'Ask staff, in a no-blame way, whether client work or your own templates have been pasted into outside AI tools. Write down what you hear and what you decide.',
+    'Decide how you will know what goes into public AI tools: a written rule, a spot check, or tooling from your IT provider. State in the policy that privileged or confidential notes never go in.',
+    'List every outside app that touches client files: name, what it does, who approved it, and the date. Keep it in one shared document and update it when you add or drop an app.',
+    'Ask your IT provider whether browser add-ons on firm devices can be limited to an approved list, and set that up.',
+    'Agree a review step: a person reads and checks any AI-assisted draft before it goes to a client, and one named person is responsible for what is sent.',
+    'Run a short staff session on what must not go into public AI tools, using real examples from your work. Repeat it when tools or rules change, and record who attended.',
+    'Add a sentence to your engagement letters or client terms on how the firm may use AI with confidential information. Ask your lawyer or professional body for wording that fits your profession.',
+    'Check the privacy and AI settings in each vendor account you use, such as Zoom, Slack and Adobe. Turn off options that let the vendor use your content to train AI, where the setting exists. Write down the date you checked.',
+    'Read the terms or data processing agreement for each key vendor to see whether they train on your data. Where it is unclear, ask the vendor to confirm in writing.',
+    'Add an AI section to your incident plan: who to call, how to find which tool and which data were involved, how to cut off access, and who tells clients or regulators where required.',
+    'Ask your broker whether your cyber policy covers a breach or claim that starts with staff misusing AI tools. Keep the answer in writing.'
+  ];
+  // Suggested order: know what is used, set rules, then close the gaps. Numbers are question numbers.
+  var ORDER = [1, 2, 3, 7, 5, 6, 13, 12, 4, 8, 10, 11, 9, 14, 15];
+  var text = '';
+  var copyBtn = document.getElementById('exposure-copy');
+  var dlBtn = document.getElementById('exposure-download');
   function read() {
-    var yes = 0, answered = 0, no = [];
+    var yes = 0, answered = 0, noQ = {};
     for (var i = 1; i <= total; i++) {
       var sel = root.querySelector('input[name="q' + i + '"]:checked');
       if (!sel) continue;
       answered += 1;
-      if (sel.value === '1') yes += 1;
-      else no.push(root.querySelector('input[name="q' + i + '"]').closest('fieldset').querySelector('legend').textContent);
+      if (sel.value === '1') yes += 1; else noQ[i] = true;
     }
-    return { yes: yes, answered: answered, no: no };
+    return { yes: yes, answered: answered, no: noQ };
   }
+  function qText(i) { return root.querySelector('input[name="q' + i + '"]').closest('fieldset').querySelector('legend').textContent.replace(/^\d+\.\s*/, ''); }
   function render() {
     var r = read();
     var left = total - r.answered;
-    if (left > 0) {
+    var done = left === 0;
+    copyBtn.disabled = !done; dlBtn.disabled = !done;
+    if (!done) {
+      text = '';
       result.innerHTML = '<p class="tool-big">' + r.answered + ' of ' + total + ' answered</p>' +
-        '<p>' + left + (left === 1 ? ' question is' : ' questions are') + ' left. Your score shows when all ' + total + ' are answered.</p>';
+        '<p>' + left + (left === 1 ? ' question is' : ' questions are') + ' left. Your score and checklist show when all ' + total + ' are answered.</p>';
       return;
     }
     var band = BANDS[r.yes <= 5 ? 0 : r.yes <= 10 ? 1 : 2];
-    var html = '<p class="tool-big">Score: ' + r.yes + ' / ' + total + ' <span class="tool-badge ' + band.cls + '">' + band.name + '</span></p>' +
-      '<p>' + esc(band.text) + '</p>';
-    if (r.no.length) {
-      html += '<h3>Questions you answered No</h3><ul>' + r.no.map(function (t) { return '<li>' + esc(t) + '</li>'; }).join('') + '</ul>';
+    var todo = ORDER.filter(function (n) { return r.no[n]; });
+    var html = '<p class="tool-big">Score: ' + r.yes + ' / ' + total + ' <span class="tool-badge ' + band.cls + '">' + band.name + '</span></p><p>' + TL.esc(band.text) + '</p>';
+    var t = 'AI EXPOSURE SCORE\nScore: ' + r.yes + ' of ' + total + ' (' + band.name + ')\n' + band.text + '\n';
+    if (todo.length) {
+      html += '<h3>Your action checklist</h3><p>One action for each No, in a suggested order. Give each an owner and a date.</p><ol>';
+      t += '\nACTION CHECKLIST (suggested order; add an owner and a date to each)\n';
+      todo.forEach(function (n, idx) {
+        html += '<li><strong>' + TL.esc(qText(n)) + '</strong><span class="tool-line">' + TL.esc(ACTIONS[n - 1]) + '</span></li>';
+        t += '\n' + (idx + 1) + '. [ ] ' + qText(n) + '\n   Action: ' + ACTIONS[n - 1] + '\n   Owner: ________  Date: ________\n';
+      });
+      html += '</ol>';
+    } else {
+      html += '<p>You answered Yes to every question. Keep reviewing these as your tools, team and obligations change, and take the quiz again in three months.</p>';
+      t += '\nAll 15 answered Yes. Review again as tools, team and obligations change.\n';
     }
-    html += '<p class="tool-next">Next step: go through the No answers first. To talk them over with us, use the <a href="#discovery-form">form at the bottom of this page</a>.</p>';
     result.innerHTML = html;
+    text = t;
   }
   root.addEventListener('change', render);
-  var reset = document.getElementById('exposure-reset');
-  if (reset) reset.addEventListener('click', function () {
+  document.getElementById('exposure-reset').addEventListener('click', function () {
     var boxes = root.querySelectorAll('input[type="radio"]');
     for (var i = 0; i < boxes.length; i++) boxes[i].checked = false;
     render();
   });
+  copyBtn.addEventListener('click', function (e) { if (text) TL.copy(text, e.currentTarget); });
+  dlBtn.addEventListener('click', function () { if (text) TL.download('ai-exposure-checklist.txt', text); });
+  document.getElementById('exposure-print').addEventListener('click', function () { window.print(); });
   render();
 })();
 </script>

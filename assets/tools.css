@@ -113,9 +113,40 @@ fieldset.tool-q legend { font-weight: 700; line-height: 1.4; padding: 0; margin:
   .tool-option { flex: 1 1 auto; justify-content: flex-start; }
 }
 
-/* Print: only the printable list (estimate checklist, lead-path map) */
+
+/* Reusable output: copy, download, print (Ben t2210u, 30 Nov 2026) */
+.tool-result .tool-actions { margin: 14px 0 0; }
+.tool-line { display: block; margin: 4px 0 8px; padding: 8px 10px; background: #fff; border: 1px dashed #b8c5de; border-radius: 6px; font-size: 0.95rem; line-height: 1.45; color: #1a2744; overflow-wrap: anywhere; }
+.tool-result li .tool-line { margin-top: 6px; }
+.tool-template { background: #fff; border: 1px solid #c9d8f0; border-radius: 10px; padding: 12px 14px; margin: 0 0 10px; }
+.tool-template h4 { margin: 0 0 6px; font-size: 1rem; color: #1a2744; }
+.tool-template .tool-when { margin: 0 0 6px; font-size: 0.9rem; color: #42506e; }
+.tool-template .tool-msg { margin: 0 0 8px; padding: 8px 10px; background: #f6f8fc; border-radius: 6px; line-height: 1.5; white-space: pre-wrap; overflow-wrap: anywhere; color: #1a2744; }
+.tool-template .tool-meta { margin: 0 0 8px; font-size: 0.85rem; color: #42506e; }
+.tool-template .tool-btn { min-height: 44px; padding: 8px 14px; font-size: 0.95rem; }
+.tool-table-wrap { overflow-x: auto; margin: 0 0 12px; }
+.tool-table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
+.tool-table th, .tool-table td { text-align: left; padding: 8px 10px; border-bottom: 1px solid #c9d8f0; vertical-align: top; color: #1a2744; }
+.tool-table th { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.04em; color: #42506e; }
+.tool-main .tool-example-box { background: #fff; border: 1px solid #dde6f5; border-left: 4px solid #5a6a8a; border-radius: 8px; padding: 12px 16px; margin: 0 0 12px; }
+.tool-main .tool-example-box p:last-child, .tool-main .tool-example-box ul:last-child { margin-bottom: 0; }
+.tool-softlink { margin: 8px 0 0; padding-top: 14px; border-top: 1px solid #dde6f5; font-size: 0.95rem; color: #42506e; }
+.tool-softlink a { color: #1d4ed8; }
+.tool-field .tool-hint + .tool-hint { margin-top: 2px; }
+details.tool-advanced { margin: 0 0 18px; }
+
+/* Hub: compact list of service-page calculators */
+.tool-compact { margin: 0 0 8px; }
+.tool-compact h3 { font-size: 0.95rem; margin: 14px 0 4px; color: #42506e; }
+.tool-main ul.tool-compact-list { list-style: none; margin: 0 0 6px; padding: 0; columns: 1; font-size: 0.93rem; line-height: 1.4; }
+@media (min-width: 640px) { .tool-main ul.tool-compact-list { columns: 2; column-gap: 24px; } }
+.tool-compact-list li { break-inside: avoid; margin: 0 0 6px; padding: 0; color: #42506e; }
+.tool-compact-list a { display: inline-block; padding: 4px 0; }
+.tool-main ul.tool-card-list.tool-card-list-big { grid-template-columns: 1fr; }
+
+/* Print: only the printable result (every tool) */
 @media print {
-  nav.tl-nav, footer, .skip-link, .tool-crumbs, .tool-noprint, .tool-lede, .tool-panel, .tool-section, .tool-cta, .tool-actions, .tool-next { display: none !important; }
+  nav.tl-nav, footer, .skip-link, .tool-crumbs, .tool-noprint, .tool-lede, .tool-panel, .tool-section, .tool-cta, .tool-actions, .tool-next, .tool-softlink { display: none !important; }
   body.tool-page { background: #fff; }
   .tool-main { max-width: none; padding: 0; }
   .tool-result { border: 0; background: #fff; padding: 0; margin: 0; }

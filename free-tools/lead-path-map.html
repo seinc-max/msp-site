@@ -21,14 +21,14 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <link rel="canonical" href="https://truelineit.com/free-tools/lead-path-map" />
 
 <!-- SEO: Meta -->
-<meta name="description" content="List every way a customer can reach you, who sees each one and whether someone replies the same day. A printable map for trades, salons and clinics." />
+<meta name="description" content="List every way a customer can reach you, who sees each one and whether someone replies the same day. Get a printable map with a fix for each gap." />
 <meta name="robots" content="index, follow" />
 
 <!-- SEO: Open Graph -->
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://truelineit.com/free-tools/lead-path-map" />
 <meta property="og:title" content="Lead-Path Map for Trades and Salons | Trueline IT" />
-<meta property="og:description" content="List every way a customer can reach you, who sees each one and whether someone replies the same day. A printable map for trades, salons and clinics." />
+<meta property="og:description" content="List every way a customer can reach you, who sees each one and whether someone replies the same day. Get a printable map with a fix for each gap." />
 <meta property="og:image" content="https://truelineit.com/og-image-trades.jpg" />
 <meta property="og:image:width" content="2400" />
 <meta property="og:image:height" content="1260" />
@@ -37,7 +37,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <!-- SEO: Twitter Card -->
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="Lead-Path Map for Trades and Salons | Trueline IT" />
-<meta name="twitter:description" content="List every way a customer can reach you, who sees each one and whether someone replies the same day. A printable map for trades, salons and clinics." />
+<meta name="twitter:description" content="List every way a customer can reach you, who sees each one and whether someone replies the same day. Get a printable map with a fix for each gap." />
 <meta name="twitter:image" content="https://truelineit.com/og-image-trades.jpg" />
 
 <script type="application/ld+json">{
@@ -82,18 +82,42 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   },
   {
    "@type": "Question",
-   "name": "Is anything I enter saved or sent?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "No. Your choices stay in your browser and are gone when you close the page."
-   }
-  },
-  {
-   "@type": "Question",
    "name": "What does \"no owner\" mean?",
    "acceptedAnswer": {
     "@type": "Answer",
     "text": "It means nobody is watching that channel, so a message there could sit unseen."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What counts as a same-day reply?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "A reply from a person, or a call back, on the day the customer got in touch. An automatic receipt does not count unless it also tells the customer when a person will reply, and you keep to that."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Which channels should I include?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Every one where a customer could reach you, even if you rarely use it. Old email addresses, a social page you set up years ago and a chat box that came with your website are common blind spots."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How often should I run it?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Run it whenever something changes (new phone number, new website, new staff member) and once or twice a year otherwise."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Is anything I enter saved or sent?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "No. Your choices stay in your browser and are gone when you close the page. Copy or download the map if you want to keep it."
    }
   }
  ]
@@ -122,7 +146,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <link rel="preload" href="/assets/fonts/fraunces-latin-v38.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/fraunces-italic-latin-v38.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/site.css?v=a581551eaa">
-<link rel="stylesheet" href="/assets/tools.css?v=40ff517f10">
+<link rel="stylesheet" href="/assets/tools.css?v=ee66055a5d">
 </head>
 
 <body class="tool-page audience-trades">
@@ -196,10 +220,11 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <main id="main" tabindex="-1" class="tool-main">
 <div class="tool-crumbs" role="navigation" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/free-tools">Free Tools</a></li><li aria-current="page">Lead-path map</li></ol></div>
 <h1>Where can a customer reach you, and who sees it?</h1>
-<p class="tool-lede">List the ways customers reach you and see which ones have no owner. Nothing is sent or saved.</p>
+<p class="tool-lede">List every way a customer can reach you, who sees each one, and whether anyone replies the same day. You get a one-page map with the gaps and a fix for each, to copy, print or save. Nothing is sent or saved.</p>
 <section class="tool-panel" id="leadpath-tool" aria-label="Lead-path map">
-<div class="tool-field"><span class="tool-label" id="lp-aud-l">Who is this for?</span>
-<div class="tool-options" role="radiogroup" aria-labelledby="lp-aud-l"><label class="tool-option"><input type="radio" name="lp-aud" value="trades"> <span>Trades</span></label><label class="tool-option"><input type="radio" name="lp-aud" value="salons"> <span>Salons and clinics</span></label></div></div>
+<div class="tool-field"><label for="lp-biz">Business name (optional)</label><input type="text" id="lp-biz" maxlength="80" autocomplete="off" placeholder="Used only to label your map"></div>
+<div class="tool-field"><span class="tool-label" id="lp-aud-l">What kind of business? (optional)</span>
+<div class="tool-options" role="radiogroup" aria-labelledby="lp-aud-l"><label class="tool-option"><input type="radio" name="lp-aud" value="trades"> <span>Trades</span></label><label class="tool-option"><input type="radio" name="lp-aud" value="salons"> <span>Salons and clinics</span></label></div><p class="tool-hint">Changes the wording from &ldquo;job&rdquo; to &ldquo;booking&rdquo; in the fixes.</p></div>
 <p class="tool-label" style="font-weight:700;">Tick every way a customer can reach you</p>
 <div class="tool-channel" id="lp-box-phone"><label class="tool-check"><input type="checkbox" id="lp-on-phone"> <span>Phone calls</span></label>
 <div class="tool-channel-detail"><div class="tool-field"><label for="lp-who-phone">Who sees it?</label><select id="lp-who-phone"><option value="">Choose</option><option value="me">Me</option><option value="staff">Office or staff</option><option value="nobody">Nobody</option></select></div>
@@ -225,29 +250,47 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <div class="tool-channel" id="lp-box-chat"><label class="tool-check"><input type="checkbox" id="lp-on-chat"> <span>Website chat box</span></label>
 <div class="tool-channel-detail"><div class="tool-field"><label for="lp-who-chat">Who sees it?</label><select id="lp-who-chat"><option value="">Choose</option><option value="me">Me</option><option value="staff">Office or staff</option><option value="nobody">Nobody</option></select></div>
 <div class="tool-field"><span class="tool-label">Someone replies the same day?</span><div class="tool-options"><label class="tool-option"><input type="radio" name="lp-reply-chat" value="yes"> <span>Yes</span></label><label class="tool-option"><input type="radio" name="lp-reply-chat" value="no"> <span>No</span></label></div></div></div></div>
-<div class="tool-actions"><button type="button" class="tool-btn" id="leadpath-print">Print</button><button type="button" class="tool-btn tool-btn-ghost" id="leadpath-reset">Reset</button></div>
+<div class="tool-actions"><button type="button" class="tool-btn tool-btn-ghost" id="leadpath-reset">Reset</button></div>
 </section>
 <section class="tool-result tool-printable" aria-labelledby="leadpath-h" aria-live="polite">
 <h2 id="leadpath-h">Your lead-path map</h2>
 <div id="leadpath-result-body"></div>
+<div class="tool-actions tool-noprint"><button type="button" class="tool-btn" id="leadpath-copy">Copy map</button><button type="button" class="tool-btn tool-btn-ghost" id="leadpath-download">Download as text</button><button type="button" class="tool-btn tool-btn-ghost" id="leadpath-print">Print</button></div>
 </section>
 <section class="tool-section">
-<h2>How the lead-path map works</h2>
-<p>Choose trades or salons and clinics. Tick each way a customer can reach you. For each one, say who sees it and whether someone replies the same day. The list puts the channels with no owner or no same-day reply at the top.</p>
-<p>There is no score. The list is for you to print and talk through with your team.</p>
+<h2>How to use the result</h2>
+<ol>
+<li><strong>Fix &ldquo;no owner&rdquo; first.</strong> A channel nobody watches is where enquiries sit unseen. Put one name next to it, even if that name is yours.</li>
+<li><strong>Then fix &ldquo;no same-day reply&rdquo;.</strong> Pick a rule you can keep, such as &ldquo;every enquiry gets a reply before close of business&rdquo;, and write it down where staff will see it.</li>
+<li><strong>Test it yourself.</strong> Call, text, fill in the form and send a message from a personal account. Note how long each takes to reach a person.</li>
+<li><strong>Print the map and review it with whoever answers customers.</strong> Run it again after any change, such as a new phone, a new form or a new hire.</li>
+</ol>
+<p>The map has no score on purpose. It is a list of what to check, not a grade.</p>
+</section>
+<section class="tool-section">
+<h2>Worked example</h2>
+<div class="tool-example-box">
+<p><strong>Made-up business.</strong> Maple Ridge Plumbing ticks five channels and answers like this:</p>
+<div class="tool-table-wrap"><table class="tool-table"><thead><tr><th>Channel</th><th>Who sees it</th><th>Same-day reply</th></tr></thead><tbody>
+<tr><td>Phone calls</td><td>Me</td><td>No</td></tr>
+<tr><td>Voicemail</td><td>Nobody</td><td>No</td></tr>
+<tr><td>Text messages</td><td>Me</td><td>Yes</td></tr>
+<tr><td>Website contact form</td><td>Office or staff</td><td>Yes</td></tr>
+<tr><td>Email</td><td>Nobody</td><td>No</td></tr>
+</tbody></table></div>
+<p>The map flags voicemail and email as having no owner, and phone calls, voicemail and email as having no same-day reply. The owner picks one fix per channel: the office person checks voicemail at 10 am and 3 pm, the owner calls back missed calls on the way home, and email goes to a shared inbox that the office person clears daily. Text and the website form already work, so they stay as they are.</p>
+</div>
 </section>
 <section class="tool-section">
 <h2>Common questions</h2>
 <details><summary>What is a lead-path map?</summary><p>A lead-path map is a list of every way a customer can reach you, who sees each one, and whether someone replies the same day.</p></details>
-<details><summary>Is anything I enter saved or sent?</summary><p>No. Your choices stay in your browser and are gone when you close the page.</p></details>
 <details><summary>What does &quot;no owner&quot; mean?</summary><p>It means nobody is watching that channel, so a message there could sit unseen.</p></details>
+<details><summary>What counts as a same-day reply?</summary><p>A reply from a person, or a call back, on the day the customer got in touch. An automatic receipt does not count unless it also tells the customer when a person will reply, and you keep to that.</p></details>
+<details><summary>Which channels should I include?</summary><p>Every one where a customer could reach you, even if you rarely use it. Old email addresses, a social page you set up years ago and a chat box that came with your website are common blind spots.</p></details>
+<details><summary>How often should I run it?</summary><p>Run it whenever something changes (new phone number, new website, new staff member) and once or twice a year otherwise.</p></details>
+<details><summary>Is anything I enter saved or sent?</summary><p>No. Your choices stay in your browser and are gone when you close the page. Copy or download the map if you want to keep it.</p></details>
 </section>
-<section class="tool-cta" id="call">
-<h2>Want to talk it through?</h2>
-<p>See how we handle lead follow-up: <a href="/lead-follow-up">for trades</a> or <a href="/lead-follow-up-for-salons">for salons and clinics</a>.</p>
-<p>Leave a message and you'll get our text within minutes, and a call back fast.</p>
-<p><a href="tel:+16473605774" class="tool-call-link" onclick="window.dataLayer=window.dataLayer||[];window.dataLayer.push({event:'click_to_call'});">Call (647) 360-5774</a></p>
-</section>
+<p class="tool-softlink" id="lp-soft">Trueline IT also offers <a href="/lead-follow-up" id="lp-soft-link">Lead Follow-Up</a>.</p>
 </main>
 
 <footer class="site-footer">
@@ -266,45 +309,83 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </footer>
 
 <script>
+var TL = {
+  esc: function (s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); },
+  copy: function (text, btn) {
+    var label = btn ? (btn.getAttribute('data-label') || btn.textContent) : '';
+    if (btn) btn.setAttribute('data-label', label);
+    function done(ok) {
+      if (!btn) return;
+      btn.textContent = ok ? 'Copied' : 'Select the text and press Ctrl+C';
+      setTimeout(function () { btn.textContent = label; }, 2200);
+    }
+    function fallback() {
+      var t = document.createElement('textarea');
+      t.value = text; t.setAttribute('readonly', ''); t.style.position = 'fixed'; t.style.opacity = '0';
+      document.body.appendChild(t); t.select();
+      var ok = false;
+      try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+      document.body.removeChild(t); done(ok);
+    }
+    if (navigator.clipboard && window.isSecureContext) {
+      navigator.clipboard.writeText(text).then(function () { done(true); }, fallback);
+    } else { fallback(); }
+  },
+  download: function (name, text) {
+    var blob = new Blob([text], { type: 'text/plain;charset=utf-8' });
+    var url = URL.createObjectURL(blob);
+    var a = document.createElement('a');
+    a.href = url; a.download = name;
+    document.body.appendChild(a); a.click(); document.body.removeChild(a);
+    setTimeout(function () { URL.revokeObjectURL(url); }, 1000);
+  },
+  fmt: function (n) { return new Intl.NumberFormat('en-CA').format(n); }
+};
+
 (function () {
   var root = document.getElementById('leadpath-tool');
   var out = document.getElementById('leadpath-result-body');
   if (!root || !out) return;
   var CHANNELS = [
-    { id: 'phone', label: 'Phone calls', kind: 'phone' },
-    { id: 'voicemail', label: 'Voicemail', kind: 'phone' },
-    { id: 'text', label: 'Text messages', kind: 'text' },
-    { id: 'form', label: 'Website contact form', kind: 'web' },
-    { id: 'email', label: 'Email', kind: 'other' },
-    { id: 'social', label: 'Facebook or Instagram messages', kind: 'other' },
-    { id: 'gbp', label: 'Google Business Profile messages or calls', kind: 'other' },
-    { id: 'chat', label: 'Website chat box', kind: 'web' }
+    { id: 'phone', label: 'Phone calls' },
+    { id: 'voicemail', label: 'Voicemail' },
+    { id: 'text', label: 'Text messages' },
+    { id: 'form', label: 'Website contact form' },
+    { id: 'email', label: 'Email' },
+    { id: 'social', label: 'Facebook or Instagram messages' },
+    { id: 'gbp', label: 'Google Business Profile messages or calls' },
+    { id: 'chat', label: 'Website chat box' }
   ];
   var WHO = { me: 'Me', staff: 'Office or staff', nobody: 'Nobody' };
-  var LINKS = {
-    trades: {
-      phone: ['/missed-call-text-back', 'Missed-Call Text-Back'],
-      web: ['/website-chat-to-text', 'Website Chat'],
-      other: ['/speed-to-lead', 'Speed-to-Lead']
-    },
-    salons: {
-      phone: ['/ai-receptionist-for-salons', 'AI Receptionist for salons and clinics'],
-      web: ['/website-chat-for-salons', 'Website Chat for salons and clinics'],
-      other: ['/speed-to-lead-for-salons', 'Speed-to-Lead for salons and clinics']
-    }
+  var FIX_OWNER = {
+    phone: 'Name one person who checks the missed-call list and calls back. Check it at set times, for example mid-morning and before close.',
+    voicemail: 'Name one person who plays voicemail at set times. Say in your greeting what the caller can expect, and only promise what you keep.',
+    text: 'Move texts to a phone or inbox that a named person reads every day, or use one shared number that more than one person can see.',
+    form: 'Send form submissions to an inbox a named person reads daily. Submit a test form and time how long it takes to arrive.',
+    email: 'Name one person who clears the enquiry inbox daily. Retire any old addresses that nobody reads or forward them to the main inbox.',
+    social: 'Turn on message notifications on a phone someone carries, or name the person who checks the page inbox each day.',
+    gbp: 'Check which phone number your profile shows and that it rings to a person. Call it yourself and note who answers. Name who watches the calls and any messages.',
+    chat: 'Send chat alerts to a phone a named person carries. Outside working hours, show a message that says when someone will reply.'
   };
-  function esc(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); }
-  function list(items) { return '<ul>' + items.map(function (t) { return '<li>' + esc(t) + '</li>'; }).join('') + '</ul>'; }
+  var FIX_REPLY = {
+    phone: 'Set a rule that every missed call gets a call or text back the same day, and write it where staff will see it.',
+    voicemail: 'Set a rule that voicemails get a call back the same day. Check voicemail at least twice a day.',
+    text: 'Set a rule that every text gets a reply the same day, even if it only says when you will call.',
+    form: 'Set a rule that every form enquiry gets a reply the same day. A short human note that says when you will call is enough to start.',
+    email: 'Set a rule that new enquiries get a reply the same day. An auto-reply helps only if it says when a person will answer and you keep to it.',
+    social: 'Set a rule for replies to page messages the same day, or point people to a phone number or text line in your page intro.',
+    gbp: 'Make sure calls from your profile get answered or returned the same day. Add a missed-call routine for the number it shows.',
+    chat: 'Set a rule that every chat gets a reply the same day. If nobody can watch it, turn it off or make it collect a phone number.'
+  };
+  var text = '';
   function state() {
     var rows = [];
     CHANNELS.forEach(function (c) {
       var on = root.querySelector('#lp-on-' + c.id).checked;
-      var box = root.querySelector('#lp-box-' + c.id);
-      box.classList.toggle('is-on', on);
+      root.querySelector('#lp-box-' + c.id).classList.toggle('is-on', on);
       if (!on) return;
-      var who = root.querySelector('#lp-who-' + c.id).value;
       var rep = root.querySelector('input[name="lp-reply-' + c.id + '"]:checked');
-      rows.push({ c: c, who: who, reply: rep ? rep.value : '' });
+      rows.push({ c: c, who: root.querySelector('#lp-who-' + c.id).value, reply: rep ? rep.value : '' });
     });
     return rows;
   }
@@ -312,49 +393,66 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     var rows = state();
     var aud = root.querySelector('input[name="lp-aud"]:checked');
     aud = aud ? aud.value : '';
+    var soft = document.getElementById('lp-soft-link');
+    if (soft) { soft.setAttribute('href', aud === 'salons' ? '/lead-follow-up-for-salons' : '/lead-follow-up'); soft.textContent = aud === 'salons' ? 'Lead Follow-Up for salons and clinics' : 'Lead Follow-Up'; }
+    var biz = (document.getElementById('lp-biz').value || '').replace(/\s+/g, ' ').trim().slice(0, 80);
     if (!rows.length) {
       out.innerHTML = '<p class="tool-big">No channels ticked yet</p><p>Tick every way a customer can reach you. Then say who sees each one.</p>';
+      text = '';
       return;
     }
-    var noOwner = [], noReply = [], fine = [], todo = [];
+    var noun = aud === 'salons' ? 'booking request' : aud === 'trades' ? 'job enquiry' : 'enquiry';
+    var flagged = [], fine = [], todo = [];
     rows.forEach(function (r) {
-      var line = r.c.label;
-      if (!r.who || !r.reply) { todo.push(line); return; }
-      var flagged = false;
-      if (r.who === 'nobody') { noOwner.push(line); flagged = true; }
-      if (r.reply === 'no') { noReply.push(line); flagged = true; }
-      if (!flagged) fine.push(line + ' (' + WHO[r.who] + ')');
+      if (!r.who || !r.reply) { todo.push(r); return; }
+      var noOwner = r.who === 'nobody', noReply = r.reply === 'no';
+      if (noOwner || noReply) flagged.push({ r: r, noOwner: noOwner, noReply: noReply });
+      else fine.push(r);
     });
-    var html = '<p class="tool-big">' + (noOwner.length + noReply.length ? 'Check these first' : 'Nothing flagged so far') + '</p>';
-    if (noOwner.length) html += '<h3>These have no owner</h3>' + list(noOwner);
-    if (noReply.length) html += '<h3>These have no same-day reply</h3>' + list(noReply);
-    if (fine.length) html += '<h3>These have an owner and a same-day reply</h3>' + list(fine);
-    if (todo.length) html += '<h3>Still to answer</h3>' + list(todo);
-    // One next-step link, chosen by the flagged channels and the audience.
-    var flaggedRows = rows.filter(function (r) { return r.who === 'nobody' || r.reply === 'no'; });
-    if (flaggedRows.length) {
-      if (!aud) {
-        html += '<p class="tool-next">Next step: choose trades or salons and clinics above to see the page that fits.</p>';
-      } else {
-        var has = function (kinds) { return flaggedRows.some(function (r) { return kinds.indexOf(r.c.kind) > -1; }); };
-        var kind = aud === 'trades'
-          ? (has(['phone', 'text']) ? 'phone' : has(['web']) ? 'web' : 'other')
-          : (has(['phone']) ? 'phone' : has(['web']) ? 'web' : 'other');
-        var l = LINKS[aud][kind];
-        html += '<p class="tool-next">Next step: see <a href="' + l[0] + '">' + esc(l[1]) + '</a>.</p>';
-      }
+    var html = '<p class="tool-big">' + (flagged.length ? flagged.length + (flagged.length === 1 ? ' channel to fix' : ' channels to fix') : 'Nothing flagged so far') + '</p>';
+    if (biz) html += '<p><strong>Business:</strong> ' + TL.esc(biz) + '</p>';
+    html += '<h3>Your map</h3><div class="tool-table-wrap"><table class="tool-table"><thead><tr><th>Channel</th><th>Who sees it</th><th>Same-day reply</th></tr></thead><tbody>';
+    rows.forEach(function (r) {
+      html += '<tr><td>' + TL.esc(r.c.label) + '</td><td>' + (r.who ? TL.esc(WHO[r.who]) : 'Not answered') + '</td><td>' + (r.reply ? (r.reply === 'yes' ? 'Yes' : 'No') : 'Not answered') + '</td></tr>';
+    });
+    html += '</tbody></table></div>';
+    var fixes = [];
+    if (flagged.length) {
+      html += '<h3>What to fix</h3><ul>';
+      flagged.forEach(function (f) {
+        var steps = [];
+        if (f.noOwner) steps.push(FIX_OWNER[f.r.c.id]);
+        if (f.noReply) steps.push(FIX_REPLY[f.r.c.id]);
+        fixes.push({ label: f.r.c.label, why: (f.noOwner ? 'no owner' : '') + (f.noOwner && f.noReply ? ' and ' : '') + (f.noReply ? 'no same-day reply' : ''), steps: steps });
+        html += '<li><strong>' + TL.esc(f.r.c.label) + '</strong> (' + (f.noOwner ? 'no owner' : '') + (f.noOwner && f.noReply ? ', ' : '') + (f.noReply ? 'no same-day reply' : '') + ')<span class="tool-line">' + steps.map(TL.esc).join('<br>') + '</span></li>';
+      });
+      html += '</ul>';
     }
+    if (fine.length) html += '<h3>Working: has an owner and a same-day reply</h3><ul>' + fine.map(function (r) { return '<li>' + TL.esc(r.c.label) + ' (' + TL.esc(WHO[r.who]) + ')</li>'; }).join('') + '</ul>';
+    if (todo.length) html += '<h3>Still to answer</h3><ul>' + todo.map(function (r) { return '<li>' + TL.esc(r.c.label) + '</li>'; }).join('') + '</ul>';
+    if (flagged.length) html += '<p>After you fix these, send yourself a test ' + TL.esc(noun) + ' through each channel and time how long it takes to reach a person.</p>';
     out.innerHTML = html;
+    var t = 'LEAD-PATH MAP\n' + (biz ? 'Business: ' + biz + '\n' : '') + '\nCHANNEL | WHO SEES IT | SAME-DAY REPLY\n';
+    rows.forEach(function (r) { t += r.c.label + ' | ' + (r.who ? WHO[r.who] : 'Not answered') + ' | ' + (r.reply ? (r.reply === 'yes' ? 'Yes' : 'No') : 'Not answered') + '\n'; });
+    if (fixes.length) {
+      t += '\nWHAT TO FIX\n';
+      fixes.forEach(function (f) { t += '- ' + f.label + ' (' + f.why + ')\n  ' + f.steps.join('\n  ') + '\n'; });
+    }
+    if (fine.length) t += '\nWORKING\n' + fine.map(function (r) { return '- ' + r.c.label + ' (' + WHO[r.who] + ')'; }).join('\n') + '\n';
+    if (todo.length) t += '\nSTILL TO ANSWER\n' + todo.map(function (r) { return '- ' + r.c.label; }).join('\n') + '\n';
+    text = t;
   }
   root.addEventListener('change', render);
-  var reset = document.getElementById('leadpath-reset');
-  if (reset) reset.addEventListener('click', function () {
+  document.getElementById('lp-biz').addEventListener('input', render);
+  document.getElementById('leadpath-reset').addEventListener('click', function () {
     root.querySelectorAll('input[type="checkbox"], input[type="radio"]').forEach(function (i) { i.checked = false; });
     root.querySelectorAll('select').forEach(function (s) { s.value = ''; });
+    document.getElementById('lp-biz').value = '';
     render();
   });
-  var print = document.getElementById('leadpath-print');
-  if (print) print.addEventListener('click', function () { window.print(); });
+  document.getElementById('leadpath-copy').addEventListener('click', function (e) { if (text) TL.copy(text, e.currentTarget); });
+  document.getElementById('leadpath-download').addEventListener('click', function () { if (text) TL.download('lead-path-map.txt', text); });
+  document.getElementById('leadpath-print').addEventListener('click', function () { window.print(); });
   render();
 })();
 </script>
