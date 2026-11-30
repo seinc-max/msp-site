@@ -79,10 +79,9 @@ Plain-English guides. Each links to the matching service page.
 - AI Automation ROI: Shadow AI and Admin Costs: https://truelineit.com/blog/ai-automation-roi-guide
 - Staff Using ChatGPT With Client Files: A Policy Checklist: https://truelineit.com/blog/staff-use-chatgpt-with-client-files
 - PIPEDA and Staff AI Use: A Compliance Checklist: https://truelineit.com/blog/is-your-business-pipeda-compliant
-- Secure Voice AI for Law and Accounting Firms: https://truelineit.com/blog/voice-ai-law-accounting-confidentiality
-- The Cyber Insurance Trap in App Integrations: https://truelineit.com/blog/financial-integration-insurance-vulnerabilities
-- Zapier Alternatives: What to Check First: https://truelineit.com/blog/sovereign-zapier-alternatives-compliance
-- What Sovereign AI Means for Your Business: https://truelineit.com/blog/what-sovereign-ai-actually-means
+- AI Note-Takers on Client Calls: A Firm Checklist: https://truelineit.com/blog/voice-ai-law-accounting-confidentiality
+- Before You Connect an Automation Tool to Client Files: https://truelineit.com/blog/sovereign-zapier-alternatives-compliance
+- What Sovereign AI Means for Your Firm's Client Data: https://truelineit.com/blog/what-sovereign-ai-actually-means
 
 ## Contact
 Website: https://truelineit.com
