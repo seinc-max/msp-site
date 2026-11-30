@@ -184,13 +184,14 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <a href="tel:+16473605774" class="nav-cta" aria-label="Call (647) 360-5774" onclick="window.dataLayer=window.dataLayer||[];window.dataLayer.push({event:'click_to_call'});">Call (647) 360-5774</a>
 </nav>
 <main id="main" tabindex="-1" class="tool-main">
+<div class="tool-hero"><div class="tool-hero-in">
 <div class="tool-crumbs" role="navigation" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/free-tools">Free Tools</a></li><li aria-current="page">Estimate checklist</li></ol></div>
 <h1>Estimate checklist: what is your quote missing?</h1>
 <p class="tool-lede">Tick what your job estimate already covers. You get a finished checklist to copy, print or save, plus a ready-to-paste line for everything that is missing. Works for any trade.</p>
-<section class="tool-section tool-answer">
-<h2>What should an estimate checklist include?</h2>
-<p>This estimate checklist covers the customer and job address, the scope of work, materials and labour as lines, what is not included, start and finish timing, how long the quote stays open, payment terms, how changes are handled, your contact details and when you will check back.</p>
-</section>
+<p class="tool-trust">Free &middot; Nothing to sign up for &middot; Runs in your browser</p>
+</div></div>
+<div class="tool-body">
+<div class="tool-area">
 <section class="tool-panel" id="estimate-tool" aria-label="Estimate checklist">
 <h2>Tick what your estimate already covers</h2>
 <div class="tool-field"><label for="estimate-job">Job or customer (optional)</label><input type="text" id="estimate-job" maxlength="80" autocomplete="off" placeholder="For example: Water heater replacement, 14 Elm St"><p class="tool-hint">Only used to label your checklist. It is not sent anywhere.</p></div>
@@ -213,6 +214,12 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <h2 id="estimate-h">Your estimate checklist</h2>
 <div id="estimate-result-body"></div>
 <div class="tool-actions tool-noprint"><button type="button" class="tool-btn" id="estimate-copy">Copy checklist</button><button type="button" class="tool-btn tool-btn-ghost" id="estimate-download">Download as text</button><button type="button" class="tool-btn tool-btn-ghost" id="estimate-print">Print</button></div>
+</section>
+</div>
+<div class="tool-after">
+<section class="tool-section tool-answer">
+<h2>What should an estimate checklist include?</h2>
+<p>This estimate checklist covers the customer and job address, the scope of work, materials and labour as lines, what is not included, start and finish timing, how long the quote stays open, payment terms, how changes are handled, your contact details and when you will check back.</p>
 </section>
 <section class="tool-section">
 <h2>How to use the result</h2>
@@ -246,6 +253,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <details><summary>Can I print the list?</summary><p>Yes. Use the Print button and the printout shows only your checklist, not the rest of the page. You can also copy the checklist as text or save it to keep. Add the ready-to-paste lines for any gaps to your quote before you send it to the customer.</p></details>
 </section>
 <p class="tool-softlink">Trueline IT also offers <a href="/ai-estimate-drafts">AI Estimate Drafts</a> for trades businesses.</p>
+</div>
+</div>
 </main>
 
 <footer class="site-footer">
@@ -331,5 +340,6 @@ var TL = {
 })();
 </script>
 
+<script src="/assets/tool-shell.js" defer></script>
 </body>
 </html>

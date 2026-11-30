@@ -41,7 +41,7 @@ const CSS_VERSIONS = Object.fromEntries(VERSIONED_CSS.map((name) => [
   crypto.createHash('sha256').update(fs.readFileSync(path.join(ROOT, 'assets', name))).digest('hex').slice(0, 10),
 ]));
 
-const VERSIONED_JS = ['tools.js', 'qrcode.js'];
+const VERSIONED_JS = ['tools.js', 'qrcode.js', 'tool-shell.js'];
 const JS_VERSIONS = Object.fromEntries(VERSIONED_JS.map((name) => [
   name,
   crypto.createHash('sha256').update(fs.readFileSync(path.join(ROOT, 'assets', name))).digest('hex').slice(0, 10),
@@ -51,7 +51,7 @@ function stampAssets(html) {
   return html
     .replace(/(href="\/assets\/(site\.css|landing\.css|tools\.css))(\?v=[^"]*)?"/g,
       (match, prefix, name) => prefix + '?v=' + CSS_VERSIONS[name] + '"')
-    .replace(/(src="\/assets\/(tools\.js|qrcode\.js))(\?v=[^"]*)?"/g,
+    .replace(/(src="\/assets\/(tools\.js|qrcode\.js|tool-shell\.js))(\?v=[^"]*)?"/g,
       (match, prefix, name) => prefix + '?v=' + JS_VERSIONS[name] + '"');
 }
 
