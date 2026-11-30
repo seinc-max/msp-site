@@ -83,7 +83,7 @@
   /* ---------- copy / download / print ---------- */
   TL.copy = function (text, btn) {
     var label = btn ? (btn.getAttribute('data-label') || btn.textContent) : '';
-    if (btn) btn.setAttribute('data-label', label);
+    if (btn) { btn.setAttribute('data-label', label); btn.setAttribute('aria-live', 'polite'); }
     function done(ok) {
       if (!btn) return;
       btn.textContent = ok ? 'Copied' : 'Select the text and press Ctrl+C';
@@ -186,9 +186,15 @@
   /* ---------- the mount: form + result blocks ---------- */
   function optHtml(o, sel) { return '<option value="' + TL.esc(o.v) + '"' + (o.v === sel ? ' selected' : '') + '>' + TL.esc(o.l) + '</option>'; }
 
+  /* Input hints by field id (keyboard, autofill, capitals). A field can override with f.attrs. */
+  var ATTRS = {
+    biz: ' autocomplete="organization" autocapitalize="words"', org: ' autocomplete="organization" autocapitalize="words"',
+    me: ' autocomplete="given-name" autocapitalize="words"', sender: ' autocomplete="given-name" autocapitalize="words"', first: ' autocomplete="off" autocapitalize="words"',
+    link: ' inputmode="url" autocomplete="off" autocapitalize="off" spellcheck="false"', emnum: ' inputmode="tel" autocomplete="tel"'
+  };
   function fieldHtml(f, uid) {
     var id = uid + '-' + f.id, hint = f.hint ? '<p class="tool-hint" id="' + id + '-h">' + TL.esc(f.hint) + '</p>' : '';
-    var cap = f.type === 'number' ? '<p class="tool-hint tl-cap" id="' + id + '-cap" hidden></p>' : '';
+    var cap = f.type === 'number' ? '<p class="tool-hint tl-cap" id="' + id + '-cap" role="alert" hidden></p>' : '';
     var desc = f.hint ? ' aria-describedby="' + id + '-h"' : '';
     var h = '<div class="tool-field" data-field="' + f.id + '">';
     if (f.type === 'radio' || f.type === 'checks') {
@@ -202,17 +208,21 @@
     if (f.type === 'check') {
       return '<div class="tool-field" data-field="' + f.id + '"><label class="tool-check"><input type="checkbox" id="' + id + '"' + (f.value ? ' checked' : '') + '> <span>' + TL.esc(f.label) + '</span></label>' + hint + '</div>';
     }
-    h += '<label for="' + id + '">' + TL.esc(f.label) + '</label>';
+    var label = f.label, unit = '', unitWord = '', um = f.type === 'number' ? /\s*\(([$%])\)\s*$/.exec(label) : null;
+    if (um) { unit = um[1]; unitWord = unit === '$' ? 'in dollars' : 'in percent'; label = label.slice(0, um.index); h = '<div class="tool-field' + (unit === '%' ? ' is-pct' : '') + '" data-field="' + f.id + '">'; }
+    h += '<label for="' + id + '">' + TL.esc(label) + (unit ? ' <span class="sr-only">' + unitWord + '</span>' : '') + '</label>';
+    var extra = f.attrs != null ? f.attrs : (ATTRS[f.id] || '');
     if (f.type === 'select') {
       h += '<select id="' + id + '"' + desc + '>' + (f.options || []).map(function (o) { return optHtml(o, f.value); }).join('') + '</select>';
     } else if (f.type === 'textarea') {
-      h += '<textarea id="' + id + '" rows="' + (f.rows || 6) + '" maxlength="' + (f.maxlength || 2000) + '"' + desc + (f.placeholder ? ' placeholder="' + TL.esc(f.placeholder) + '"' : '') + '>' + TL.esc(f.value || '') + '</textarea>';
+      h += '<textarea id="' + id + '" rows="' + (f.rows || 6) + '" maxlength="' + (f.maxlength || 2000) + '" autocapitalize="sentences"' + desc + (f.placeholder ? ' placeholder="' + TL.esc(f.placeholder) + '"' : '') + '>' + TL.esc(f.value || '') + '</textarea>';
     } else if (f.type === 'number') {
-      h += '<input type="text" inputmode="decimal" autocomplete="off" id="' + id + '" value="' + TL.esc(f.value == null ? '' : f.value) + '"' + desc + (f.placeholder ? ' placeholder="' + TL.esc(f.placeholder) + '"' : '') + '>';
+      var inp = '<input type="text" inputmode="decimal" autocomplete="off" id="' + id + '" value="' + TL.esc(f.value == null ? '' : f.value) + '"' + desc + (f.placeholder ? ' placeholder="' + TL.esc(f.placeholder) + '"' : '') + '>';
+      h += unit ? '<div class="tool-unit-wrap is-num">' + inp + '<span class="tool-unit" aria-hidden="true">' + unit + '</span></div>' : inp;
     } else if (f.type === 'date') {
       h += '<input type="date" id="' + id + '" value="' + TL.esc(f.value || '') + '"' + desc + '>';
     } else {
-      h += '<input type="text" autocomplete="off" id="' + id + '" maxlength="' + (f.maxlength || 80) + '" value="' + TL.esc(f.value || '') + '"' + desc + (f.placeholder ? ' placeholder="' + TL.esc(f.placeholder) + '"' : '') + '>';
+      h += '<input type="text"' + (extra || ' autocomplete="off"') + ' id="' + id + '" maxlength="' + (f.maxlength || 80) + '" value="' + TL.esc(f.value || '') + '"' + desc + (f.placeholder ? ' placeholder="' + TL.esc(f.placeholder) + '"' : '') + '>';
     }
     return h + hint + cap + '</div>';
   }
@@ -221,11 +231,20 @@
   TL.mount = function (cfg) {
     var formEl = document.querySelector(cfg.form), outEl = document.querySelector(cfg.out);
     if (!formEl || !outEl) return null;
-    var uid = 'tl' + (++mountCount), blocks = [], timerId = null, edited = false;
+    var uid = 'tl' + (++mountCount), blocks = [], timerId = null, edited = false, leadDone = false;
 
+    /* Input card header: step badge + heading on the left, Reset on the right, the example pill on its own line below.
+       If the page has no panel heading, Reset and the pill stay under the fields as before. */
+    var panel = formEl.closest ? formEl.closest('.tool-panel') : null, ph = panel ? panel.querySelector(':scope > h2') : null, root = formEl, resetHtml = '<button type="button" class="tool-btn tool-btn-text tool-reset" data-act="reset">' + TL.esc(cfg.resetLabel || 'Reset') + '</button>',
+      pillHtml = cfg.exampleNote ? '<span class="tool-example" data-example>' + TL.esc(cfg.exampleNote) + '</span>' : '';
     formEl.innerHTML = cfg.fields.map(function (f) { return fieldHtml(f, uid); }).join('') +
-      '<div class="tool-actions tool-noprint"><button type="button" class="tool-btn tool-btn-ghost" data-act="reset">' + TL.esc(cfg.resetLabel || 'Reset') + '</button>' +
-      (cfg.exampleNote ? '<span class="tool-example" data-example>' + TL.esc(cfg.exampleNote) + '</span>' : '') + '</div>';
+      (ph ? '' : '<div class="tool-actions tool-noprint">' + resetHtml + pillHtml + '</div>');
+    if (ph) {
+      root = panel;
+      var head = document.createElement('div'); head.className = 'tool-card-head tool-noprint';
+      ph.parentNode.insertBefore(head, ph); head.appendChild(ph); head.insertAdjacentHTML('beforeend', resetHtml);
+      if (pillHtml) head.insertAdjacentHTML('afterend', '<div class="tool-pill-row tool-noprint">' + pillHtml + '</div>');
+    }
 
     function read() {
       var v = {};
@@ -240,11 +259,14 @@
         } else if (f.type === 'number') {
           var r = TL.num(document.getElementById(id).value, f.min == null ? 0 : f.min, f.max == null ? 1e9 : f.max);
           v[f.id] = r.value;
-          var capEl = document.getElementById(id + '-cap');
+          var capEl = document.getElementById(id + '-cap'), numEl = document.getElementById(id), rawTxt = numEl.value.trim();
+          /* Not a number at all (letters only): say so after the visitor leaves the box, never on first focus. */
+          var notNum = r.value === null && /[^\s\-.$,]/.test(rawTxt) && !/[0-9]/.test(rawTxt) && numEl.getAttribute('data-touched') === '1';
           if (capEl) {
-            capEl.hidden = !r.capped;
-            capEl.textContent = r.capped ? 'Value changed to stay between ' + TL.fmt(f.min == null ? 0 : f.min, 2) + ' and ' + TL.fmt(f.max == null ? 1e9 : f.max, 2) + '.' : '';
+            capEl.hidden = !(r.capped || notNum);
+            capEl.textContent = r.capped ? 'Value changed to stay between ' + TL.fmt(f.min == null ? 0 : f.min, 2) + ' and ' + TL.fmt(f.max == null ? 1e9 : f.max, 2) + '.' : (notNum ? 'Enter a number, for example 25.' : '');
           }
+          if (r.capped || notNum) numEl.setAttribute('aria-invalid', 'true'); else numEl.removeAttribute('aria-invalid');
         } else if (f.type === 'textarea') {
           v[f.id] = TL.cleanMulti(document.getElementById(id).value, f.maxlength || 2000);
         } else if (f.type === 'select' || f.type === 'date') {
@@ -258,13 +280,14 @@
     }
 
     function blockHtml(b, i) {
+      var leadCopy = b.text && !leadDone; if (leadCopy) leadDone = true;
       var h = '<div class="tool-block' + (b.className ? ' ' + b.className : '') + '" data-block="' + i + '"' + (b.id ? ' id="' + uid + '-' + b.id + '"' : '') + '>';
       h += '<h3>' + TL.esc(b.title) + '</h3>';
       if (b.note) h += '<p class="tool-meta">' + TL.esc(b.note) + '</p>';
       if (b.timer) h += '<p class="tool-meta tool-noprint tl-timer-row" data-timer="' + i + '"><span class="tl-est">' + b.timer.words + ' words: about ' + b.timer.seconds + ' seconds read aloud.</span> <span class="tl-flag ' + (b.timer.seconds > b.timer.target ? 'is-long' : 'is-ok') + '">' + (b.timer.seconds > b.timer.target ? 'Over ' + b.timer.target + ' seconds. Trim it.' : 'Under ' + b.timer.target + ' seconds.') + '</span></p>';
       h += b.html ? '<div class="tool-block-body">' + b.html + '</div>' : '<div class="tool-msg tool-block-body">' + TL.esc(b.text || '') + '</div>';
       h += '<div class="tool-actions tool-noprint">';
-      if (b.text) h += '<button type="button" class="tool-btn tool-btn-ghost" data-act="copy" data-i="' + i + '">Copy</button><button type="button" class="tool-btn tool-btn-ghost" data-act="txt" data-i="' + i + '">Download text</button>';
+      if (b.text) h += '<button type="button" class="tool-btn' + (leadCopy ? '' : ' tool-btn-ghost') + '" data-act="copy" data-i="' + i + '">Copy</button><button type="button" class="tool-btn tool-btn-ghost" data-act="txt" data-i="' + i + '">Download text</button>';
       if (b.csv) h += '<button type="button" class="tool-btn tool-btn-ghost" data-act="csv" data-i="' + i + '">Download CSV</button>';
       if (b.ics) h += '<button type="button" class="tool-btn tool-btn-ghost" data-act="ics" data-i="' + i + '">Download calendar file</button>';
       if (b.htmlFile) h += '<button type="button" class="tool-btn tool-btn-ghost" data-act="htmlfile" data-i="' + i + '">Download as web page</button>';
@@ -280,15 +303,15 @@
 
     function render() {
       stopTimer();
-      var v = read(), res = cfg.build(v, { fill: TL.fill, TL: TL }) || {};
+      var v = read(), res = cfg.build(v, { fill: TL.fill, TL: TL }) || {}; leadDone = false;
       blocks = res.blocks || [];
       var h = '';
       if (res.summary) h += '<div class="tool-summary">' + res.summary + '</div>';
       if (res.warnings && res.warnings.length) h += '<ul class="tool-warn">' + res.warnings.map(function (w) { return '<li>' + TL.esc(w) + '</li>'; }).join('') + '</ul>';
       h += blocks.map(blockHtml).join('');
-      h += '<div class="tool-actions tool-noprint tool-all"><button type="button" class="tool-btn" data-act="copyall">Copy everything</button><button type="button" class="tool-btn tool-btn-ghost" data-act="txtall">Download everything (.txt)</button><button type="button" class="tool-btn tool-btn-ghost" data-act="printall">Print everything</button></div>';
+      h += '<div class="tool-actions tool-noprint tool-all"><button type="button" class="tool-btn tool-btn-ghost" data-act="copyall">Copy everything</button><button type="button" class="tool-btn tool-btn-text" data-act="txtall">Download everything (.txt)</button><button type="button" class="tool-btn tool-btn-text" data-act="printall">Print everything</button></div>';
       outEl.innerHTML = h;
-      var ex = formEl.querySelector('[data-example]'); if (ex) ex.hidden = edited;
+      var ex = root.querySelector('[data-example]'); if (ex) ex.hidden = edited;
     }
 
     function stopTimer() { if (timerId) { clearInterval(timerId); timerId = null; } }
@@ -329,9 +352,12 @@
       edited = true;
       render();
     }
+    formEl.addEventListener('focusout', function (e) {
+      var t = e.target; if (t && t.tagName === 'INPUT' && t.type === 'text') { t.setAttribute('data-touched', '1'); var rv = t.value.trim(); if (t.getAttribute('inputmode') === 'decimal' && rv && !/[0-9]/.test(rv)) render(); }
+    });
     formEl.addEventListener('input', onChange);
     formEl.addEventListener('change', onChange);
-    formEl.addEventListener('click', function (e) {
+    root.addEventListener('click', function (e) {
       var btn = e.target.closest ? e.target.closest('[data-act="reset"]') : null; if (!btn) return;
       cfg.fields.forEach(function (f) {
         var wrap = formEl.querySelector('[data-field="' + f.id + '"]'), id = uid + '-' + f.id;

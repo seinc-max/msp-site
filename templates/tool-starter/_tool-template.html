@@ -141,15 +141,15 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <a href="tel:+16473605774" class="nav-cta" aria-label="Call (647) 360-5774" onclick="window.dataLayer=window.dataLayer||[];window.dataLayer.push({event:'click_to_call'});">Call (647) 360-5774</a>
 </nav>
 <main id="main" tabindex="-1" class="tool-main">
+<div class="tool-hero"><div class="tool-hero-in">
 <div class="tool-crumbs" role="navigation" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/free-tools">Free Tools</a></li><li aria-current="page">[[Short tool name]]</li></ol></div>
 <!-- SEO: exactly one H1 -->
 <h1>[[H1 with the primary keyword]]</h1>
 <p class="tool-lede">[[One or two sentences: what the user gets, with the keyword. Say nothing is uploaded or that there is nothing to sign up for, if true.]]</p>
-<!-- AEO: question H2 + a 40-60 word direct answer, then the tool -->
-<section class="tool-section tool-answer">
-<h2>[[What is a ...?]]</h2>
-<p>[[40-60 word direct answer. Same text as the first FAQPage answer. No filler, no invented facts.]]</p>
-</section>
+<p class="tool-trust">Free &middot; Nothing to sign up for &middot; Runs in your browser</p>
+</div></div>
+<div class="tool-body">
+<div class="tool-area">
 <section class="tool-panel" aria-label="[[Tool name]]">
 <h2>[[Input heading]]</h2>
 <div id="tool-form"></div>
@@ -157,6 +157,13 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <section class="tool-result tool-printable" aria-labelledby="result-h">
 <h2 id="result-h">[[Result heading]]</h2>
 <div id="tool-out"></div>
+</section>
+</div>
+<div class="tool-after">
+<!-- AEO: question H2 + a 40-60 word direct answer, then the tool -->
+<section class="tool-section tool-answer">
+<h2>[[What is a ...?]]</h2>
+<p>[[40-60 word direct answer. Same text as the first FAQPage answer. No filler, no invented facts.]]</p>
 </section>
 <section class="tool-section">
 <h2>How to use the result</h2>
@@ -186,6 +193,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </section>
 <!-- SXO: one soft text link to a service page. No form, no booking link, no "Book My AI Consultation". -->
 <p class="tool-softlink">Trueline IT also offers <a href="/[[service-page]]">[[service name]]</a> for businesses that want [[it]] done for them.</p>
+</div>
+</div>
 </main>
 
 <footer class="site-footer">
@@ -193,6 +202,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </footer>
 
 <script src="/assets/tools.js"></script>
+<script src="/assets/tool-shell.js" defer></script>
 <script>
 // Tool behaviour: TL.mount({ form, out, filename, fields, build }). See assets/tools.js and any page in templates/pages/free-tools.
 TL.mount({

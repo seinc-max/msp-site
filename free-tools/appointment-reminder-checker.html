@@ -176,7 +176,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <link rel="preload" href="/assets/fonts/fraunces-latin-v38.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/fraunces-italic-latin-v38.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/site.css?v=a581551eaa">
-<link rel="stylesheet" href="/assets/tools.css?v=ca41b0e179">
+<link rel="stylesheet" href="/assets/tools.css?v=ac2ebcf97c">
 </head>
 
 <body class="tool-page audience-salons">
@@ -248,13 +248,14 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <a href="tel:+16473605774" class="nav-cta" aria-label="Call (647) 360-5774" onclick="window.dataLayer=window.dataLayer||[];window.dataLayer.push({event:'click_to_call'});">Call (647) 360-5774</a>
 </nav>
 <main id="main" tabindex="-1" class="tool-main">
+<div class="tool-hero"><div class="tool-hero-in">
 <div class="tool-crumbs" role="navigation" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/free-tools">Free Tools</a></li><li aria-current="page">Appointment reminder checker</li></ol></div>
 <h1>Appointment reminder text checker</h1>
 <p class="tool-lede">For salons, clinics and any business that books appointments. Get a reminder schedule and copy-paste text messages with the character count for each, then paste your own reminder to check its length and what it says. Everything stays in your browser.</p>
-<section class="tool-section tool-answer">
-<h2>How many characters fit in one reminder text?</h2>
-<p>A text with only standard GSM-7 characters holds 160 characters, or 153 per part when it is longer. A text with any other character, such as an emoji or a curly quote, holds 70, or 67 per part. Carriers may count a little differently.</p>
-</section>
+<p class="tool-trust">Free &middot; Nothing to sign up for &middot; Runs in your browser</p>
+</div></div>
+<div class="tool-body">
+<div class="tool-area is-multi is-stack">
 <section class="tool-panel" id="plan-tool" aria-label="Reminder plan">
 <h2>1. Build your reminder plan</h2>
 <div class="tool-field"><label for="plan-biz">Business name</label><input type="text" id="plan-biz" maxlength="60" autocomplete="off" placeholder="For example: Rosewood Hair Studio"></div>
@@ -285,6 +286,12 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <section class="tool-result" id="check-result" aria-labelledby="reminder-h" aria-live="polite">
 <h2 id="reminder-h">Your result</h2>
 <div id="reminder-result-body"></div>
+</section>
+</div>
+<div class="tool-after">
+<section class="tool-section tool-answer">
+<h2>How many characters fit in one reminder text?</h2>
+<p>A text with only standard GSM-7 characters holds 160 characters, or 153 per part when it is longer. A text with any other character, such as an emoji or a curly quote, holds 70, or 67 per part. Carriers may count a little differently.</p>
 </section>
 <section class="tool-section">
 <h2>How to use the result</h2>
@@ -327,6 +334,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </ul>
 </section>
 <p class="tool-softlink">Trueline IT also offers <a href="/appointment-reminders-for-salons">Appointment Reminders for salons and clinics</a>.</p>
+</div>
+</div>
 </main>
 
 <footer class="site-footer">
@@ -515,5 +524,6 @@ var TL = {
 })();
 </script>
 
+<script src="/assets/tool-shell.js?v=a67f0cb3d3" defer></script>
 </body>
 </html>
