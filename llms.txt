@@ -100,7 +100,7 @@ Plain-English guides. Each links to the matching service page.
 - AI Policy Template for Professional Firms: https://truelineit.com/blog/ai-policy-template
 - PIPEDA and Staff AI Use: A Compliance Checklist: https://truelineit.com/blog/is-your-business-pipeda-compliant
 - AI Note-Takers on Client Calls: A Firm Checklist: https://truelineit.com/blog/voice-ai-law-accounting-confidentiality
-- Before You Connect an Automation Tool to Client Files: https://truelineit.com/blog/sovereign-zapier-alternatives-compliance
+- Before You Connect an Automation Tool to Client Files: https://truelineit.com/blog/before-you-connect-an-automation-tool-to-client-files
 - What Sovereign AI Means for Your Firm's Client Data: https://truelineit.com/blog/what-sovereign-ai-actually-means
 
 ## Contact

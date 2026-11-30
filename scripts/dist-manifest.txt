@@ -51,7 +51,7 @@ blog.html
 blog/staff-use-chatgpt-with-client-files.html
 blog/ai-automation-roi-guide.html
 blog/is-your-business-pipeda-compliant.html
-blog/sovereign-zapier-alternatives-compliance.html
+blog/before-you-connect-an-automation-tool-to-client-files.html
 blog/voice-ai-law-accounting-confidentiality.html
 blog/what-sovereign-ai-actually-means.html
 blog/what-is-missed-call-text-back.html
