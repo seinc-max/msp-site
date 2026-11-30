@@ -57,6 +57,10 @@ blog/what-is-missed-call-text-back.html
 blog/how-to-reply-to-google-reviews.html
 blog/how-to-get-more-google-reviews.html
 blog/how-to-follow-up-on-a-quote.html
+blog/what-is-accounts-payable-automation.html
+blog/what-is-ai-contract-review.html
+blog/how-to-optimize-google-business-profile.html
+blog/how-to-reduce-no-shows.html
 blog/website-for-contractors.html
 blog/ai-receptionist-for-salons.html
 blog/what-is-an-ai-receptionist.html
