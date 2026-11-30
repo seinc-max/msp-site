@@ -158,7 +158,8 @@ if (!css.includes('@keyframes fadeUp{from{opacity:1')) fail('hero fade still sta
 else pass('shared fadeUp stays opaque');
 if (css.includes('nav-pro-offer')) fail('header still has a professional-offer nav exception');
 const heroRule = '.hero-inner > *{\n    opacity: 1;\n    animation: none;\n  }';
-for (const file of ['index.html', 'about.html', 'privacy.html', 'terms.html', 'ai-exposure-score.html', 'blog/ai-automation-roi-guide.html']) {
+// 2026-11-29: the ROI guide is now a plain blog post with no hero block, so it is no longer in this list.
+for (const file of ['index.html', 'about.html', 'privacy.html', 'terms.html', 'ai-exposure-score.html']) {
   const html = read(file);
   if (!html.includes(heroRule)) fail(file + ' hero rule is not opaque with animation none');
   if (/hero-inner > \*\{[^}]*opacity:\s*0/.test(html)) fail(file + ' hero children still start at opacity 0');
