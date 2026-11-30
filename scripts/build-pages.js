@@ -635,6 +635,11 @@ function buildOne(rel) {
     if (hrefMatch && hrefMatch[1] === '#discovery-form') {
       sticky = sticky.replace('href="/fractional-ai-officer#discovery-form"', 'href="#discovery-form"');
     }
+    // Blog posts only (Atlas brief 2026-11-30): follow the post's own sticky target when it is /ai-governance.
+    // The shared partial and every non-blog page keep /fractional-ai-officer.
+    if (rel.startsWith('blog/') && hrefMatch && hrefMatch[1] === '/ai-governance#discovery-form') {
+      sticky = sticky.replace('href="/fractional-ai-officer#discovery-form"', 'href="/ai-governance#discovery-form"');
+    }
   }
   const slots = {
     head: parts.head,

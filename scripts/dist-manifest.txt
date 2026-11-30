@@ -62,6 +62,7 @@ blog/what-is-accounts-payable-automation.html
 blog/what-is-ai-contract-review.html
 blog/how-to-optimize-google-business-profile.html
 blog/how-to-reduce-no-shows.html
+blog/appointment-reminder-text-message-templates.html
 blog/website-for-contractors.html
 blog/ai-receptionist-for-salons.html
 blog/what-is-an-ai-receptionist.html
