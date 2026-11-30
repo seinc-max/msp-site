@@ -168,7 +168,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <link rel="preload" href="/assets/fonts/fraunces-latin-v38.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/fraunces-italic-latin-v38.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/site.css?v=a581551eaa">
-<link rel="stylesheet" href="/assets/tools.css?v=ca41b0e179">
+<link rel="stylesheet" href="/assets/tools.css?v=ac2ebcf97c">
 </head>
 
 <body class="tool-page audience-professional pro-cta-orange">
@@ -240,10 +240,16 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <a href="tel:+16473605774" class="nav-cta" aria-label="Call (647) 360-5774" onclick="window.dataLayer=window.dataLayer||[];window.dataLayer.push({event:'click_to_call'});">Call (647) 360-5774</a>
 </nav>
 <main id="main" tabindex="-1" class="tool-main">
+<div class="tool-hero"><div class="tool-hero-in">
 <div class="tool-crumbs" role="navigation" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/free-tools">Free Tools</a></li><li aria-current="page">Margin Leakage Calculator</li></ol></div>
 <h1>Margin leakage calculator</h1>
 <p class="tool-lede">Estimate the unbilled time leaving your law firm, accounting practice or advisory firm in a year. You get the figure, a what-if table and a list of what to change, to copy, print or save. The figure comes from the numbers you enter.</p>
+<p class="tool-trust">Free &middot; Nothing to sign up for &middot; Runs in your browser</p>
+</div></div>
+<div class="tool-body">
+<div class="tool-area">
 <section class="tool-panel" id="margin-tool" aria-label="Margin leakage calculator inputs">
+<h2>Your firm&rsquo;s numbers</h2>
 <p class="tool-hint" style="margin:0 0 14px;">The starting numbers are example inputs you can change.</p>
 <div class="tool-field"><label for="employees">People who handle client work</label><input type="number" id="employees" value="25" min="1" max="250" inputmode="numeric"></div>
 <div class="tool-field"><label for="salary">Average Annual Salary ($)</label><input type="number" id="salary" value="85000" min="1" max="300000" step="5000" inputmode="numeric"></div>
@@ -267,6 +273,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <div id="out-detail"></div>
 <div class="tool-actions tool-noprint"><button type="button" class="tool-btn" id="margin-copy">Copy summary</button><button type="button" class="tool-btn tool-btn-ghost" id="margin-download">Download as text</button><button type="button" class="tool-btn tool-btn-ghost" id="margin-print">Print</button></div>
 </section>
+</div>
+<div class="tool-after">
 <section class="tool-section">
 <h2>How to use the result</h2>
 <ol>
@@ -307,6 +315,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <details><summary>Are my numbers sent anywhere?</summary><p>No. The estimate is worked out in your browser. Nothing is sent or saved. Copy or download the summary if you want to keep it.</p></details>
 </section>
 <p class="tool-softlink">Trueline IT also offers <a href="/ai-governance">AI governance support</a> for professional firms.</p>
+</div>
+</div>
 </main>
 
 <footer class="site-footer">
@@ -429,5 +439,6 @@ var TL = {
 })();
 </script>
 
+<script src="/assets/tool-shell.js?v=a67f0cb3d3" defer></script>
 </body>
 </html>

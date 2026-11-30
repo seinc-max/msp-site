@@ -47,6 +47,7 @@ assets/openai-logo.svg
 assets/qrcode.js
 assets/site.css
 assets/tools.css
+assets/tool-shell.js
 assets/tools.js
 assets/tailwind.css
 blog.html
