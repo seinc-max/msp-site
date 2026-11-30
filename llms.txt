@@ -76,6 +76,11 @@ Plain-English guides. Each links to the matching service page.
 - How to Follow Up on a Quote: Scripts and Timing: https://truelineit.com/blog/how-to-follow-up-on-a-quote
 - How to Optimize Google Business Profile: A Checklist: https://truelineit.com/blog/how-to-optimize-google-business-profile
 - How to Reduce No-Shows: Reminder Texts and Timing: https://truelineit.com/blog/how-to-reduce-no-shows
+- What Is an After-Hours Answering Service? A Guide for Trades: https://truelineit.com/blog/what-is-an-after-hours-answering-service
+- Google Review Rules: A Plain-English Checklist: https://truelineit.com/blog/google-review-rules
+- How to Send an Overdue Invoice Reminder: https://truelineit.com/blog/how-to-send-an-overdue-invoice-reminder
+- What Is an AI Quote Generator for Trades?: https://truelineit.com/blog/what-is-an-ai-quote-generator
+- What Is a Lead Follow-Up System? A Guide for Trades: https://truelineit.com/blog/what-is-a-lead-follow-up-system
 
 ## Guides for property managers
 - What Is Accounts Payable Automation? A Property Manager Guide: https://truelineit.com/blog/what-is-accounts-payable-automation
@@ -88,6 +93,7 @@ Plain-English guides. Each links to the matching service page.
 - Blog index: https://truelineit.com/blog
 - AI Automation ROI: Shadow AI and Admin Costs: https://truelineit.com/blog/ai-automation-roi-guide
 - Staff Using ChatGPT With Client Files: A Policy Checklist: https://truelineit.com/blog/staff-use-chatgpt-with-client-files
+- AI Policy Template for Professional Firms: https://truelineit.com/blog/ai-policy-template
 - PIPEDA and Staff AI Use: A Compliance Checklist: https://truelineit.com/blog/is-your-business-pipeda-compliant
 - AI Note-Takers on Client Calls: A Firm Checklist: https://truelineit.com/blog/voice-ai-law-accounting-confidentiality
 - Before You Connect an Automation Tool to Client Files: https://truelineit.com/blog/sovereign-zapier-alternatives-compliance
