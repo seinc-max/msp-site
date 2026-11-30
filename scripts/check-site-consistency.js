@@ -133,6 +133,7 @@ function navOf(html) {
 function navLinks(nav) {
   // Ben voice 2026-11-27 staging review C5: a Blog link may sit after </details>, before the closing </div>.
   // Ben t2120u 2026-11-29: Blog and Free Tools (either order) may sit after </details>, before the closing </div>.
+  // Ben t2140u/t2141u 2026-11-29 8:46 PM ET: Blog is no longer in the header. Only Free Tools sits after </details> (0-2 allowed so the regex stays unchanged).
   const m = nav.match(/<div class="nav-links">[\s\S]*<\/details>\s*(?:<a href="\/(?:blog|free-tools)"[^>]*>(?:Blog|Free Tools)<\/a>\s*){0,2}<\/div>/);
   if (!m) return null;
   return [...new Set([...m[0].matchAll(/href="([^"]+)"/g)].map((x) => x[1]))].sort();
@@ -155,10 +156,11 @@ for (const f of pages) {
   if (/tl-nav-gated/.test(nav)) err(f, "nav is gated (menu hidden)");
   const links = navLinks(nav);
   if (!links) { err(f, "nav has no Services menu (nav-links/details)"); continue; }
-  // Ben voice 2026-11-27 staging review C5: Blog in the header nav and in the footer on every page.
-  if (!links.includes("/blog")) err(f, "header nav must link to /blog (C5)");
+  // Ben t2140u/t2141u 2026-11-29 8:46 PM ET: remove Blog from the top menu on desktop and mobile across all pages; keep it in the footer.
+  if (/href="\/blog"/.test(nav) || links.includes("/blog")) err(f, "header nav must NOT link to /blog (Ben t2140u/t2141u)");
+  // Ben voice 2026-11-27 staging review C5: Blog stays in the footer on every page.
   if (!/<footer[\s\S]*href="\/blog"[\s\S]*<\/footer>/.test(read(f))) err(f, "footer must link to /blog (C5)");
-  // Ben t2120u 2026-11-29: Free Tools sits after Blog in the header nav and in the footer links row on every page.
+  // Ben t2120u 2026-11-29: Free Tools sits in the header nav and in the footer links row on every page.
   if (!links.includes("/free-tools")) err(f, "header nav must link to /free-tools (t2120u)");
   if (!/<footer[\s\S]*href="\/free-tools"[\s\S]*<\/footer>/.test(read(f))) err(f, "footer must link to /free-tools (t2120u)");
   if (/nav-services-hub/.test(nav)) err(f, "nav must not carry a nav-services-hub subheading (Ben t2121u)");
