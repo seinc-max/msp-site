@@ -45,6 +45,7 @@ assets/landing.css
 assets/n8n-logo.svg
 assets/openai-logo.svg
 assets/site.css
+assets/tools.css
 assets/tailwind.css
 blog.html
 blog/staff-use-chatgpt-with-client-files.html
@@ -88,6 +89,9 @@ for-home-services.html
 for-law-firms-accountants-and-advisors.html
 fractional-ai-officer.html
 free-tools.html
+free-tools/estimate-checklist.html
+free-tools/lead-path-map.html
+free-tools/appointment-reminder-checker.html
 google-review-requests-for-salons.html
 google-review-requests.html
 index.html
