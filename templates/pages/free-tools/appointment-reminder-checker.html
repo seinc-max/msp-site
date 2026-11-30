@@ -21,14 +21,14 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <link rel="canonical" href="https://truelineit.com/free-tools/appointment-reminder-checker" />
 
 <!-- SEO: Meta -->
-<meta name="description" content="Appointment reminder text checker for salons and clinics. Count characters and SMS parts live and tick what your reminder says. Your text stays in your browser." />
+<meta name="description" content="Appointment reminder text checker. Get a reminder schedule and copy-paste texts with character counts, then check your own. Your text stays in your browser." />
 <meta name="robots" content="index, follow" />
 
 <!-- SEO: Open Graph -->
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://truelineit.com/free-tools/appointment-reminder-checker" />
 <meta property="og:title" content="Appointment Reminder Text Checker | Trueline IT" />
-<meta property="og:description" content="Appointment reminder text checker for salons and clinics. Count characters and SMS parts live and tick what your reminder says. Your text stays in your browser." />
+<meta property="og:description" content="Appointment reminder text checker. Get a reminder schedule and copy-paste texts with character counts, then check your own. Your text stays in your browser." />
 <meta property="og:image" content="https://truelineit.com/og-image-trades.jpg" />
 <meta property="og:image:width" content="2400" />
 <meta property="og:image:height" content="1260" />
@@ -37,7 +37,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <!-- SEO: Twitter Card -->
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="Appointment Reminder Text Checker | Trueline IT" />
-<meta name="twitter:description" content="Appointment reminder text checker for salons and clinics. Count characters and SMS parts live and tick what your reminder says. Your text stays in your browser." />
+<meta name="twitter:description" content="Appointment reminder text checker. Get a reminder schedule and copy-paste texts with character counts, then check your own. Your text stays in your browser." />
 <meta name="twitter:image" content="https://truelineit.com/og-image-trades.jpg" />
 
 <script type="application/ld+json">{
@@ -90,6 +90,30 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   },
   {
    "@type": "Question",
+   "name": "When should I send an appointment reminder?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "A common pattern is a confirmation right after booking, a reminder 24 to 48 hours before, and for longer lead times an earlier one about a week out. The plan above picks a schedule from how far ahead you usually book. Test what works for your clients."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Do I need permission to text clients?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "In most cases yes. In Canada, the Canadian Anti-Spam Legislation covers commercial electronic messages. In the US, the Telephone Consumer Protection Act covers texts sent with automated systems. This tool is not legal advice. Check the rules that apply to you or ask a lawyer."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Should reminders include an opt-out line?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Including “Reply STOP to opt out” is standard practice, and your messaging provider may require it. Keep it in your texts, and honour requests to stop."
+   }
+  },
+  {
+   "@type": "Question",
    "name": "Does the checker read my message?",
    "acceptedAnswer": {
     "@type": "Answer",
@@ -101,7 +125,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
    "name": "Is my message sent or saved?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "No. It stays in your browser and is never sent or stored."
+    "text": "No. Everything you type stays in your browser and is never sent or stored. Copy or download the plan if you want to keep it."
    }
   }
  ]
@@ -148,8 +172,22 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <main id="main" tabindex="-1" class="tool-main">
 <div class="tool-crumbs" role="navigation" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/free-tools">Free Tools</a></li><li aria-current="page">Appointment reminder checker</li></ol></div>
 <h1>Appointment reminder text checker</h1>
-<p class="tool-lede">For salons and clinics. Paste a reminder to see how many texts it takes and what it says. Your text stays in your browser.</p>
+<p class="tool-lede">For salons, clinics and any business that books appointments. Get a reminder schedule and copy-paste text messages with the character count for each, then paste your own reminder to check its length and what it says. Everything stays in your browser.</p>
+<section class="tool-panel" id="plan-tool" aria-label="Reminder plan">
+<h2>1. Build your reminder plan</h2>
+<div class="tool-field"><label for="plan-biz">Business name</label><input type="text" id="plan-biz" maxlength="60" autocomplete="off" placeholder="For example: Rosewood Hair Studio"></div>
+<div class="tool-field"><label for="plan-phone">Phone number clients can call (optional)</label><input type="text" id="plan-phone" maxlength="30" autocomplete="off" inputmode="tel" placeholder="Your business number"></div>
+<div class="tool-field"><label for="plan-lead">How far ahead are appointments usually booked?</label><select id="plan-lead"><option value="same">Same day or next day</option><option value="week" selected>2 to 7 days ahead</option><option value="long">More than a week ahead</option></select></div>
+<div class="tool-field"><span class="tool-label" id="plan-reply-l">Can clients reply to your texts?</span>
+<div class="tool-options" role="radiogroup" aria-labelledby="plan-reply-l"><label class="tool-option"><input type="radio" name="plan-reply" value="yes"> <span>Yes, someone reads replies</span></label><label class="tool-option"><input type="radio" name="plan-reply" value="no" checked> <span>No, they call instead</span></label></div><p class="tool-hint">Changes the wording of the confirm and change lines.</p></div>
+</section>
+<section class="tool-result tool-printable" aria-labelledby="plan-h" aria-live="polite">
+<h2 id="plan-h">Your reminder plan and texts</h2>
+<div id="plan-result-body"></div>
+<div class="tool-actions tool-noprint"><button type="button" class="tool-btn" id="plan-copy">Copy the plan and all texts</button><button type="button" class="tool-btn tool-btn-ghost" id="plan-download">Download as text</button><button type="button" class="tool-btn tool-btn-ghost" id="plan-print">Print</button></div>
+</section>
 <section class="tool-panel" id="reminder-tool" aria-label="Appointment reminder text checker">
+<h2>2. Check any reminder</h2>
 <div class="tool-field"><label for="reminder-text">Your reminder text</label><textarea id="reminder-text" autocomplete="off" spellcheck="true" placeholder="Paste or type your reminder here"></textarea>
 <p class="tool-hint">Your text stays in this browser. It is never sent or stored.</p></div>
 <p class="tool-label" style="font-weight:700;">Tick what your reminder says</p>
@@ -158,15 +196,34 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <label class="tool-check"><input type="checkbox"> <span>Gives the date and time</span></label>
 <label class="tool-check"><input type="checkbox"> <span>Says how to confirm</span></label>
 <label class="tool-check"><input type="checkbox"> <span>Says how to cancel or reschedule</span></label>
+<label class="tool-check"><input type="checkbox"> <span>Says how to opt out of texts</span></label>
 </div>
 <div class="tool-actions"><button type="button" class="tool-btn tool-btn-ghost" id="reminder-reset">Reset</button></div>
 </section>
-<section class="tool-result" aria-labelledby="reminder-h" aria-live="polite">
+<section class="tool-result" id="check-result" aria-labelledby="reminder-h" aria-live="polite">
 <h2 id="reminder-h">Your result</h2>
 <div id="reminder-result-body"></div>
 </section>
 <section class="tool-section">
-<h2>How the reminder checker works</h2>
+<h2>How to use the result</h2>
+<ol>
+<li><strong>Copy the texts into your booking or messaging system.</strong> Replace [First name], [Day, Date] and [Time] with the merge fields your system uses, or fill them in by hand.</li>
+<li><strong>Set the send times from the schedule.</strong> The schedule is a common pattern, not a rule. If your clients rarely forget, one reminder may be enough. If you see repeat no-shows, add the extra one.</li>
+<li><strong>Watch the part count.</strong> A text that runs past one part is sent as two or more messages. Shorten it, or take out the character that switched it to Unicode (for example a curly apostrophe or an emoji).</li>
+<li><strong>Check consent before you send.</strong> Text only people who have agreed to get texts from you, and keep the opt-out line. See the sources below.</li>
+</ol>
+<p>The counts use the placeholders as written. A longer name, date or business name will add characters, so leave a few characters of room under 160 if you want to stay in one text.</p>
+</section>
+<section class="tool-section">
+<h2>Worked example</h2>
+<div class="tool-example-box">
+<p><strong>Made-up business.</strong> Rosewood Hair Studio books most visits 2 to 7 days ahead and clients call to change. The plan suggests a confirmation at booking and a reminder 24 to 48 hours before. The reminder text reads:</p>
+<p>&ldquo;Hi [First name], a reminder from Rosewood Hair Studio: your appointment is [Day] at [Time]. Need to change it? Call [phone number]. Reply STOP to opt out.&rdquo;</p>
+<p>That is 154 characters with the placeholders, so it fits in one text with 6 characters to spare. A real first name and date wording will use some of that room. If a curly apostrophe or an emoji slips in, the checker shows that the message has switched to Unicode, where one text holds 70 characters, and names the character that did it.</p>
+</div>
+</section>
+<section class="tool-section">
+<h2>How the length count works</h2>
 <p>The count updates as you type. A text with only standard GSM-7 characters holds 160 characters, or 153 per part when it is longer. If any other character is present, such as an emoji or a curly quote, the text is counted as Unicode: 70 characters, or 67 per part. The result names the characters that switched it. Carriers may count a little differently.</p>
 <p>The tick-boxes are your own answers. The checker does not read your message to judge it.</p>
 </section>
@@ -174,15 +231,21 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <h2>Common questions</h2>
 <details><summary>How many characters fit in one reminder text?</summary><p>A text with only standard GSM-7 characters holds 160 characters, or 153 per part when it is longer. A text with any other character, such as an emoji or a curly quote, holds 70, or 67 per part. Carriers may count a little differently.</p></details>
 <details><summary>Why did my reminder count as more than one text?</summary><p>Either it is longer than one text holds, or one character switched it to Unicode. The result names the characters that switched it.</p></details>
+<details><summary>When should I send an appointment reminder?</summary><p>A common pattern is a confirmation right after booking, a reminder 24 to 48 hours before, and for longer lead times an earlier one about a week out. The plan above picks a schedule from how far ahead you usually book. Test what works for your clients.</p></details>
+<details><summary>Do I need permission to text clients?</summary><p>In most cases yes. In Canada, the Canadian Anti-Spam Legislation covers commercial electronic messages. In the US, the Telephone Consumer Protection Act covers texts sent with automated systems. This tool is not legal advice. Check the rules that apply to you or ask a lawyer.</p></details>
+<details><summary>Should reminders include an opt-out line?</summary><p>Including &ldquo;Reply STOP to opt out&rdquo; is standard practice, and your messaging provider may require it. Keep it in your texts, and honour requests to stop.</p></details>
 <details><summary>Does the checker read my message?</summary><p>No. The tick-boxes are your own answers. The checker only counts characters.</p></details>
-<details><summary>Is my message sent or saved?</summary><p>No. It stays in your browser and is never sent or stored.</p></details>
+<details><summary>Is my message sent or saved?</summary><p>No. Everything you type stays in your browser and is never sent or stored. Copy or download the plan if you want to keep it.</p></details>
 </section>
-<section class="tool-cta" id="call">
-<h2>Questions about your reminders?</h2>
-<p>See how we handle <a href="/appointment-reminders-for-salons">appointment reminders for salons and clinics</a>.</p>
-<p>Leave a message and you'll get our text within minutes, and a call back fast.</p>
-<p><a href="tel:+16473605774" class="tool-call-link" onclick="window.dataLayer=window.dataLayer||[];window.dataLayer.push({event:'click_to_call'});">Call (647) 360-5774</a></p>
+<section class="tool-section tool-sources">
+<h2>Sources</h2>
+<ul>
+<li>Character limits: <a href="https://www.etsi.org/deliver/etsi_ts/123000_123099/123038/" rel="noopener" target="_blank">ETSI TS 123 038, GSM 7-bit default alphabet and SMS character sets</a>.</li>
+<li>Canada: <a href="https://laws-lois.justice.gc.ca/eng/acts/E-1.6/FullText.html" rel="noopener" target="_blank">Government of Canada, Canada&rsquo;s Anti-Spam Legislation (S.C. 2010, c. 23)</a>.</li>
+<li>US: <a href="https://www.law.cornell.edu/uscode/text/47/227" rel="noopener" target="_blank">47 U.S. Code &sect; 227, Telephone Consumer Protection Act (Legal Information Institute)</a>.</li>
+</ul>
 </section>
+<p class="tool-softlink">Trueline IT also offers <a href="/appointment-reminders-for-salons">Appointment Reminders for salons and clinics</a>.</p>
 </main>
 
 <footer class="site-footer">
@@ -190,16 +253,49 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </footer>
 
 <script>
+var TL = {
+  esc: function (s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); },
+  copy: function (text, btn) {
+    var label = btn ? (btn.getAttribute('data-label') || btn.textContent) : '';
+    if (btn) btn.setAttribute('data-label', label);
+    function done(ok) {
+      if (!btn) return;
+      btn.textContent = ok ? 'Copied' : 'Select the text and press Ctrl+C';
+      setTimeout(function () { btn.textContent = label; }, 2200);
+    }
+    function fallback() {
+      var t = document.createElement('textarea');
+      t.value = text; t.setAttribute('readonly', ''); t.style.position = 'fixed'; t.style.opacity = '0';
+      document.body.appendChild(t); t.select();
+      var ok = false;
+      try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+      document.body.removeChild(t); done(ok);
+    }
+    if (navigator.clipboard && window.isSecureContext) {
+      navigator.clipboard.writeText(text).then(function () { done(true); }, fallback);
+    } else { fallback(); }
+  },
+  download: function (name, text) {
+    var blob = new Blob([text], { type: 'text/plain;charset=utf-8' });
+    var url = URL.createObjectURL(blob);
+    var a = document.createElement('a');
+    a.href = url; a.download = name;
+    document.body.appendChild(a); a.click(); document.body.removeChild(a);
+    setTimeout(function () { URL.revokeObjectURL(url); }, 1000);
+  },
+  fmt: function (n) { return new Intl.NumberFormat('en-CA').format(n); }
+};
+
 (function () {
   var ta = document.getElementById('reminder-text');
   var out = document.getElementById('reminder-result-body');
   var tool = document.getElementById('reminder-tool');
-  if (!ta || !out || !tool) return;
+  var plan = document.getElementById('plan-result-body');
+  if (!ta || !out || !tool || !plan) return;
   // GSM-7 basic set and extension set (extension characters take two places).
   var BASIC = '@£$¥èéùìòÇ\nØø\rÅåΔ_ΦΓΛΩΠΨΣΘΞÆæßÉ !"#¤%&\'()*+,-./0123456789:;<=>?¡ABCDEFGHIJKLMNOPQRSTUVWXYZÄÖÑÜ§¿' + 'abcdefghijklmnopqrstuvwxyzäöñüà';
   var EXT = '^{}\\[~]|€\f';
-  var NAMES = { '’': 'curly apostrophe', '‘': 'curly apostrophe', '“': 'curly quote', '”': 'curly quote', '–': 'en dash', '—': 'em dash', '…': 'ellipsis', ' ': 'non-breaking space', 'á': 'a with accent (á)', 'í': 'i with accent (í)', 'ó': 'o with accent (ó)', 'ú': 'u with accent (ú)', 'ê': 'e with accent (ê)', 'ç': 'c with cedilla (ç)' };
-  function esc(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); }
+  var NAMES = { '’': 'curly apostrophe', '‘': 'curly apostrophe', '“': 'curly quote', '”': 'curly quote', '–': 'en dash', '—': 'em dash', '…': 'ellipsis', ' ': 'non-breaking space', 'á': 'a with accent (á)', 'í': 'i with accent (í)', 'ó': 'o with accent (ó)', 'ú': 'u with accent (ú)', 'ê': 'e with accent (ê)', 'ç': 'c with cedilla (ç)' };
   function isEmoji(ch) { return ch.codePointAt(0) > 0xffff || /[☀-➿️]/.test(ch); }
   function analyse(text) {
     var chars = Array.from(text);
@@ -217,7 +313,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     return { count: chars.length, unicode: unicode, odd: odd, size: size, parts: parts };
   }
   function nameOf(ch) { return isEmoji(ch) ? 'emoji ' + ch : (NAMES[ch] ? ch + ' (' + NAMES[ch] + ')' : ch + ' (U+' + ch.codePointAt(0).toString(16).toUpperCase() + ')'); }
-  function render() {
+
+  // Part 2: the checker
+  function renderCheck() {
     var a = analyse(ta.value);
     var html = '';
     if (!a.count) {
@@ -225,7 +323,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     } else {
       html += '<p class="tool-big">' + a.count + (a.count === 1 ? ' character' : ' characters') + ', ' + a.parts + (a.parts === 1 ? ' text' : ' texts') + '</p>';
       if (a.unicode) {
-        html += '<p>This message uses Unicode, so one text holds 70 characters and each part of a longer message holds 67. Characters that switched it: ' + esc(a.odd.map(nameOf).join(', ')) + '. Counted length: ' + a.size + '.</p>';
+        html += '<p>This message uses Unicode, so one text holds 70 characters and each part of a longer message holds 67. Characters that switched it: ' + TL.esc(a.odd.map(nameOf).join(', ')) + '. Counted length: ' + a.size + '.</p>';
       } else {
         html += '<p>This message uses the standard GSM-7 set, so one text holds 160 characters and each part of a longer message holds 153. Counted length: ' + a.size + '.</p>';
       }
@@ -237,20 +335,91 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       var label = boxes[i].closest('label').querySelector('span').textContent;
       (boxes[i].checked ? covered : notYet).push(label);
     }
-    html += '<h3>Covered</h3>' + (covered.length ? '<ul>' + covered.map(function (t) { return '<li>' + esc(t) + '</li>'; }).join('') + '</ul>' : '<p>Nothing ticked yet.</p>');
-    html += '<h3>Not mentioned yet</h3>' + (notYet.length ? '<ul>' + notYet.map(function (t) { return '<li>' + esc(t) + '</li>'; }).join('') + '</ul>' : '<p>Everything on the list is covered.</p>');
-    html += '<p class="tool-next">Next step: see <a href="/appointment-reminders-for-salons">Appointment Reminders for salons and clinics</a>.</p>';
+    html += '<h3>Covered</h3>' + (covered.length ? '<ul>' + covered.map(function (t) { return '<li>' + TL.esc(t) + '</li>'; }).join('') + '</ul>' : '<p>Nothing ticked yet.</p>');
+    html += '<h3>Not mentioned yet</h3>' + (notYet.length ? '<ul>' + notYet.map(function (t) { return '<li>' + TL.esc(t) + '</li>'; }).join('') + '</ul>' : '<p>Everything on the list is covered.</p>');
     out.innerHTML = html;
   }
-  ta.addEventListener('input', render);
-  tool.addEventListener('change', render);
-  var reset = document.getElementById('reminder-reset');
-  if (reset) reset.addEventListener('click', function () {
+
+  // Part 1: the plan and templates
+  var SCHEDULE = {
+    same: [
+      ['Right after booking', 'confirm'],
+      ['2 to 3 hours before', 'sameday']
+    ],
+    week: [
+      ['Right after booking', 'confirm'],
+      ['24 to 48 hours before', 'reminder'],
+      ['Morning of the appointment (optional)', 'sameday']
+    ],
+    long: [
+      ['Right after booking', 'confirm'],
+      ['About a week before', 'weekahead'],
+      ['24 to 48 hours before', 'reminder'],
+      ['Morning of the appointment (optional)', 'sameday']
+    ]
+  };
+  var planText = '';
+  function clean(v, max) { return String(v || '').replace(/\s+/g, ' ').trim().slice(0, max); }
+  function templates() {
+    var B = clean(document.getElementById('plan-biz').value, 60) || '[Business name]';
+    var P = clean(document.getElementById('plan-phone').value, 30) || '[phone number]';
+    var reply = document.querySelector('input[name="plan-reply"]:checked').value === 'yes';
+    var STOP = ' Reply STOP to opt out.';
+    var change = reply ? 'Reply C to confirm or R to reschedule.' : 'Need to change it? Call ' + P + '.';
+    return {
+      confirm: { title: 'Confirmation', msg: 'Hi [First name], you\'re booked with ' + B + ' on [Day, Date] at [Time]. ' + (reply ? 'Reply C to confirm or R to reschedule.' : 'To change it, call ' + P + '.') + STOP },
+      weekahead: { title: 'One week ahead', msg: 'Hi [First name], this is ' + B + '. Your appointment is [Day, Date] at [Time]. ' + change + STOP },
+      reminder: { title: 'Reminder', msg: 'Hi [First name], a reminder from ' + B + ': your appointment is [Day] at [Time]. ' + change + STOP },
+      sameday: { title: 'Same-day reminder', msg: 'Hi [First name], see you today at [Time] at ' + B + '. ' + (reply ? 'Running late? Reply here.' : 'Running late? Call ' + P + '.') + STOP },
+      noshow: { title: 'After a missed appointment', msg: 'Hi [First name], we missed you today at ' + B + '. ' + (reply ? 'Reply with a day that works and we will rebook you.' : 'Call ' + P + ' and we will rebook you.') + STOP }
+    };
+  }
+  function renderPlan() {
+    var T = templates();
+    var lead = document.getElementById('plan-lead').value;
+    var steps = SCHEDULE[lead].concat([['After a missed appointment, the same day', 'noshow']]);
+    var html = '<h3>Send these</h3><div class="tool-table-wrap"><table class="tool-table"><thead><tr><th>When</th><th>Text</th></tr></thead><tbody>';
+    steps.forEach(function (s) { html += '<tr><td>' + TL.esc(s[0]) + '</td><td>' + TL.esc(T[s[1]].title) + '</td></tr>'; });
+    html += '</tbody></table></div><h3>Copy-paste texts</h3>';
+    var txt = 'APPOINTMENT REMINDER PLAN\n\n';
+    steps.forEach(function (s) { txt += s[0] + ': ' + T[s[1]].title + '\n'; });
+    txt += '\nTEXTS (the counts use the placeholders as written)\n';
+    steps.forEach(function (s, i) {
+      var t = T[s[1]], a = analyse(t.msg);
+      var meta = a.count + ' characters, ' + a.parts + (a.parts === 1 ? ' text' : ' texts');
+      html += '<div class="tool-template"><h4>' + TL.esc(t.title) + '</h4><p class="tool-when">' + TL.esc(s[0]) + '</p><p class="tool-msg" id="tpl-msg-' + i + '">' + TL.esc(t.msg) + '</p><p class="tool-meta">' + meta + (a.unicode ? ' (Unicode: ' + TL.esc(a.odd.map(nameOf).join(', ')) + ')' : '') + '</p><div class="tool-noprint"><button type="button" class="tool-btn tool-btn-ghost" data-copy="' + i + '">Copy this text</button> <button type="button" class="tool-btn tool-btn-ghost" data-load="' + i + '">Check it below</button></div></div>';
+      txt += '\n' + t.title + ' (' + s[0] + ')\n' + t.msg + '\n[' + meta + ']\n';
+    });
+    plan.innerHTML = html;
+    plan._msgs = steps.map(function (s) { return T[s[1]].msg; });
+    planText = txt;
+  }
+  plan.addEventListener('click', function (e) {
+    var b = e.target.closest('button');
+    if (!b) return;
+    if (b.hasAttribute('data-copy')) TL.copy(plan._msgs[Number(b.getAttribute('data-copy'))], b);
+    if (b.hasAttribute('data-load')) {
+      ta.value = plan._msgs[Number(b.getAttribute('data-load'))];
+      renderCheck();
+      tool.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  });
+  var planRoot = document.getElementById('plan-tool');
+  planRoot.addEventListener('input', renderPlan);
+  planRoot.addEventListener('change', renderPlan);
+  document.getElementById('plan-copy').addEventListener('click', function (e) { TL.copy(planText, e.currentTarget); });
+  document.getElementById('plan-download').addEventListener('click', function () { TL.download('appointment-reminder-plan.txt', planText); });
+  document.getElementById('plan-print').addEventListener('click', function () { window.print(); });
+
+  ta.addEventListener('input', renderCheck);
+  tool.addEventListener('change', renderCheck);
+  document.getElementById('reminder-reset').addEventListener('click', function () {
     ta.value = '';
     tool.querySelectorAll('input[type="checkbox"]').forEach(function (c) { c.checked = false; });
-    render();
+    renderCheck();
   });
-  render();
+  renderPlan();
+  renderCheck();
 })();
 </script>
 
