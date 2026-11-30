@@ -41,9 +41,18 @@ const CSS_VERSIONS = Object.fromEntries(VERSIONED_CSS.map((name) => [
   crypto.createHash('sha256').update(fs.readFileSync(path.join(ROOT, 'assets', name))).digest('hex').slice(0, 10),
 ]));
 
+const VERSIONED_JS = ['tools.js', 'qrcode.js'];
+const JS_VERSIONS = Object.fromEntries(VERSIONED_JS.map((name) => [
+  name,
+  crypto.createHash('sha256').update(fs.readFileSync(path.join(ROOT, 'assets', name))).digest('hex').slice(0, 10),
+]));
+
 function stampAssets(html) {
-  return html.replace(/(href="\/assets\/(site\.css|landing\.css|tools\.css))(\?v=[^"]*)?"/g,
-    (match, prefix, name) => prefix + '?v=' + CSS_VERSIONS[name] + '"');
+  return html
+    .replace(/(href="\/assets\/(site\.css|landing\.css|tools\.css))(\?v=[^"]*)?"/g,
+      (match, prefix, name) => prefix + '?v=' + CSS_VERSIONS[name] + '"')
+    .replace(/(src="\/assets\/(tools\.js|qrcode\.js))(\?v=[^"]*)?"/g,
+      (match, prefix, name) => prefix + '?v=' + JS_VERSIONS[name] + '"');
 }
 
 const LANDING = new Set([
@@ -101,6 +110,15 @@ const TOOLS = new Set([
   'free-tools/estimate-checklist.html',
   'free-tools/lead-path-map.html',
   'free-tools/appointment-reminder-checker.html',
+  // Ben t2216u 2026-11-30: eight more free tools on the shared engine (assets/tools.js).
+  'free-tools/google-review-card.html',
+  'free-tools/voicemail-greeting.html',
+  'free-tools/markup-vs-margin.html',
+  'free-tools/cancellation-policy.html',
+  'free-tools/intake-consent-forms.html',
+  'free-tools/ai-use-policy.html',
+  'free-tools/quote-follow-up-messages.html',
+  'free-tools/texting-rules.html',
 ]);
 const INFO = new Set(['about.html', 'terms.html', 'privacy.html']);
 const PAGE = new Set([
