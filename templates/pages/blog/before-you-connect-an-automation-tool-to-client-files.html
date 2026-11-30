@@ -151,10 +151,81 @@ body{
     "@id": "https://truelineit.com/#organization"
   },
   "datePublished": "2026-07-02",
-  "dateModified": "2026-11-29"
+  "dateModified": "2026-11-30"
 }
 </script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Why does it matter where an automation tool sends client data?","acceptedAnswer":{"@type":"Answer","text":"When an automation tool handles invoices or client emails on servers in another country, that country's courts and authorities may be able to access the data. A contract cannot override those laws. You stay accountable under PIPEDA either way, and may need to tell clients."}},{"@type":"Question","name":"Do automation tools use AI on client data?","acceptedAnswer":{"@type":"Answer","text":"Many now do. Features such as summaries, drafting or data matching may send your client content to an AI model run by the tool's vendor or a third party. Check whether each AI feature is on by default, where it sends data, and whether you can turn it off."}},{"@type":"Question","name":"Who should approve a new automation tool?","acceptedAnswer":{"@type":"Answer","text":"Someone named at the firm, before anyone connects client files. The approver checks where data goes, which AI features are on, and what the vendor's terms say, then adds the tool to a written list. Staff should not connect a tool on their own."}}]}</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Why does it matter where an automation tool sends client data?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "When an automation tool handles invoices or client emails on servers in another country, that country's courts and authorities may be able to access the data. A contract cannot override those laws. You stay accountable under PIPEDA either way, and may need to tell clients."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do automation tools use AI on client data?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Many now do. Features such as summaries, drafting or data matching may send your client content to an AI model run by the tool's vendor or a third party. Check whether each AI feature is on by default, where it sends data, and whether you can turn it off."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Who should approve a new automation tool?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Someone named at the firm, before anyone connects client files. The approver checks where data goes, which AI features are on, and what the vendor's terms say, then adds the tool to a written list. Staff should not connect a tool on their own."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I need to vet free tools too?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Free tools often make money from data, and staff add them without asking. Use the same checklist."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How often should I review the list?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "At least once or twice a year, and any time a vendor changes its terms or adds AI features."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What if a tool is already connected?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Run the checklist now. If it fails, disconnect it, or restrict what it can reach, and record what you did."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does a vendor’s security certificate answer these questions?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Not by itself. A certificate covers the vendor’s own controls. It does not say where your data goes or whether it is used for AI. Ask the specific questions."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Who should approve a new tool in a small firm?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "One named person, such as a partner or the office manager. Choose one, so that approval is not left to whoever is keenest."
+      }
+    }
+  ]
+}
+</script>
     <script>
       // Capture GCLID from the URL parameters for Server-Side Offline Conversions
       const urlParamsAuth = new URLSearchParams(window.location.search);
@@ -213,7 +284,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 <section class="blog-hero">
   <h1>Before you connect an automation tool to client files: what to check</h1>
-  <div class="blog-meta">Published July 2, 2026 | By Trueline IT | Updated November 29, 2026 | 4-minute read</div>
+  <div class="blog-meta">Published July 2, 2026 | By Trueline IT | Updated November 29, 2026 | 5-minute read</div>
 </section>
 
 <section class="blog-container">
@@ -240,6 +311,52 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <p>Many now do. Features such as summaries, drafting or data matching may send your client content to an AI model run by the tool's vendor or a third party. Check whether each AI feature is on by default, where it sends data, and whether you can turn it off.</p>
 <h2>Who should approve a new automation tool?</h2>
 <p>Someone named at the firm, before anyone connects client files. The approver checks where data goes, which AI features are on, and what the vendor's terms say, then adds the tool to a written list. Staff should not connect a tool on their own.</p>
+<h2>How do you vet an automation tool, step by step?</h2>
+<ol>
+<li><strong>Name the job.</strong> Write one sentence: “This tool will move X from Y to Z.” If you cannot say it plainly, the scope is too loose.</li>
+<li><strong>List the data it will touch.</strong> Client names, emails, files, invoices, notes. Mark anything confidential or sensitive.</li>
+<li><strong>Find out where it runs.</strong> Look at the vendor’s privacy policy and data processing terms for where data is processed and stored, and which sub-processors it uses.</li>
+<li><strong>Check the AI features.</strong> Find out which ones are on by default, and what they send to which model.</li>
+<li><strong>Check what the tool can reach.</strong> Give it the narrowest access that does the job, such as one folder and not the whole drive.</li>
+<li><strong>Read the exit terms.</strong> How do you get your data back, and how is it deleted?</li>
+<li><strong>Test with dummy data.</strong> Run it on fake client files first.</li>
+<li><strong>Write it down.</strong> Add the tool to your approved list, with the date, the approver and the review date.</li>
+</ol>
+<h2>Copy this approval record</h2>
+<div class="table-scroll"><table>
+<thead><tr><th>Field</th><th>Example entry</th></tr></thead>
+<tbody>
+<tr><td>Tool and vendor</td><td>Invoice-sync tool, made-up vendor</td></tr>
+<tr><td>What it does</td><td>Copies invoices from the shared mailbox to the accounting system</td></tr>
+<tr><td>Data it touches</td><td>Client names, invoice amounts</td></tr>
+<tr><td>Where data is processed</td><td>(from the vendor’s terms: country, sub-processors)</td></tr>
+<tr><td>AI features</td><td>Off / On (what is sent, and where)</td></tr>
+<tr><td>Access given</td><td>One mailbox, read only</td></tr>
+<tr><td>Approved by and date</td><td>(name, date)</td></tr>
+<tr><td>Review date</td><td>(in six months, or when terms change)</td></tr>
+</tbody></table></div>
+<h2>Which questions can you send to a vendor?</h2>
+<div class="sample"><p class="label">Email to a vendor, copy and edit</p><p>Hello, we are considering [tool] for [job]. Before we connect it to client files, please confirm in writing: (1) in which countries is our data processed and stored; (2) which sub-processors have access; (3) whether our data is used to train any model; (4) which AI features are on by default and how to turn them off; (5) how long data is kept and how it is deleted when we stop; (6) how you notify customers of a breach. Thank you.</p></div>
+<h2>Worked example: connecting a mailbox to a task tool</h2>
+<div class="asset"><p><strong>Made-up case.</strong> An accounting firm wants a tool that turns client emails into tasks. The checklist shows that the tool reads the whole mailbox, sends email text to an AI model by default, and keeps data for an unspecified period. The firm asks the vendor to confirm the three points in writing, limits access to one shared mailbox, turns the AI feature off, and adds the tool to its approved list with a review date. If the vendor will not answer, the tool is not connected.</p></div>
+<h2>When should you say no?</h2>
+<ul>
+<li>The vendor cannot say where data goes.</li>
+<li>The tool needs access to far more than the job needs.</li>
+<li>AI features cannot be turned off and send client content to a model you cannot identify.</li>
+<li>There is no way to delete your data when you leave.</li>
+</ul>
+<h2>Frequently asked questions</h2>
+<h3>Do I need to vet free tools too?</h3>
+<p class="answer">Yes. Free tools often make money from data, and staff add them without asking. Use the same checklist.</p>
+<h3>How often should I review the list?</h3>
+<p class="answer">At least once or twice a year, and any time a vendor changes its terms or adds AI features.</p>
+<h3>What if a tool is already connected?</h3>
+<p class="answer">Run the checklist now. If it fails, disconnect it, or restrict what it can reach, and record what you did.</p>
+<h3>Does a vendor’s security certificate answer these questions?</h3>
+<p class="answer">Not by itself. A certificate covers the vendor’s own controls. It does not say where your data goes or whether it is used for AI. Ask the specific questions.</p>
+<h3>Who should approve a new tool in a small firm?</h3>
+<p class="answer">One named person, such as a partner or the office manager. Choose one, so that approval is not left to whoever is keenest.</p>
 <h2>How Trueline IT helps</h2>
 <p>AI governance for professional firms is a written AI acceptable-use policy, staff AI training, and ongoing AI policy updates, for a flat monthly fee. It is for law, accounting, financial advisory, insurance, consulting, and architecture and engineering firms. <a href="/ai-governance">See how AI Governance works</a>.</p>
 <p>This is general information, not legal advice. We help you document and reduce privacy risk. We do not provide legal advice.</p>
