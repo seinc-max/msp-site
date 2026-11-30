@@ -143,7 +143,7 @@ body{
     "@id": "https://truelineit.com/#organization"
   },
   "datePublished": "2026-06-05",
-  "dateModified": "2026-11-29"
+  "dateModified": "2026-11-30"
 }
 </script>
 
@@ -172,7 +172,84 @@ body{
 <link rel="preload" href="/assets/fonts/fraunces-italic-latin-v38.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/site.css?v=a581551eaa">
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What does manual admin cost a professional firm?", "acceptedAnswer": {"@type": "Answer", "text": "It costs the hours your people spend on work that is not billed, times what those hours are worth. Count the staff involved, the weekly hours each loses, the hourly cost, and the weeks you work. The worksheet below turns those four numbers into one yearly figure."}}, {"@type": "Question", "name": "What is shadow AI and why does it belong in an ROI calculation?", "acceptedAnswer": {"@type": "Answer", "text": "Shadow AI is staff using AI tools the firm has not approved, often on personal accounts. It belongs in the calculation because it is a cost you are not counting: client information may leave your control, and there is no rule to show a client or insurer."}}, {"@type": "Question", "name": "How do I calculate automation ROI for my firm?", "acceptedAnswer": {"@type": "Answer", "text": "Add up the yearly cost of the manual work, subtract the yearly cost of the tool or service that replaces it, and divide the difference by that cost. Use your own hours and rates. Do not use another firm's numbers, because they will not match your work."}}, {"@type": "Question", "name": "What should I check before buying more AI tools?", "acceptedAnswer": {"@type": "Answer", "text": "Check which AI tools staff already use, what client information goes into them, who approves new tools, and whether a written rule exists. Buying more tools before these are answered adds cost and risk without a way to measure either."}}]}
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What does manual admin cost a professional firm?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It costs the hours your people spend on work that is not billed, times what those hours are worth. Count the staff involved, the weekly hours each loses, the hourly cost, and the weeks you work. The worksheet below turns those four numbers into one yearly figure."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is shadow AI and why does it belong in an ROI calculation?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Shadow AI is staff using AI tools the firm has not approved, often on personal accounts. It belongs in the calculation because it is a cost you are not counting: client information may leave your control, and there is no rule to show a client or insurer."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I calculate automation ROI for my firm?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Add up the yearly cost of the manual work, subtract the yearly cost of the tool or service that replaces it, and divide the difference by that cost. Use your own hours and rates. Do not use another firm's numbers, because they will not match your work."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What should I check before buying more AI tools?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Check which AI tools staff already use, what client information goes into them, who approves new tools, and whether a written rule exists. Buying more tools before these are answered adds cost and risk without a way to measure either."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is shadow AI the same as using ChatGPT at work?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Not exactly. Shadow AI is any AI tool used for work without the firm’s knowledge or approval. Using ChatGPT under a firm rule and an approved account is not shadow AI."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is a good ROI?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "There is no universal number. Compare it with other things you could spend the money on, and with the risk. A modest positive return with a low-risk tool can beat a big promise."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Should I count the time AI saves staff who use it without approval?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The calculator on this site counts that as time that may leak out of billing. The honest answer is that nobody knows how much is saved until you measure it. Ask your team."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How often should I redo the calculation?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "After three months of using a new tool, and once a year after that."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What if the numbers show a small saving?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Then it may not be worth buying. Fix the process, or pick a different task."
+      }
+    }
+  ]
+}
 </script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://truelineit.com"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://truelineit.com/blog"},{"@type":"ListItem","position":3,"name":"AI Automation ROI Guide","item":"https://truelineit.com/blog/ai-automation-roi-guide"}]}</script>
 </head>
@@ -297,6 +374,41 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <li><strong>Review.</strong> Is a date set to re-check the result?</li>
 </ol>
 <p>Privacy law requires safeguards that fit the data (<a href="https://www.priv.gc.ca/en/privacy-topics/privacy-laws-in-canada/the-personal-information-protection-and-electronic-documents-act-pipeda/p_principle/principles/p_safeguards/" rel="noopener" target="_blank">Office of the Privacy Commissioner of Canada</a>). A written policy is how you show staff the rules.</p>
+<h2>Worked example: filling in the worksheet</h2>
+<div class="asset"><p><strong>Made-up firm and made-up numbers.</strong> Six people spend about 3 hours a week each re-keying client details and chasing documents. Their time costs $45 an hour. The firm works 48 weeks a year. A tool that would remove most of this costs $12,000 a year including set-up.</p>
+<ul>
+<li>Yearly cost of the manual work: 6 × 3 × $45 × 48 = $38,880.</li>
+<li>ROI if all of the time were recovered: ($38,880 − $12,000) ÷ $12,000 = 2.24, or 224%.</li>
+<li>ROI if only half of the time is recovered: ($19,440 − $12,000) ÷ $12,000 = 0.62, or 62%.</li>
+</ul>
+<p>The second case is the more cautious one. Saved minutes are rarely all turned into billed work, so test the result with a lower share before you decide. Use your own numbers.</p></div>
+<h2>How do you time a task honestly?</h2>
+<ol>
+<li>Pick the task and the people who do it.</li>
+<li>For two weeks, each person writes down the minutes it takes, every time.</li>
+<li>Add them up and divide by two for a weekly figure.</li>
+<li>Do not include time you would spend anyway.</li>
+<li>Ask what would happen to the freed time. If the honest answer is “nothing billable”, count that.</li>
+</ol>
+<h2>What costs does the worksheet leave out?</h2>
+<ul>
+<li><strong>Errors.</strong> Re-keying causes mistakes, and fixing them takes time.</li>
+<li><strong>Delay.</strong> Waiting on documents holds up billing.</li>
+<li><strong>Staff frustration.</strong> Hard to count, but real.</li>
+<li><strong>Risk.</strong> Unapproved AI use could expose client data. The cost of an incident is hard to estimate, so list it separately.</li>
+<li><strong>The replacement’s hidden costs.</strong> Training, set-up time and the time to review what it produces.</li>
+</ul>
+<h2>Frequently asked questions</h2>
+<h3>Is shadow AI the same as using ChatGPT at work?</h3>
+<p class="answer">Not exactly. Shadow AI is any AI tool used for work without the firm’s knowledge or approval. Using ChatGPT under a firm rule and an approved account is not shadow AI.</p>
+<h3>What is a good ROI?</h3>
+<p class="answer">There is no universal number. Compare it with other things you could spend the money on, and with the risk. A modest positive return with a low-risk tool can beat a big promise.</p>
+<h3>Should I count the time AI saves staff who use it without approval?</h3>
+<p class="answer">The calculator on this site counts that as time that may leak out of billing. The honest answer is that nobody knows how much is saved until you measure it. Ask your team.</p>
+<h3>How often should I redo the calculation?</h3>
+<p class="answer">After three months of using a new tool, and once a year after that.</p>
+<h3>What if the numbers show a small saving?</h3>
+<p class="answer">Then it may not be worth buying. Fix the process, or pick a different task.</p>
 <h2>How Trueline IT helps</h2>
 <p>AI governance for professional firms is a written AI acceptable-use policy, staff AI training, and ongoing AI policy updates, for a flat monthly fee. It is for law, accounting, financial advisory, insurance, consulting, and architecture and engineering firms. <a href="/ai-governance">See how AI Governance works</a>. This is general information, not legal advice.</p>
 <div class="related-links" style="margin-top:2rem;padding:1.5rem;background:#f0f4ff;border-radius:8px;"><p style="font-weight:600;color:#1a2744;margin-bottom:0.75rem;">Related resources from Trueline IT:</p><ul style="color:#2563eb;line-height:2;margin-left:1.2rem;"><li><a href="/ai-governance">AI Governance for professional firms</a></li><li><a href="/margin-leakage-calculator">Margin leakage calculator</a></li><li><a href="/ai-exposure-score">AI Exposure Score</a></li><li><a href="/blog/staff-use-chatgpt-with-client-files">Are your staff putting client files into ChatGPT?</a></li></ul></div>

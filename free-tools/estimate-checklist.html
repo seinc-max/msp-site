@@ -21,14 +21,14 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <link rel="canonical" href="https://truelineit.com/free-tools/estimate-checklist" />
 
 <!-- SEO: Meta -->
-<meta name="description" content="Estimate checklist for trades. Tick what your job estimate covers and see what is missing before you send it. Nothing is typed or saved." />
+<meta name="description" content="Estimate checklist for trades. Tick what your job estimate covers, then copy, print or save the checklist, with a ready-to-paste line for each gap." />
 <meta name="robots" content="index, follow" />
 
 <!-- SEO: Open Graph -->
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://truelineit.com/free-tools/estimate-checklist" />
 <meta property="og:title" content="Estimate Checklist for Trades | Trueline IT" />
-<meta property="og:description" content="Estimate checklist for trades. Tick what your job estimate covers and see what is missing before you send it. Nothing is typed or saved." />
+<meta property="og:description" content="Estimate checklist for trades. Tick what your job estimate covers, then copy, print or save the checklist, with a ready-to-paste line for each gap." />
 <meta property="og:image" content="https://truelineit.com/og-image-trades.jpg" />
 <meta property="og:image:width" content="2400" />
 <meta property="og:image:height" content="1260" />
@@ -37,7 +37,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <!-- SEO: Twitter Card -->
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="Estimate Checklist for Trades | Trueline IT" />
-<meta name="twitter:description" content="Estimate checklist for trades. Tick what your job estimate covers and see what is missing before you send it. Nothing is typed or saved." />
+<meta name="twitter:description" content="Estimate checklist for trades. Tick what your job estimate covers, then copy, print or save the checklist, with a ready-to-paste line for each gap." />
 <meta name="twitter:image" content="https://truelineit.com/og-image-trades.jpg" />
 
 <script type="application/ld+json">{
@@ -82,10 +82,34 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   },
   {
    "@type": "Question",
+   "name": "What is the difference between an estimate and a quote?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "People use the words differently. Some trades treat an estimate as a best guess and a quote as a fixed price. Whichever word you use, say on the page which one it is. Rules can differ by province, state and licence, so check with your local licensing body or consumer protection office if you are unsure."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How long should a quote stay open?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Pick a date you can honour. If material prices move quickly in your trade, choose a shorter period. The checklist only asks that the date is written down."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What should go under “not included”?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "List anything the customer might assume is covered but is not, such as permits, clean-up, removal of old material, or finishing work by another trade. List what you assumed about the site, such as access or the state of what is behind the wall."
+   }
+  },
+  {
+   "@type": "Question",
    "name": "Is anything I tick saved or sent?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "No. The ticks stay in your browser and are gone when you close the page."
+    "text": "No. The ticks and the job label stay in your browser and are gone when you close the page. Copy or download the checklist if you want to keep it."
    }
   },
   {
@@ -93,7 +117,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
    "name": "Can I print the list?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. Use the Print button. The printout shows only the Missing and Already covered lists."
+    "text": "Yes. Use the Print button. The printout shows only your checklist."
    }
   }
  ]
@@ -122,7 +146,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <link rel="preload" href="/assets/fonts/fraunces-latin-v38.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/fraunces-italic-latin-v38.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/site.css?v=a581551eaa">
-<link rel="stylesheet" href="/assets/tools.css?v=40ff517f10">
+<link rel="stylesheet" href="/assets/tools.css?v=ee66055a5d">
 </head>
 
 <body class="tool-page audience-trades">
@@ -196,45 +220,63 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <main id="main" tabindex="-1" class="tool-main">
 <div class="tool-crumbs" role="navigation" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/free-tools">Free Tools</a></li><li aria-current="page">Estimate checklist</li></ol></div>
 <h1>Estimate checklist: what is your quote missing?</h1>
-<p class="tool-lede">Use this estimate checklist to see what your job estimate leaves out before you send it.</p>
+<p class="tool-lede">Tick what your job estimate already covers. You get a finished checklist to copy, print or save, plus a ready-to-paste line for everything that is missing. Works for any trade.</p>
 <section class="tool-panel" id="estimate-tool" aria-label="Estimate checklist">
 <h2>Tick what your estimate already covers</h2>
+<div class="tool-field"><label for="estimate-job">Job or customer (optional)</label><input type="text" id="estimate-job" maxlength="80" autocomplete="off" placeholder="For example: Water heater replacement, 14 Elm St"><p class="tool-hint">Only used to label your checklist. It is not sent anywhere.</p></div>
 <div class="tool-checks">
-<label class="tool-check"><input type="checkbox"> <span>Customer name, job address and contact details</span></label>
-<label class="tool-check"><input type="checkbox"> <span>Scope of work, in words the customer understands</span></label>
-<label class="tool-check"><input type="checkbox"> <span>Materials, listed as lines</span></label>
-<label class="tool-check"><input type="checkbox"> <span>Labour, listed as lines</span></label>
-<label class="tool-check"><input type="checkbox"> <span>What is not included, and what you assumed</span></label>
-<label class="tool-check"><input type="checkbox"> <span>When you can start and roughly how long it takes</span></label>
-<label class="tool-check"><input type="checkbox"> <span>How long the quote stays open</span></label>
-<label class="tool-check"><input type="checkbox"> <span>When payment is due and how</span></label>
-<label class="tool-check"><input type="checkbox"> <span>How changes to the job are handled</span></label>
-<label class="tool-check"><input type="checkbox"> <span>Your business name and contact details</span></label>
-<label class="tool-check"><input type="checkbox"> <span>When you will check back after sending it</span></label>
+<label class="tool-check"><input type="checkbox" data-fix="Prepared for: [customer name], [job address], [phone and email]."> <span>Customer name, job address and contact details</span></label>
+<label class="tool-check"><input type="checkbox" data-fix="Scope of work: [what you will do, in plain words, in the order you will do it]."> <span>Scope of work, in words the customer understands</span></label>
+<label class="tool-check"><input type="checkbox" data-fix="Materials: [item, quantity, price], one line per item."> <span>Materials, listed as lines</span></label>
+<label class="tool-check"><input type="checkbox" data-fix="Labour: [task, hours or fixed amount], one line per task."> <span>Labour, listed as lines</span></label>
+<label class="tool-check"><input type="checkbox" data-fix="Not included: [for example permits, removal of old material, repainting]. Assumed: [for example clear access to the work area, existing wiring or pipes are sound]."> <span>What is not included, and what you assumed</span></label>
+<label class="tool-check"><input type="checkbox" data-fix="Start: [date, or how soon after you accept]. Time on site: [number of days or hours]."> <span>When you can start and roughly how long it takes</span></label>
+<label class="tool-check"><input type="checkbox" data-fix="This quote is open until [date]. After that, prices may change."> <span>How long the quote stays open</span></label>
+<label class="tool-check"><input type="checkbox" data-fix="Payment: [deposit, if any] to start, balance due [when], paid by [e-transfer, cheque, card]."> <span>When payment is due and how</span></label>
+<label class="tool-check"><input type="checkbox" data-fix="Changes: if the job changes, we agree the added cost and time in writing before the extra work starts."> <span>How changes to the job are handled</span></label>
+<label class="tool-check"><input type="checkbox" data-fix="[Business name], [phone], [email], [licence or insurance number, if you have one]."> <span>Your business name and contact details</span></label>
+<label class="tool-check"><input type="checkbox" data-fix="I will check in with you on [date] to answer any questions."> <span>When you will check back after sending it</span></label>
 </div>
-<div class="tool-actions"><button type="button" class="tool-btn" id="estimate-print">Print</button><button type="button" class="tool-btn tool-btn-ghost" id="estimate-reset">Reset</button></div>
+<div class="tool-actions"><button type="button" class="tool-btn tool-btn-ghost" id="estimate-reset">Reset</button></div>
 </section>
 <section class="tool-result tool-printable" aria-labelledby="estimate-h" aria-live="polite">
 <h2 id="estimate-h">Your estimate checklist</h2>
 <div id="estimate-result-body"></div>
-<p class="tool-next">Related: <a href="/ai-estimate-drafts">how AI Estimate Drafts works</a>.</p>
+<div class="tool-actions tool-noprint"><button type="button" class="tool-btn" id="estimate-copy">Copy checklist</button><button type="button" class="tool-btn tool-btn-ghost" id="estimate-download">Download as text</button><button type="button" class="tool-btn tool-btn-ghost" id="estimate-print">Print</button></div>
 </section>
 <section class="tool-section">
-<h2>How the estimate checklist works</h2>
-<p>Tick each item your estimate already has. The result shows what is missing first, then what is already covered. It changes as you tick. Nothing is typed and nothing is priced.</p>
-<p>The items come from what a good job estimate usually includes: who it is for, what the work is, what it is made of, what is left out, when it happens, how long it stays open and how payment works.</p>
+<h2>How to use the result</h2>
+<ol>
+<li><strong>Start with Missing.</strong> Each missing item has a line you can paste into your quote. Replace anything in [square brackets] with the real detail.</li>
+<li><strong>Only write what you can keep to.</strong> If you are not sure you can start by a date or finish in a set time, say &ldquo;estimated&rdquo; or leave the date out until you know.</li>
+<li><strong>Tick again after you edit.</strong> The count should reach 11 of 11 before the quote goes out.</li>
+<li><strong>Keep the copy.</strong> Save or print the finished checklist with the job file. If the customer later asks what was included, you can show what you checked.</li>
+</ol>
+<p>The checklist does not set prices and does not check your numbers. It checks that the things customers most often ask about are written down.</p>
+</section>
+<section class="tool-section">
+<h2>Worked example</h2>
+<div class="tool-example-box">
+<p><strong>Made-up job.</strong> Dana runs a small plumbing business. She is about to send a quote to replace a water heater. She ticks the first four items (customer details, scope, materials, labour) and her business details. That is 5 of 11.</p>
+<p>The checklist lists six missing items. The first three are:</p>
+<ul>
+<li><strong>What is not included and what you assumed.</strong> Dana adds: &ldquo;Not included: permit fees and drywall repair. Assumed: clear access to the water heater and a working shut-off valve.&rdquo;</li>
+<li><strong>How long the quote stays open.</strong> She adds: &ldquo;This quote is open until the 20th.&rdquo;</li>
+<li><strong>How changes are handled.</strong> She adds: &ldquo;If the job changes, we agree the added cost and time in writing before the extra work starts.&rdquo;</li>
+</ul>
+<p>She ticks the rest after editing, sees 11 of 11, and copies the checklist into the job file before she sends the quote.</p>
+</div>
 </section>
 <section class="tool-section">
 <h2>Common questions</h2>
 <details><summary>What should an estimate checklist include?</summary><p>This estimate checklist covers the customer and job address, the scope of work, materials and labour as lines, what is not included, start and finish timing, how long the quote stays open, payment terms, how changes are handled, your contact details and when you will check back.</p></details>
-<details><summary>Is anything I tick saved or sent?</summary><p>No. The ticks stay in your browser and are gone when you close the page.</p></details>
-<details><summary>Can I print the list?</summary><p>Yes. Use the Print button. The printout shows only the Missing and Already covered lists.</p></details>
+<details><summary>What is the difference between an estimate and a quote?</summary><p>People use the words differently. Some trades treat an estimate as a best guess and a quote as a fixed price. Whichever word you use, say on the page which one it is. Rules can differ by province, state and licence, so check with your local licensing body or consumer protection office if you are unsure.</p></details>
+<details><summary>How long should a quote stay open?</summary><p>Pick a date you can honour. If material prices move quickly in your trade, choose a shorter period. The checklist only asks that the date is written down.</p></details>
+<details><summary>What should go under &ldquo;not included&rdquo;?</summary><p>List anything the customer might assume is covered but is not, such as permits, clean-up, removal of old material, or finishing work by another trade. List what you assumed about the site, such as access or the state of what is behind the wall.</p></details>
+<details><summary>Is anything I tick saved or sent?</summary><p>No. The ticks and the job label stay in your browser and are gone when you close the page. Copy or download the checklist if you want to keep it.</p></details>
+<details><summary>Can I print the list?</summary><p>Yes. Use the Print button. The printout shows only your checklist.</p></details>
 </section>
-<section class="tool-cta" id="call">
-<h2>Questions about your quotes?</h2>
-<p>Leave a message and you'll get our text within minutes, and a call back fast.</p>
-<p><a href="tel:+16473605774" class="tool-call-link" onclick="window.dataLayer=window.dataLayer||[];window.dataLayer.push({event:'click_to_call'});">Call (647) 360-5774</a></p>
-</section>
+<p class="tool-softlink">Trueline IT also offers <a href="/ai-estimate-drafts">AI Estimate Drafts</a> for trades businesses.</p>
 </main>
 
 <footer class="site-footer">
@@ -253,34 +295,80 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </footer>
 
 <script>
+var TL = {
+  esc: function (s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); },
+  copy: function (text, btn) {
+    var label = btn ? (btn.getAttribute('data-label') || btn.textContent) : '';
+    if (btn) btn.setAttribute('data-label', label);
+    function done(ok) {
+      if (!btn) return;
+      btn.textContent = ok ? 'Copied' : 'Select the text and press Ctrl+C';
+      setTimeout(function () { btn.textContent = label; }, 2200);
+    }
+    function fallback() {
+      var t = document.createElement('textarea');
+      t.value = text; t.setAttribute('readonly', ''); t.style.position = 'fixed'; t.style.opacity = '0';
+      document.body.appendChild(t); t.select();
+      var ok = false;
+      try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+      document.body.removeChild(t); done(ok);
+    }
+    if (navigator.clipboard && window.isSecureContext) {
+      navigator.clipboard.writeText(text).then(function () { done(true); }, fallback);
+    } else { fallback(); }
+  },
+  download: function (name, text) {
+    var blob = new Blob([text], { type: 'text/plain;charset=utf-8' });
+    var url = URL.createObjectURL(blob);
+    var a = document.createElement('a');
+    a.href = url; a.download = name;
+    document.body.appendChild(a); a.click(); document.body.removeChild(a);
+    setTimeout(function () { URL.revokeObjectURL(url); }, 1000);
+  },
+  fmt: function (n) { return new Intl.NumberFormat('en-CA').format(n); }
+};
+
 (function () {
   var root = document.getElementById('estimate-tool');
   var out = document.getElementById('estimate-result-body');
   if (!root || !out) return;
-  function esc(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); }
+  var job = document.getElementById('estimate-job');
+  var text = '';
   function render() {
     var boxes = root.querySelectorAll('input[type="checkbox"]');
     var missing = [], covered = [];
     for (var i = 0; i < boxes.length; i++) {
-      var label = boxes[i].closest('label').querySelector('span').textContent;
-      (boxes[i].checked ? covered : missing).push(label);
+      var item = { label: boxes[i].closest('label').querySelector('span').textContent, fix: boxes[i].getAttribute('data-fix') };
+      (boxes[i].checked ? covered : missing).push(item);
     }
+    var name = (job.value || '').replace(/\s+/g, ' ').trim().slice(0, 80);
     var html = '<p class="tool-big">' + covered.length + ' of ' + boxes.length + ' covered</p>';
-    html += '<h3>Missing</h3>';
-    html += missing.length ? '<ul>' + missing.map(function (t) { return '<li>' + esc(t) + '</li>'; }).join('') + '</ul>' : '<p>Nothing missing from this list.</p>';
+    if (name) html += '<p><strong>Job:</strong> ' + TL.esc(name) + '</p>';
+    html += '<h3>Missing: add these before you send</h3>';
+    html += missing.length
+      ? '<ul>' + missing.map(function (m) { return '<li>' + TL.esc(m.label) + '<span class="tool-line">' + TL.esc(m.fix) + '</span></li>'; }).join('') + '</ul>'
+      : '<p>Nothing missing from this list.</p>';
     html += '<h3>Already covered</h3>';
-    html += covered.length ? '<ul>' + covered.map(function (t) { return '<li>' + esc(t) + '</li>'; }).join('') + '</ul>' : '<p>Nothing ticked yet.</p>';
+    html += covered.length ? '<ul>' + covered.map(function (m) { return '<li>' + TL.esc(m.label) + '</li>'; }).join('') + '</ul>' : '<p>Nothing ticked yet.</p>';
     out.innerHTML = html;
+    var t = 'ESTIMATE CHECKLIST\n' + (name ? 'Job: ' + name + '\n' : '') + 'Covered: ' + covered.length + ' of ' + boxes.length + '\n\n';
+    t += 'MISSING: add these before you send\n';
+    t += missing.length ? missing.map(function (m) { return '[ ] ' + m.label + '\n    ' + m.fix; }).join('\n') : '(nothing missing)';
+    t += '\n\nALREADY COVERED\n';
+    t += covered.length ? covered.map(function (m) { return '[x] ' + m.label; }).join('\n') : '(nothing ticked yet)';
+    text = t + '\n';
   }
   root.addEventListener('change', render);
-  var reset = document.getElementById('estimate-reset');
-  if (reset) reset.addEventListener('click', function () {
+  job.addEventListener('input', render);
+  document.getElementById('estimate-reset').addEventListener('click', function () {
     var boxes = root.querySelectorAll('input[type="checkbox"]');
     for (var i = 0; i < boxes.length; i++) boxes[i].checked = false;
+    job.value = '';
     render();
   });
-  var print = document.getElementById('estimate-print');
-  if (print) print.addEventListener('click', function () { window.print(); });
+  document.getElementById('estimate-copy').addEventListener('click', function (e) { TL.copy(text, e.currentTarget); });
+  document.getElementById('estimate-download').addEventListener('click', function () { TL.download('estimate-checklist.txt', text); });
+  document.getElementById('estimate-print').addEventListener('click', function () { window.print(); });
   render();
 })();
 </script>
