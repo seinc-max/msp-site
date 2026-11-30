@@ -157,14 +157,16 @@ else pass('shared fadeUp stays opaque');
 if (css.includes('nav-pro-offer')) fail('header still has a professional-offer nav exception');
 const heroRule = '.hero-inner > *{\n    opacity: 1;\n    animation: none;\n  }';
 // 2026-11-29: the ROI guide is now a plain blog post with no hero block, so it is no longer in this list.
-for (const file of ['index.html', 'about.html', 'privacy.html', 'terms.html', 'ai-exposure-score.html']) {
+// 2026-11-30 (Ben t2195u, 29 Nov 2026 11:56 PM ET): /ai-exposure-score is now a tool page with no hero block, so it leaves this list.
+for (const file of ['index.html', 'about.html', 'privacy.html', 'terms.html']) {
   const html = read(file);
   if (!html.includes(heroRule)) fail(file + ' hero rule is not opaque with animation none');
   if (/hero-inner > \*\{[^}]*opacity:\s*0/.test(html)) fail(file + ' hero children still start at opacity 0');
 }
 pass('hero children are opaque before any animation delay');
 
-const option = read('ai-exposure-score.html');
+// 2026-11-30 (Ben t2195u): the option style now lives in the shared tool stylesheet, so the 44px rule is read from there.
+const option = read('assets/tools.css');
 if (!option.includes('min-height: 44px')) fail('exposure options missing 44px hit area');
 else pass('exposure option labels set a 44px minimum');
 
