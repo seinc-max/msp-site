@@ -10,6 +10,7 @@
 // - any path is a symlink (never followed);
 // - dist/ doesn't hold exactly the files in scripts/dist-manifest.txt;
 // - CF_PAGES_BRANCH is main and demo/ contains any file. Demos stay on staging.
+// - scripts/check-five-pillars.js fails (any free-tool page fails SEO, AEO, GEO, AIO or SXO);
 // - scripts/check-site-consistency.js fails (missing menu, guarantee badge drift,
 //   banned phrases, hero cancel/price/call drift across pages).
 "use strict";
@@ -114,6 +115,12 @@ if (missingTop.length) fail("missing public entries: " + missingTop.join(", "));
 {
   const r = require("child_process").spawnSync(process.execPath, [path.join(__dirname, "check-no-packs.js")], { stdio: "inherit" });
   if (r.status !== 0) fail("check-no-packs.js failed; no packs or bundles allowed");
+}
+
+// 1d. Five-pillar check on every free-tool page (Ben t2221u 2026-11-30). Blocking: SEO, AEO, GEO, AIO, SXO.
+{
+  const r = require("child_process").spawnSync(process.execPath, [path.join(__dirname, "check-five-pillars.js")], { stdio: "inherit" });
+  if (r.status !== 0) fail("check-five-pillars.js failed; fix the failing free-tool pages before release");
 }
 
 // 2. Copy the allowed entries.

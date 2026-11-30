@@ -103,6 +103,8 @@ const LANDING = new Set([
   'appointment-reminders-for-property-managers.html',
 ]);
 // Ben t2195u 2026-11-29 11:56 PM ET: every free-tool page (hub, tools) uses one tool layout (assets/tools.css) and has no sticky CTA bar.
+// New tool? Start from templates/tool-starter/_tool-template.html (five-pillar defaults), add it here, add its keyword to
+// scripts/check-five-pillars.js, add it to llms.txt and sitemap.xml. `npm run check:five-pillars` blocks the merge on any fail.
 const TOOLS = new Set([
   'free-tools.html',
   'ai-exposure-score.html',

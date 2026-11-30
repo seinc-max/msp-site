@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<!--
+FIVE-PILLAR STARTER for every new free-tool page and every later variant (Ben t2221u, 2026-11-30).
+NOT a live page: it lives outside templates/pages, so build-pages.js never builds it and build-dist.js never ships it.
+
+HOW TO USE
+1. Copy this file to templates/pages/free-tools/<slug>.html. Replace every [[PLACEHOLDER]]. No placeholder may remain.
+2. Add 'free-tools/<slug>.html' to the TOOLS set in scripts/build-pages.js.
+3. Add the page's primary keyword to KEYWORDS in scripts/check-five-pillars.js.
+4. Add one line to llms.txt:  - <Tool name>: https://truelineit.com/free-tools/<slug>
+5. Add the URL to sitemap.xml (checked in; the check fails a tool that is not in it).
+6. node scripts/build-pages.js, then npm run check:five-pillars. Nothing merges to main with a FAIL.
+Do not hand-edit the built flat HTML. Edit the template, then rebuild.
+
+WHAT THE BLOCKING CHECK ENFORCES (scripts/check-five-pillars.js)
+SEO  Unique <title> <= 60 chars (suffix " | Trueline IT" counts) with the primary keyword. Unique meta <= 160 chars with the keyword.
+     Exactly one H1. Absolute self canonical. robots index, follow. In sitemap.xml. JSON-LD parses.
+     og:title / twitter:title match <title>. og:description / twitter:description match the meta description.
+AEO  A visible question H2 whose very next <p> is 40-60 words. A visible "Common questions" list whose questions match the FAQPage schema.
+     At least 3 answers in the 40-60 word band. Every FAQ answer 40-60 words, except ONE short privacy/storage answer (15-39 words).
+GEO  URL listed in llms.txt. No province or city names in <main> (footer NAP is outside <main>). No USD, CAD, "Canadian dollars", "US dollars" words in <main>.
+     No invented statistics: label worked examples "Made-up numbers"; cite a source for any real figure; do not cite sources you could not open.
+AIO  WebApplication + FAQPage + BreadcrumbList JSON-LD, all valid.
+SXO  No <form> in <main>. No consultation button or meeting link in <main>. Headings "How to use the result" and "Worked example".
+     One soft text link to a service page. Alt text on every image.
+Tool behaviour lives in assets/tools.js (TL.mount). Do not change how the tools calculate or render in a content pass.
+-->
+<html lang="en">
+<head>
+<!-- Google Tag Manager (production hostnames only) -->
+<script>window.__tlProd=/^(www\.)?truelineit\.com$/.test(location.hostname);</script>
+<!-- Cookie choice (Google Consent Mode v2): default set before Google Tag Manager loads. Banner: /assets/consent.js -->
+<script>(function(){var c=null;try{c=localStorage.getItem('tl_consent')}catch(e){}window.__tlConsent=c;window.dataLayer=window.dataLayer||[];if(typeof window.gtag!=='function')window.gtag=function(){window.dataLayer.push(arguments)};var v=c==='denied'?'denied':'granted';window.gtag('consent','default',{analytics_storage:v,ad_storage:v,ad_user_data:v,ad_personalization:v});if(c==='denied')(window._hsq=window._hsq||[]).push(['doNotTrack']);})();</script>
+<script src="/assets/consent.js?v=20261127c" defer></script>
+<script>if(window.__tlProd)(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-W663FFHP');</script>
+<!-- End Google Tag Manager -->
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- SEO: Title (<= 60 chars, ends " | Trueline IT", has the primary keyword) -->
+<title>[[TOOL NAME WITH KEYWORD]] | Trueline IT</title>
+
+<!-- SEO: Canonical (absolute, self) -->
+<link rel="canonical" href="https://truelineit.com/free-tools/[[slug]]" />
+
+<!-- SEO: Meta (<= 160 chars, has the primary keyword, says what the user gets to keep) -->
+<meta name="description" content="[[META DESCRIPTION]]" />
+<meta name="robots" content="index, follow" />
+
+<!-- SEO: Open Graph (keep in sync with title and meta) -->
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://truelineit.com/free-tools/[[slug]]" />
+<meta property="og:title" content="[[TOOL NAME WITH KEYWORD]] | Trueline IT" />
+<meta property="og:description" content="[[META DESCRIPTION]]" />
+<meta property="og:image" content="https://truelineit.com/og-image-trades.jpg" />
+<meta property="og:image:width" content="2400" />
+<meta property="og:image:height" content="1260" />
+<meta property="og:site_name" content="Trueline IT" />
+
+<!-- SEO: Twitter Card (keep in sync with title and meta) -->
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="[[TOOL NAME WITH KEYWORD]] | Trueline IT" />
+<meta name="twitter:description" content="[[META DESCRIPTION]]" />
+<meta name="twitter:image" content="https://truelineit.com/og-image-trades.jpg" />
+
+<!-- AIO: BreadcrumbList -->
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@type": "BreadcrumbList",
+ "itemListElement": [
+  { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://truelineit.com/" },
+  { "@type": "ListItem", "position": 2, "name": "Free Tools", "item": "https://truelineit.com/free-tools" },
+  { "@type": "ListItem", "position": 3, "name": "[[Short tool name]]", "item": "https://truelineit.com/free-tools/[[slug]]" }
+ ]
+}</script>
+<!-- AIO: WebApplication (description = the meta description) -->
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@type": "WebApplication",
+ "name": "[[Tool name]]",
+ "url": "https://truelineit.com/free-tools/[[slug]]",
+ "description": "[[META DESCRIPTION]]",
+ "applicationCategory": "BusinessApplication",
+ "operatingSystem": "Any",
+ "browserRequirements": "Requires JavaScript",
+ "inLanguage": "en",
+ "isAccessibleForFree": true,
+ "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+ "publisher": { "@type": "Organization", "name": "Trueline IT", "url": "https://truelineit.com/" }
+}</script>
+<!-- AIO + AEO: FAQPage. Every visible question (the question H2 and every <details> in Common questions) appears here with the SAME answer text. -->
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  { "@type": "Question", "name": "[[Question H2, e.g. What is a ...?]]", "acceptedAnswer": { "@type": "Answer", "text": "[[40-60 word answer, same as the visible paragraph]]" } },
+  { "@type": "Question", "name": "[[Question 2]]", "acceptedAnswer": { "@type": "Answer", "text": "[[40-60 word answer]]" } },
+  { "@type": "Question", "name": "[[Question 3]]", "acceptedAnswer": { "@type": "Answer", "text": "[[40-60 word answer]]" } },
+  { "@type": "Question", "name": "Is anything I type saved or sent?", "acceptedAnswer": { "@type": "Answer", "text": "No. Everything is made in your browser and is gone when you close the page." } }
+ ]
+}</script>
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png">
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+
+
+    <script>
+      // Capture GCLID from the URL parameters for Server-Side Offline Conversions
+      const urlParamsAuth = new URLSearchParams(window.location.search);
+      const gclid = urlParamsAuth.get('gclid');
+      if (gclid) {
+          sessionStorage.setItem('google_ads_gclid', gclid);
+      }
+    </script>
+    
+
+
+<script type="text/javascript">if(window.__tlProd&&window.__tlConsent!=='denied')(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window, document, "clarity", "script", "ywo318ii9u");</script>
+<link rel="preload" href="/assets/fonts/tl-dm-sans-latin-v17.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/fraunces-latin-v38.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/fraunces-italic-latin-v38.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/tools.css">
+</head>
+
+<body class="tool-page audience-trades">
+<a class="skip-link" href="#main">Skip to content</a>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-W663FFHP"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+<!-- NAV (replaced by templates/partials/header.html at build; the CTA here picks the header variant) -->
+<nav class="tl-nav" aria-label="Primary">
+  <a href="/" class="nav-logo" aria-label="Trueline IT home">Trueline<span>.</span>IT</a>
+  <a href="tel:+16473605774" class="nav-cta" aria-label="Call (647) 360-5774" onclick="window.dataLayer=window.dataLayer||[];window.dataLayer.push({event:'click_to_call'});">Call (647) 360-5774</a>
+</nav>
+<main id="main" tabindex="-1" class="tool-main">
+<div class="tool-crumbs" role="navigation" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/free-tools">Free Tools</a></li><li aria-current="page">[[Short tool name]]</li></ol></div>
+<!-- SEO: exactly one H1 -->
+<h1>[[H1 with the primary keyword]]</h1>
+<p class="tool-lede">[[One or two sentences: what the user gets, with the keyword. Say nothing is uploaded or that there is nothing to sign up for, if true.]]</p>
+<!-- AEO: question H2 + a 40-60 word direct answer, then the tool -->
+<section class="tool-section tool-answer">
+<h2>[[What is a ...?]]</h2>
+<p>[[40-60 word direct answer. Same text as the first FAQPage answer. No filler, no invented facts.]]</p>
+</section>
+<section class="tool-panel" aria-label="[[Tool name]]">
+<h2>[[Input heading]]</h2>
+<div id="tool-form"></div>
+</section>
+<section class="tool-result tool-printable" aria-labelledby="result-h">
+<h2 id="result-h">[[Result heading]]</h2>
+<div id="tool-out"></div>
+</section>
+<section class="tool-section">
+<h2>How to use the result</h2>
+<ol>
+<li><strong>[[Step.]]</strong> [[One sentence.]]</li>
+</ol>
+</section>
+<section class="tool-section">
+<h2>Worked example</h2>
+<div class="tool-example-box">
+<p><strong>Made-up numbers and names.</strong> [[Say it is made up. No real business, no real statistics.]]</p>
+</div>
+</section>
+<section class="tool-section">
+<h2>Common questions</h2>
+<!-- AEO: each answer 40-60 words, except ONE short privacy/storage answer of 15-39 words -->
+<details><summary>[[Question 2]]</summary><p>[[40-60 word answer.]]</p></details>
+<details><summary>[[Question 3]]</summary><p>[[40-60 word answer.]]</p></details>
+<details><summary>Is anything I type saved or sent?</summary><p>No. Everything is made in your browser and is gone when you close the page.</p></details>
+</section>
+<!-- Optional. Only cite sources you opened. Allowed so far: GBP Help, Google no-incentives, CASL consent page, 47 U.S.C. 227 (Cornell), Campaign Registry, OPC generative-AI principles, PIPEDA findings 2026-002, NIST AI RMF. -->
+<section class="tool-section tool-sources">
+<h2>Sources</h2>
+<ul>
+<li><a href="[[https://...]]" rel="noopener">[[Source title]]</a></li>
+</ul>
+</section>
+<!-- SXO: one soft text link to a service page. No form, no booking link, no "Book My AI Consultation". -->
+<p class="tool-softlink">Trueline IT also offers <a href="/[[service-page]]">[[service name]]</a> for businesses that want [[it]] done for them.</p>
+</main>
+
+<footer class="site-footer">
+  <p class="footer-copy">Replaced by templates/partials/footer.html at build.</p>
+</footer>
+
+<script src="/assets/tools.js"></script>
+<script>
+// Tool behaviour: TL.mount({ form, out, filename, fields, build }). See assets/tools.js and any page in templates/pages/free-tools.
+TL.mount({
+  form: '#tool-form', out: '#tool-out', filename: '[[slug]]',
+  fields: [ { id: 'name', type: 'text', label: '[[Label]]', maxlength: 60 } ],
+  build: function (v) { return { warnings: [], blocks: [ { id: 'out', title: '[[Block title]]', text: v.name || '' } ] }; }
+});
+</script>
+
+</body>
+</html>
