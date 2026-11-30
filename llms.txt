@@ -74,6 +74,12 @@ Plain-English guides. Each links to the matching service page.
 - AI Receptionist for Salons: What It Does: https://truelineit.com/blog/ai-receptionist-for-salons
 - Website for Contractors: What to Look For: https://truelineit.com/blog/website-for-contractors
 - How to Follow Up on a Quote: Scripts and Timing: https://truelineit.com/blog/how-to-follow-up-on-a-quote
+- How to Optimize Google Business Profile: A Checklist: https://truelineit.com/blog/how-to-optimize-google-business-profile
+- How to Reduce No-Shows: Reminder Texts and Timing: https://truelineit.com/blog/how-to-reduce-no-shows
+
+## Guides for property managers
+- What Is Accounts Payable Automation? A Property Manager Guide: https://truelineit.com/blog/what-is-accounts-payable-automation
+- What Is AI Contract Review? A Property Manager Guide: https://truelineit.com/blog/what-is-ai-contract-review
 
 ## Guides and tools (for professional firms)
 - Free Tools: https://truelineit.com/free-tools
