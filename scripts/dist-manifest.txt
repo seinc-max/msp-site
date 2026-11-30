@@ -71,6 +71,7 @@ blog/google-review-rules.html
 blog/how-to-send-an-overdue-invoice-reminder.html
 blog/what-is-an-ai-quote-generator.html
 blog/what-is-a-lead-follow-up-system.html
+blog/marketing-for-contractors.html
 blog/ai-policy-template.html
 cold-outreach.html
 contractor-websites.html
