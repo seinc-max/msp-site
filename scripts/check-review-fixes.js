@@ -52,7 +52,6 @@ const audienceOf = {
   'blog/is-your-business-pipeda-compliant.html': 'professional',
   'blog/what-sovereign-ai-actually-means.html': 'professional',
   'blog/sovereign-zapier-alternatives-compliance.html': 'professional',
-  'blog/financial-integration-insurance-vulnerabilities.html': 'professional',
   'blog/staff-use-chatgpt-with-client-files.html': 'professional',
 };
 
@@ -87,7 +86,8 @@ function bodyClass(html) {
 const files = Object.keys(audienceOf);
 // 2026-11-20 (Ben t1297u): /multi-location removed, 35 -> 34 pages, 13 -> 12 trades.
 // 2026-11-26 (EXKDioea item 3, Ben): /appointment-reminders retired (301 to the salons page), 34 -> 33 pages.
-if (files.length !== 33) fail('audience map does not cover 33 pages, got ' + files.length);
+// 2026-11-29 (chunk 2): financial-integration-insurance-vulnerabilities post removed, 33 -> 32 pages.
+if (files.length !== 32) fail('audience map does not cover 32 pages, got ' + files.length);
 for (const file of files) {
   const html = read(file);
   const want = audienceOf[file];
@@ -126,9 +126,7 @@ if (!notFound.includes('href="/for-home-services"') || !notFound.includes('href=
 pass('neutral pages keep the three hubs and the professional offer links');
 
 for (const f of [
-  'blog/sovereign-zapier-alternatives-compliance.html',
-  'blog/financial-integration-insurance-vulnerabilities.html',
-  'blog/voice-ai-law-accounting-confidentiality.html',
+  // 2026-11-29 (chunk 2): zapier and voice-ai posts are now checklists with no comparison table.
   'blog/staff-use-chatgpt-with-client-files.html',
   // terms.html removed 2026-11-27: PR #545 (e5d67d4) dropped the Terms tables.
 ]) {
@@ -160,7 +158,8 @@ if (!css.includes('@keyframes fadeUp{from{opacity:1')) fail('hero fade still sta
 else pass('shared fadeUp stays opaque');
 if (css.includes('nav-pro-offer')) fail('header still has a professional-offer nav exception');
 const heroRule = '.hero-inner > *{\n    opacity: 1;\n    animation: none;\n  }';
-for (const file of ['index.html', 'about.html', 'privacy.html', 'terms.html', 'ai-exposure-score.html', 'blog/ai-automation-roi-guide.html']) {
+// 2026-11-29: the ROI guide is now a plain blog post with no hero block, so it is no longer in this list.
+for (const file of ['index.html', 'about.html', 'privacy.html', 'terms.html', 'ai-exposure-score.html']) {
   const html = read(file);
   if (!html.includes(heroRule)) fail(file + ' hero rule is not opaque with animation none');
   if (/hero-inner > \*\{[^}]*opacity:\s*0/.test(html)) fail(file + ' hero children still start at opacity 0');
