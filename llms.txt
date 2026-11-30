@@ -63,18 +63,35 @@ For law, accounting, advisory, insurance, consulting, and architecture and engin
 - Inbox Management: $499/mo plus a one-time $499 setup. Your inbox sorted, urgent mail flagged and replies drafted in your voice. You or your team approve and send. https://truelineit.com/inbox-management
 - Google Business Profile Optimization: $499/mo plus a one-time $299 setup. Your Google Business Profile fixed and kept fresh. https://truelineit.com/google-business-profile-for-professionals
 
+## Guides for trades and home services
+Plain-English guides. Each links to the matching service page.
+- Missed Call Text Back: What It Is and How It Works: https://truelineit.com/blog/what-is-missed-call-text-back
+- What Is Speed to Lead? A Guide for Home Services: https://truelineit.com/blog/what-is-speed-to-lead
+- How to Get More Google Reviews: A Simple Checklist: https://truelineit.com/blog/how-to-get-more-google-reviews
+- How to Ask for a Google Review: Scripts That Work: https://truelineit.com/blog/how-to-ask-for-a-google-review
+- How to Reply to Google Reviews (With Examples): https://truelineit.com/blog/how-to-reply-to-google-reviews
+- What Is an AI Receptionist? A Guide for Trades: https://truelineit.com/blog/what-is-an-ai-receptionist
+- AI Receptionist for Salons: What It Does: https://truelineit.com/blog/ai-receptionist-for-salons
+- Website for Contractors: What to Look For: https://truelineit.com/blog/website-for-contractors
+- How to Follow Up on a Quote: Scripts and Timing: https://truelineit.com/blog/how-to-follow-up-on-a-quote
+- How to Optimize Google Business Profile: A Checklist: https://truelineit.com/blog/how-to-optimize-google-business-profile
+- How to Reduce No-Shows: Reminder Texts and Timing: https://truelineit.com/blog/how-to-reduce-no-shows
+
+## Guides for property managers
+- What Is Accounts Payable Automation? A Property Manager Guide: https://truelineit.com/blog/what-is-accounts-payable-automation
+- What Is AI Contract Review? A Property Manager Guide: https://truelineit.com/blog/what-is-ai-contract-review
+
 ## Guides and tools (for professional firms)
 - Free Tools: https://truelineit.com/free-tools
 - AI Exposure Score: https://truelineit.com/ai-exposure-score
 - Margin Leakage Calculator: https://truelineit.com/margin-leakage-calculator
 - Blog index: https://truelineit.com/blog
-- AI Automation ROI Guide: The Cost of Shadow AI and Manual Admin: https://truelineit.com/blog/ai-automation-roi-guide
-- Staff Use ChatGPT With Client Files: https://truelineit.com/blog/staff-use-chatgpt-with-client-files
-- ChatGPT and PIPEDA: what your business needs to know now: https://truelineit.com/blog/is-your-business-pipeda-compliant
-- Secure Voice AI for Law and Accounting Firms: https://truelineit.com/blog/voice-ai-law-accounting-confidentiality
-- The Cyber Insurance Trap in App Integrations: https://truelineit.com/blog/financial-integration-insurance-vulnerabilities
-- Zapier Alternatives: What to Check First: https://truelineit.com/blog/sovereign-zapier-alternatives-compliance
-- What Sovereign AI Means for Your Business: https://truelineit.com/blog/what-sovereign-ai-actually-means
+- AI Automation ROI: Shadow AI and Admin Costs: https://truelineit.com/blog/ai-automation-roi-guide
+- Staff Using ChatGPT With Client Files: A Policy Checklist: https://truelineit.com/blog/staff-use-chatgpt-with-client-files
+- PIPEDA and Staff AI Use: A Compliance Checklist: https://truelineit.com/blog/is-your-business-pipeda-compliant
+- AI Note-Takers on Client Calls: A Firm Checklist: https://truelineit.com/blog/voice-ai-law-accounting-confidentiality
+- Before You Connect an Automation Tool to Client Files: https://truelineit.com/blog/sovereign-zapier-alternatives-compliance
+- What Sovereign AI Means for Your Firm's Client Data: https://truelineit.com/blog/what-sovereign-ai-actually-means
 
 ## Contact
 Website: https://truelineit.com
