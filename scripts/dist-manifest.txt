@@ -56,6 +56,10 @@ blog/what-sovereign-ai-actually-means.html
 blog/what-is-missed-call-text-back.html
 blog/how-to-reply-to-google-reviews.html
 blog/how-to-get-more-google-reviews.html
+blog/how-to-follow-up-on-a-quote.html
+blog/website-for-contractors.html
+blog/ai-receptionist-for-salons.html
+blog/what-is-an-ai-receptionist.html
 blog/what-is-speed-to-lead.html
 blog/how-to-ask-for-a-google-review.html
 cold-outreach.html
