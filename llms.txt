@@ -91,6 +91,9 @@ Plain-English guides. Each links to the matching service page.
 - Free Tools: https://truelineit.com/free-tools
 - AI Exposure Score: https://truelineit.com/ai-exposure-score
 - Margin Leakage Calculator: https://truelineit.com/margin-leakage-calculator
+- Estimate Checklist: https://truelineit.com/free-tools/estimate-checklist
+- Lead-Path Map: https://truelineit.com/free-tools/lead-path-map
+- Appointment Reminder Text Checker: https://truelineit.com/free-tools/appointment-reminder-checker
 - Blog index: https://truelineit.com/blog
 - AI Automation ROI: Shadow AI and Admin Costs: https://truelineit.com/blog/ai-automation-roi-guide
 - Staff Using ChatGPT With Client Files: A Policy Checklist: https://truelineit.com/blog/staff-use-chatgpt-with-client-files

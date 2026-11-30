@@ -35,14 +35,14 @@ const PAGE_ROOT = path.join(ROOT, 'templates', 'pages');
 const PARTIALS = path.join(ROOT, 'templates', 'partials');
 const SHELLS = path.join(ROOT, 'templates', 'shells');
 
-const VERSIONED_CSS = ['site.css', 'landing.css'];
+const VERSIONED_CSS = ['site.css', 'landing.css', 'tools.css'];
 const CSS_VERSIONS = Object.fromEntries(VERSIONED_CSS.map((name) => [
   name,
   crypto.createHash('sha256').update(fs.readFileSync(path.join(ROOT, 'assets', name))).digest('hex').slice(0, 10),
 ]));
 
 function stampAssets(html) {
-  return html.replace(/(href="\/assets\/(site\.css|landing\.css))(\?v=[^"]*)?"/g,
+  return html.replace(/(href="\/assets\/(site\.css|landing\.css|tools\.css))(\?v=[^"]*)?"/g,
     (match, prefix, name) => prefix + '?v=' + CSS_VERSIONS[name] + '"');
 }
 
@@ -93,13 +93,19 @@ const LANDING = new Set([
   'speed-to-lead-for-property-managers.html',
   'appointment-reminders-for-property-managers.html',
 ]);
-// Ben t2120u 2026-11-29: free-tools.html is the Free Tools hub (calm info shell, no form, no call button in the body).
-const INFO = new Set(['about.html', 'terms.html', 'privacy.html', 'free-tools.html']);
+// Ben t2195u 2026-11-29 11:56 PM ET: every free-tool page (hub, tools) uses one tool layout (assets/tools.css) and has no sticky CTA bar.
+const TOOLS = new Set([
+  'free-tools.html',
+  'ai-exposure-score.html',
+  'margin-leakage-calculator.html',
+  'free-tools/estimate-checklist.html',
+  'free-tools/lead-path-map.html',
+  'free-tools/appointment-reminder-checker.html',
+]);
+const INFO = new Set(['about.html', 'terms.html', 'privacy.html']);
 const PAGE = new Set([
   '404.html',
   'thank-you.html',
-  'margin-leakage-calculator.html',
-  'ai-exposure-score.html',
 ]);
 
 const CALL = '<a href="tel:+16473605774" class="btn-primary" onclick="window.dataLayer=window.dataLayer||[];window.dataLayer.push({event:\'click_to_call\'});">Call (647) 360-5774</a>';
@@ -172,7 +178,7 @@ function templateFor(rel) {
   if (rel.startsWith('blog/') || rel === 'blog.html') return 'blog';
   if (LANDING.has(rel)) return 'landing';
   if (INFO.has(rel)) return 'info';
-  if (PAGE.has(rel)) return 'page';
+  if (PAGE.has(rel) || TOOLS.has(rel)) return 'page';
   throw new Error('No template for ' + rel);
 }
 
@@ -218,7 +224,7 @@ function replaceElement(html, tag, replacement, which) {
   return html.slice(0, start) + replacement + html.slice(end);
 }
 
-function splitPage(html) {
+function splitPage(html, noSticky) {
   const bodyAt = html.indexOf('<body');
   if (bodyAt < 0) throw new Error('Missing body');
   const bodyOpenEnd = html.indexOf('>', bodyAt) + 1;
@@ -228,6 +234,9 @@ function splitPage(html) {
   const footerEnd = elementEnd(html, footerAt, 'footer');
   const between = html.slice(navEnd, footerAt);
   const stickyMatch = between.match(/<(div|aside) class="sticky-mobile-cta\b/);
+  if (!stickyMatch && noSticky) {
+    return { head: html.slice(0, bodyAt), bodyOpen: html.slice(bodyAt, bodyOpenEnd), preamble: html.slice(bodyOpenEnd, navAt), beforeSticky: between, afterSticky: '', stickyKind: 'none', trail: html.slice(footerEnd) };
+  }
   if (!stickyMatch) throw new Error('Missing sticky call bar');
   const stickyAt = stickyMatch.index;
   const stickyEnd = elementEnd(between, stickyAt, stickyMatch[1]);
@@ -514,23 +523,6 @@ function aboutModel(html) {
   };
 }
 
-// Free Tools hub (Ben t2120u 2026-11-29): calm legal-head intro, then one card per tool.
-function freeToolsModel(html) {
-  const main = inner(html.slice(html.indexOf('<main')), 'main');
-  const title = must(main, /<h1>([\s\S]*?)<\/h1>/, 'free-tools title');
-  const lede = must(main, /<p class="about-intro-text">([\s\S]*?)<\/p>/, 'free-tools intro');
-  const list = main.match(/<ul class="tool-list">[\s\S]*?<\/ul>/);
-  if (!list) throw new Error('Missing free-tools tool list');
-  return {
-    kicker: '',
-    title,
-    lede,
-    body: infoArticle(list[0]),
-    plainLegal: true,
-    closingHtml: '', // one goal: pick a tool. No form, no call box.
-  };
-}
-
 function topLevelElements(html) {
   const out = [];
   let i = 0;
@@ -617,13 +609,13 @@ function legalModel(html, which) {
 function buildOne(rel) {
   const source = read(path.join(PAGE_ROOT, rel));
   const template = templateFor(rel);
-  const parts = splitPage(source);
+  const parts = splitPage(source, TOOLS.has(rel));
   let beforeSticky = parts.beforeSticky;
   let bodyOpen = parts.bodyOpen;
   if (template === 'info') {
-    const model = rel === 'about.html' ? aboutModel(source) : rel === 'free-tools.html' ? freeToolsModel(source) : legalModel(source, rel.replace('.html', ''));
+    const model = rel === 'about.html' ? aboutModel(source) : legalModel(source, rel.replace('.html', ''));
     beforeSticky = replaceElement(beforeSticky, 'main', infoMain(model));
-    bodyOpen = bodyOpen.replace('<body', rel === 'about.html' ? '<body class="info-page page-about"' : rel === 'free-tools.html' ? '<body class="info-page page-free-tools"' : '<body class="info-page"');
+    bodyOpen = bodyOpen.replace('<body', rel === 'about.html' ? '<body class="info-page page-about"' : '<body class="info-page"');
   }
   beforeSticky = expandIncludes(beforeSticky);
   beforeSticky = applyConversations(beforeSticky);
@@ -631,8 +623,8 @@ function buildOne(rel) {
   const variant = headerVariant(source, rel);
   const header = filterNav(headerPartial(variant), rel);
   const footer = partial('footer.html');
-  let sticky = partial(parts.stickyKind === 'consultation' ? 'sticky-consultation.html' : 'sticky-call.html');
-  if (template === 'info' && rel !== 'about.html' && rel !== 'free-tools.html') {
+  let sticky = parts.stickyKind === 'none' ? '' : partial(parts.stickyKind === 'consultation' ? 'sticky-consultation.html' : 'sticky-call.html');
+  if (template === 'info' && rel !== 'about.html') {
     // Ben t1908u/t1910u: plain Call link only on Terms and Privacy. The shared partial is not edited.
     sticky = sticky.replace(/\n\s*<span>[^<]*<\/span>/, '');
     if (/<span>/.test(sticky)) throw new Error('Sticky tagline still present on ' + rel);

@@ -1,0 +1,123 @@
+/* Free tool pages: one shared look (Ben t2195u, 29 Nov 2026 11:56 PM ET).
+   Used only by /free-tools, /ai-exposure-score, /margin-leakage-calculator and /free-tools/*.
+   Linked after site.css. Nothing here applies to any other page. */
+body.tool-page { background: #fafaf8; color: #1a2744; }
+.tool-main { max-width: 760px; margin: 0 auto; padding: 28px 20px 56px; box-sizing: border-box; }
+.tool-main *, .tool-main *::before, .tool-main *::after { box-sizing: border-box; }
+.tool-main :focus-visible { outline: 3px solid #2563eb; outline-offset: 2px; }
+
+.tool-crumbs { margin: 0 0 18px; font-size: 0.9rem; }
+.tool-crumbs ol { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 4px 8px; color: #42506e; }
+.tool-crumbs li { display: flex; align-items: center; }
+.tool-crumbs li + li::before { content: "\203A"; margin-right: 8px; color: #5a6a8a; }
+.tool-crumbs a { color: #1d4ed8; text-decoration: underline; display: inline-block; padding: 8px 0; }
+
+.tool-main h1 { font-size: clamp(1.7rem, 4.6vw, 2.3rem); line-height: 1.2; margin: 0 0 12px; color: #1a2744; font-weight: 700; }
+.tool-lede { font-size: 1.08rem; line-height: 1.55; color: #42506e; margin: 0 0 24px; max-width: 62ch; }
+.tool-main h2 { font-size: clamp(1.25rem, 3.2vw, 1.55rem); line-height: 1.25; margin: 0 0 10px; color: #1a2744; }
+.tool-main h3 { font-size: 1.1rem; line-height: 1.3; margin: 0 0 6px; color: #1a2744; }
+.tool-main p { line-height: 1.6; color: #2b3858; margin: 0 0 12px; }
+.tool-main a { color: #1d4ed8; }
+
+/* The tool itself */
+.tool-panel { background: #fff; border: 1px solid #dde6f5; border-radius: 14px; padding: 22px 20px; margin: 0 0 18px; box-shadow: 0 6px 24px rgba(26, 39, 68, 0.05); }
+.tool-panel > h2 { font-size: 1.15rem; margin-bottom: 14px; }
+.tool-field { margin: 0 0 18px; }
+.tool-field label, .tool-field .tool-label { display: block; font-weight: 700; margin: 0 0 6px; color: #1a2744; }
+.tool-field input[type="number"], .tool-field input[type="text"], .tool-field select, .tool-field textarea {
+  width: 100%; min-height: 48px; padding: 12px 14px; border: 1.5px solid #b8c5de; border-radius: 8px;
+  font: inherit; font-size: 1rem; background: #fff; color: #1a2744;
+}
+.tool-field textarea { min-height: 150px; resize: vertical; line-height: 1.5; }
+.tool-field input[type="range"] { width: 100%; min-height: 44px; }
+.tool-hint { font-size: 0.9rem; color: #42506e; margin: 6px 0 0; }
+.tool-range-row { display: flex; justify-content: space-between; gap: 8px; font-size: 0.85rem; color: #42506e; }
+.tool-range-row strong { color: #1a2744; }
+
+fieldset.tool-q { border: 0; border-top: 1px solid #e6edf8; margin: 0; padding: 14px 0 6px; min-width: 0; }
+fieldset.tool-q:first-of-type { border-top: 0; padding-top: 0; }
+fieldset.tool-q legend { font-weight: 700; line-height: 1.4; padding: 0; margin: 0 0 8px; color: #1a2744; }
+.tool-options { display: flex; flex-wrap: wrap; gap: 8px; }
+.tool-option, .tool-check {
+  display: inline-flex; align-items: center; gap: 10px; min-height: 44px; padding: 8px 14px;
+  border: 1.5px solid #b8c5de; border-radius: 8px; background: #fff; cursor: pointer; font-size: 1rem; color: #1a2744;
+}
+.tool-option input, .tool-check input { width: 22px; height: 22px; margin: 0; flex: 0 0 auto; accent-color: #1a2744; }
+.tool-option:has(input:checked), .tool-check:has(input:checked) { border-color: #1a2744; background: #eef3fc; }
+.tool-checks { display: grid; gap: 8px; }
+.tool-check { width: 100%; align-items: flex-start; line-height: 1.4; }
+.tool-check input { margin-top: 1px; }
+
+.tool-channel { border: 1px solid #dde6f5; border-radius: 10px; padding: 8px 10px; margin: 0 0 8px; background: #fff; }
+.tool-channel .tool-check { border: 0; padding-left: 4px; }
+.tool-channel-detail { display: none; padding: 4px 4px 10px 36px; }
+.tool-channel.is-on .tool-channel-detail { display: block; }
+.tool-channel-detail .tool-field { margin-bottom: 10px; }
+.tool-channel-detail .tool-label { font-weight: 600; font-size: 0.95rem; }
+
+.tool-actions { display: flex; flex-wrap: wrap; gap: 10px; margin: 14px 0 0; }
+.tool-btn { min-height: 48px; padding: 12px 20px; border-radius: 8px; border: 1.5px solid #1a2744; background: #1a2744; color: #fff; font: inherit; font-weight: 700; cursor: pointer; }
+.tool-btn:hover { background: #243354; }
+.tool-btn.tool-btn-ghost { background: #fff; color: #1a2744; }
+.tool-btn.tool-btn-ghost:hover { background: #eef3fc; }
+
+/* Result card: same component on every tool */
+.tool-result { background: #eef3fc; border: 1px solid #c9d8f0; border-left: 6px solid #1a2744; border-radius: 12px; padding: 18px 20px; margin: 0 0 28px; }
+.tool-result > h2 { font-size: 1.1rem; margin: 0 0 8px; }
+.tool-result .tool-big { font-family: Fraunces, Georgia, serif; font-size: clamp(1.5rem, 6vw, 2.1rem); font-weight: 700; line-height: 1.15; color: #1a2744; margin: 0 0 4px; overflow-wrap: anywhere; word-break: break-word; }
+.tool-result .tool-big-label { font-size: 0.85rem; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; color: #42506e; margin: 12px 0 2px; }
+.tool-result .tool-big-label:first-of-type { margin-top: 0; }
+.tool-result ul, .tool-result ol { margin: 0 0 12px; padding-left: 1.2rem; color: #2b3858; line-height: 1.5; }
+.tool-result li { margin: 0 0 4px; }
+.tool-result h3 { margin-top: 12px; }
+.tool-result .tool-next { margin: 12px 0 0; padding-top: 10px; border-top: 1px solid #c9d8f0; }
+.tool-badge { display: inline-block; padding: 3px 10px; border-radius: 6px; color: #fff; font-weight: 700; font-size: 0.9rem; vertical-align: middle; }
+.tool-badge.is-critical { background: #b91c1c; }
+.tool-badge.is-moderate { background: #b45309; }
+.tool-badge.is-well { background: #15803d; }
+.tool-example { display: inline-block; margin-left: 8px; padding: 2px 8px; border: 1px solid #5a6a8a; border-radius: 4px; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #42506e; vertical-align: middle; }
+.tool-example[hidden] { display: none; }
+
+/* Sections under the tool */
+.tool-section { margin: 0 0 30px; }
+.tool-section ul, .tool-section ol { padding-left: 1.2rem; color: #2b3858; line-height: 1.55; margin: 0 0 12px; }
+.tool-section li { margin: 0 0 6px; }
+.tool-main details { border: 1px solid #dde6f5; border-radius: 10px; background: #fff; margin: 0 0 8px; padding: 0 16px; }
+.tool-main details summary { cursor: pointer; font-weight: 700; padding: 14px 0; min-height: 44px; color: #1a2744; }
+.tool-main details p { margin: 0 0 14px; }
+.tool-sources li { overflow-wrap: anywhere; }
+
+/* Soft CTA at the bottom: form (firm tools) or call block (trades, salons, hub) */
+.tool-cta { background: #fff; border: 1px solid #dde6f5; border-radius: 14px; padding: 22px 20px; margin: 0 0 8px; text-align: center; }
+.tool-cta h2 { margin-bottom: 8px; }
+.tool-cta .form-card { max-width: 480px; margin: 0 auto; text-align: left; color: #1a2744; }
+.tool-cta .gov-form-wrap { max-width: 480px; margin: 0 auto 8px; text-align: left; }
+.tool-call-link { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 12px 22px; border-radius: 8px; background: #1a2744; color: #fff !important; font-weight: 700; text-decoration: none; }
+.tool-call-link:hover { background: #243354; }
+
+/* Hub cards: same format for every card */
+.tool-group-note { color: #42506e; margin: 0 0 14px; }
+.tool-main ul.tool-card-list { list-style: none; margin: 0 0 24px; padding: 0; display: grid; grid-template-columns: 1fr; gap: 10px; }
+@media (min-width: 640px) { .tool-card-list { grid-template-columns: 1fr 1fr; } }
+.tool-card { background: #fff; border: 1px solid #dde6f5; border-radius: 12px; padding: 14px 16px; display: flex; flex-direction: column; gap: 4px; }
+.tool-card h3 { margin: 0; font-size: 1.05rem; }
+.tool-card h3 a { display: inline-block; padding: 2px 0; min-height: 24px; }
+.tool-card p { margin: 0; font-size: 0.95rem; color: #42506e; line-height: 1.45; }
+.tool-tag { align-self: flex-start; font-size: 0.75rem; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; color: #1a2744; background: #eef3fc; border-radius: 4px; padding: 2px 8px; }
+
+.tool-main .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; }
+
+@media (max-width: 480px) {
+  .tool-main { padding: 20px 16px 44px; }
+  .tool-panel, .tool-result, .tool-cta { padding-left: 14px; padding-right: 14px; }
+  .tool-option { flex: 1 1 auto; justify-content: flex-start; }
+}
+
+/* Print: only the printable list (estimate checklist, lead-path map) */
+@media print {
+  nav.tl-nav, footer, .skip-link, .tool-crumbs, .tool-noprint, .tool-lede, .tool-panel, .tool-section, .tool-cta, .tool-actions, .tool-next { display: none !important; }
+  body.tool-page { background: #fff; }
+  .tool-main { max-width: none; padding: 0; }
+  .tool-result { border: 0; background: #fff; padding: 0; margin: 0; }
+  .tool-result.tool-printable { display: block !important; }
+}
