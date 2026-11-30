@@ -1,0 +1,350 @@
+/* Shared engine for the free tools (Ben t2216u, 30 Nov 2026).
+   Everything runs in the browser. Nothing is uploaded, stored or sent.
+
+   A tool page supplies a CONFIG (data): fields, data tables, template strings and a small
+   build(values, ctx) function that returns result blocks. This file does the rest:
+   form rendering, input cleaning (blank, 0 and huge numbers), result blocks with
+   copy / download (.txt, .csv, .ics, QR as SVG or PNG) / print, and a read-aloud timer.
+
+   A new audience, province or state is a new entry in a page's config data, not a new page.
+   Use: TL.mount({ form: '#tool-form', out: '#tool-out', fields: [...], build: function (v, ctx) {...} }). */
+(function () {
+  'use strict';
+  var TL = window.TL || {};
+
+  /* ---------- small helpers ---------- */
+  TL.esc = function (s) {
+    return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  };
+  TL.fmt = function (n, digits) {
+    if (n == null || !isFinite(n)) return '';
+    return new Intl.NumberFormat('en-CA', { maximumFractionDigits: digits == null ? 0 : digits, minimumFractionDigits: digits == null ? 0 : digits }).format(n);
+  };
+  TL.money = function (n, digits) {
+    if (n == null || !isFinite(n)) return '';
+    return '$' + TL.fmt(n, digits == null ? 2 : digits);
+  };
+  TL.or = function (value, placeholder) { return value ? value : placeholder; };
+  TL.clean = function (s, max) { return String(s == null ? '' : s).replace(/\s+/g, ' ').trim().slice(0, max || 120); };
+  TL.cleanMulti = function (s, max) {
+    return String(s == null ? '' : s).replace(/\r/g, '').replace(/[ \t]+/g, ' ').replace(/\n{3,}/g, '\n\n').trim().slice(0, max || 2000);
+  };
+  TL.num = function (raw, min, max) {
+    var s = String(raw == null ? '' : raw).replace(/[^0-9.\-]/g, '');
+    if (s === '' || s === '-' || s === '.') return { value: null, capped: false };
+    var n = parseFloat(s);
+    if (!isFinite(n)) return { value: null, capped: false };
+    var capped = false;
+    if (min != null && n < min) { n = min; capped = true; }
+    if (max != null && n > max) { n = max; capped = true; }
+    return { value: n, capped: capped };
+  };
+
+  /* Template strings: {name} fills a value; {?name}...{/name} shows when the value is set;
+     {!name}...{/name} shows when it is empty. Values are plain text (the caller escapes for HTML). */
+  TL.fill = function (tpl, vars) {
+    var out = String(tpl), prev, guard = 0;
+    do {
+      prev = out;
+      out = out.replace(/\{\?(\w+)\}([\s\S]*?)\{\/\1\}/g, function (m, k, body) { return vars[k] ? body : ''; });
+      out = out.replace(/\{!(\w+)\}([\s\S]*?)\{\/\1\}/g, function (m, k, body) { return vars[k] ? '' : body; });
+      guard++;
+    } while (out !== prev && guard < 12);
+    out = out.replace(/\{(\w+)\}/g, function (m, k) { return vars[k] == null ? '' : String(vars[k]); });
+    return out.replace(/[ \t]+\n/g, '\n').replace(/ {2,}/g, ' ').replace(/ ([,.;:!?])/g, '$1').replace(/\n{3,}/g, '\n\n').trim();
+  };
+
+  TL.words = function (text) {
+    var m = String(text || '').trim().match(/\S+/g);
+    return m ? m.length : 0;
+  };
+  /* Spoken pace used for the read-aloud estimate: 2.5 words a second (about 150 a minute). */
+  TL.PACE = 2.5;
+  TL.seconds = function (text) { return Math.round(TL.words(text) / TL.PACE); };
+
+  /* SMS segments. GSM-7 text fits 160 characters in one segment (153 per segment when joined).
+     Any other character switches the whole message to UCS-2: 70 per segment (67 when joined). */
+  var GSM = '@\u00a3$\u00a5\u00e8\u00e9\u00f9\u00ec\u00f2\u00c7\n\u00d8\u00f8\r\u00c5\u00e5\u0394_\u03a6\u0393\u039b\u03a9\u03a0\u03a8\u03a3\u0398\u039e\u00c6\u00e6\u00df\u00c9 !"#\u00a4%&\'()*+,-./0123456789:;<=>?\u00a1ABCDEFGHIJKLMNOPQRSTUVWXYZ\u00c4\u00d6\u00d1\u00dc\u00a7\u00bfabcdefghijklmnopqrstuvwxyz\u00e4\u00f6\u00f1\u00fc\u00e0';
+  var GSM_EXT = '^{}\\[~]|\u20ac';
+  TL.sms = function (text) {
+    var s = String(text || ''), units = 0, gsm = true, i, ch;
+    for (i = 0; i < s.length; i++) {
+      ch = s.charAt(i);
+      if (GSM.indexOf(ch) >= 0) units += 1;
+      else if (GSM_EXT.indexOf(ch) >= 0) units += 2;
+      else { gsm = false; break; }
+    }
+    var chars = Array.from(s).length, single, multi;
+    if (gsm) { single = 160; multi = 153; } else { units = s.length; single = 70; multi = 67; }
+    var segments = units === 0 ? 0 : (units <= single ? 1 : Math.ceil(units / multi));
+    return { chars: chars, units: units, encoding: gsm ? 'GSM-7' : 'UCS-2', segments: segments, perSegment: units <= single ? single : multi };
+  };
+
+  /* ---------- copy / download / print ---------- */
+  TL.copy = function (text, btn) {
+    var label = btn ? (btn.getAttribute('data-label') || btn.textContent) : '';
+    if (btn) btn.setAttribute('data-label', label);
+    function done(ok) {
+      if (!btn) return;
+      btn.textContent = ok ? 'Copied' : 'Select the text and press Ctrl+C';
+      setTimeout(function () { btn.textContent = label; }, 2200);
+    }
+    function fallback() {
+      var t = document.createElement('textarea');
+      t.value = text; t.setAttribute('readonly', ''); t.style.position = 'fixed'; t.style.opacity = '0';
+      document.body.appendChild(t); t.select();
+      var ok = false;
+      try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+      document.body.removeChild(t); done(ok);
+    }
+    if (navigator.clipboard && window.isSecureContext) {
+      navigator.clipboard.writeText(text).then(function () { done(true); }, fallback);
+    } else { fallback(); }
+  };
+  TL.download = function (name, content, mime) {
+    var blob = content instanceof Blob ? content : new Blob([content], { type: (mime || 'text/plain') + ';charset=utf-8' });
+    var url = URL.createObjectURL(blob);
+    var a = document.createElement('a');
+    a.href = url; a.download = name;
+    document.body.appendChild(a); a.click(); document.body.removeChild(a);
+    setTimeout(function () { URL.revokeObjectURL(url); }, 1500);
+  };
+
+  /* CSV with quotes, and a guard so a cell that starts with = + - @ is not run as a formula. */
+  TL.csv = function (rows) {
+    return rows.map(function (row) {
+      return row.map(function (cell) {
+        var s = cell == null ? '' : String(cell);
+        if (typeof cell === 'string' && /^[=+\-@\t\r]/.test(s) && !/^-?\d+(\.\d+)?$/.test(s)) s = "'" + s;
+        return /[",\n\r]/.test(s) ? '"' + s.replace(/"/g, '""') + '"' : s;
+      }).join(',');
+    }).join('\r\n') + '\r\n';
+  };
+
+  /* Calendar file (.ics). Events use floating local time, so they show at the same clock time anywhere. */
+  function icsEsc(s) { return String(s || '').replace(/\\/g, '\\\\').replace(/;/g, '\\;').replace(/,/g, '\\,').replace(/\r?\n/g, '\\n'); }
+  function icsFold(line) {
+    var out = [], i = 0;
+    while (line.length - i > 72) { out.push(line.substr(i, 72)); i += 72; }
+    out.push(line.substr(i));
+    return out.join('\r\n ');
+  }
+  TL.ics = function (events, prodId) {
+    var now = new Date();
+    function p(n) { return (n < 10 ? '0' : '') + n; }
+    var stamp = now.getUTCFullYear() + p(now.getUTCMonth() + 1) + p(now.getUTCDate()) + 'T' + p(now.getUTCHours()) + p(now.getUTCMinutes()) + p(now.getUTCSeconds()) + 'Z';
+    var lines = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//' + (prodId || 'Trueline IT free tools') + '//EN', 'CALSCALE:GREGORIAN'];
+    events.forEach(function (e, i) {
+      var d = e.date.replace(/-/g, '');
+      lines.push('BEGIN:VEVENT', 'UID:' + stamp + '-' + i + '@truelineit.com', 'DTSTAMP:' + stamp,
+        'DTSTART:' + d + 'T' + (e.start || '090000'), 'DTEND:' + d + 'T' + (e.end || '091500'),
+        icsFold('SUMMARY:' + icsEsc(e.title)), icsFold('DESCRIPTION:' + icsEsc(e.desc)), 'END:VEVENT');
+    });
+    lines.push('END:VCALENDAR');
+    return lines.join('\r\n') + '\r\n';
+  };
+
+  /* QR codes are made here, in the page, with the small MIT-licensed library in /assets/qrcode.js. */
+  TL.qr = function (text) {
+    if (typeof qrcode !== 'function' || !text || text.length > 900) return null;
+    try { var q = qrcode(0, 'M'); q.addData(text); q.make(); return q; } catch (e) { return null; }
+  };
+  TL.qrSvg = function (text, px) {
+    var q = TL.qr(text); if (!q) return '';
+    var n = q.getModuleCount(), m = 4, size = n + m * 2, d = '', r, c;
+    for (r = 0; r < n; r++) for (c = 0; c < n; c++) if (q.isDark(r, c)) d += 'M' + (c + m) + ' ' + (r + m) + 'h1v1h-1z';
+    return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ' + size + ' ' + size + '"' + (px ? ' width="' + px + '" height="' + px + '"' : '') +
+      ' shape-rendering="crispEdges" role="img" aria-label="QR code"><rect width="' + size + '" height="' + size + '" fill="#fff"/><path d="' + d + '" fill="#000"/></svg>';
+  };
+  TL.qrPng = function (text, px, cb) {
+    var q = TL.qr(text); if (!q) return;
+    var n = q.getModuleCount(), m = 4, size = n + m * 2, cell = Math.max(1, Math.floor((px || 1000) / size));
+    var cv = document.createElement('canvas'); cv.width = cv.height = size * cell;
+    var g = cv.getContext('2d'); g.fillStyle = '#fff'; g.fillRect(0, 0, cv.width, cv.height); g.fillStyle = '#000';
+    for (var r = 0; r < n; r++) for (var c = 0; c < n; c++) if (q.isDark(r, c)) g.fillRect((c + m) * cell, (r + m) * cell, cell, cell);
+    cv.toBlob(function (b) { if (b) cb(b); }, 'image/png');
+  };
+
+  /* Print one block, or everything. Page size is set only for the print job. */
+  TL.print = function (blockEl, pageSize) {
+    var body = document.body, style = document.getElementById('tl-page-style');
+    if (!style) { style = document.createElement('style'); style.id = 'tl-page-style'; document.head.appendChild(style); }
+    style.textContent = pageSize === 'a4' ? '@page{size:A4;margin:12mm}' : (pageSize === 'letter' ? '@page{size:letter;margin:0.5in}' : '');
+    if (blockEl) { body.classList.add('tl-print-one'); blockEl.classList.add('tl-print-target'); }
+    function cleanup() {
+      body.classList.remove('tl-print-one');
+      var t = document.querySelectorAll('.tl-print-target');
+      for (var i = 0; i < t.length; i++) t[i].classList.remove('tl-print-target');
+      style.textContent = '';
+      window.removeEventListener('afterprint', cleanup);
+    }
+    window.addEventListener('afterprint', cleanup);
+    window.print();
+    setTimeout(function () { if (!window.matchMedia || !window.matchMedia('print').matches) cleanup(); }, 1500);
+  };
+
+  /* ---------- the mount: form + result blocks ---------- */
+  function optHtml(o, sel) { return '<option value="' + TL.esc(o.v) + '"' + (o.v === sel ? ' selected' : '') + '>' + TL.esc(o.l) + '</option>'; }
+
+  function fieldHtml(f, uid) {
+    var id = uid + '-' + f.id, hint = f.hint ? '<p class="tool-hint" id="' + id + '-h">' + TL.esc(f.hint) + '</p>' : '';
+    var cap = f.type === 'number' ? '<p class="tool-hint tl-cap" id="' + id + '-cap" hidden></p>' : '';
+    var desc = f.hint ? ' aria-describedby="' + id + '-h"' : '';
+    var h = '<div class="tool-field" data-field="' + f.id + '">';
+    if (f.type === 'radio' || f.type === 'checks') {
+      h = '<fieldset class="tool-q" data-field="' + f.id + '"><legend>' + TL.esc(f.label) + '</legend><div class="tool-options">';
+      (f.options || []).forEach(function (o, i) {
+        var on = f.type === 'radio' ? o.v === f.value : (f.value || []).indexOf(o.v) >= 0;
+        h += '<label class="tool-option"><input type="' + (f.type === 'radio' ? 'radio' : 'checkbox') + '" name="' + id + '" value="' + TL.esc(o.v) + '"' + (on ? ' checked' : '') + '> <span>' + TL.esc(o.l) + '</span></label>';
+      });
+      return h + '</div>' + hint + '</fieldset>';
+    }
+    if (f.type === 'check') {
+      return '<div class="tool-field" data-field="' + f.id + '"><label class="tool-check"><input type="checkbox" id="' + id + '"' + (f.value ? ' checked' : '') + '> <span>' + TL.esc(f.label) + '</span></label>' + hint + '</div>';
+    }
+    h += '<label for="' + id + '">' + TL.esc(f.label) + '</label>';
+    if (f.type === 'select') {
+      h += '<select id="' + id + '"' + desc + '>' + (f.options || []).map(function (o) { return optHtml(o, f.value); }).join('') + '</select>';
+    } else if (f.type === 'textarea') {
+      h += '<textarea id="' + id + '" rows="' + (f.rows || 6) + '" maxlength="' + (f.maxlength || 2000) + '"' + desc + (f.placeholder ? ' placeholder="' + TL.esc(f.placeholder) + '"' : '') + '>' + TL.esc(f.value || '') + '</textarea>';
+    } else if (f.type === 'number') {
+      h += '<input type="text" inputmode="decimal" autocomplete="off" id="' + id + '" value="' + TL.esc(f.value == null ? '' : f.value) + '"' + desc + (f.placeholder ? ' placeholder="' + TL.esc(f.placeholder) + '"' : '') + '>';
+    } else if (f.type === 'date') {
+      h += '<input type="date" id="' + id + '" value="' + TL.esc(f.value || '') + '"' + desc + '>';
+    } else {
+      h += '<input type="text" autocomplete="off" id="' + id + '" maxlength="' + (f.maxlength || 80) + '" value="' + TL.esc(f.value || '') + '"' + desc + (f.placeholder ? ' placeholder="' + TL.esc(f.placeholder) + '"' : '') + '>';
+    }
+    return h + hint + cap + '</div>';
+  }
+
+  var mountCount = 0;
+  TL.mount = function (cfg) {
+    var formEl = document.querySelector(cfg.form), outEl = document.querySelector(cfg.out);
+    if (!formEl || !outEl) return null;
+    var uid = 'tl' + (++mountCount), blocks = [], timerId = null, edited = false;
+
+    formEl.innerHTML = cfg.fields.map(function (f) { return fieldHtml(f, uid); }).join('') +
+      '<div class="tool-actions tool-noprint"><button type="button" class="tool-btn tool-btn-ghost" data-act="reset">' + TL.esc(cfg.resetLabel || 'Reset') + '</button>' +
+      (cfg.exampleNote ? '<span class="tool-example" data-example>' + TL.esc(cfg.exampleNote) + '</span>' : '') + '</div>';
+
+    function read() {
+      var v = {};
+      cfg.fields.forEach(function (f) {
+        var wrap = formEl.querySelector('[data-field="' + f.id + '"]'), id = uid + '-' + f.id, el;
+        if (f.type === 'radio') {
+          el = wrap.querySelector('input:checked'); v[f.id] = el ? el.value : (f.value || '');
+        } else if (f.type === 'checks') {
+          v[f.id] = [].slice.call(wrap.querySelectorAll('input:checked')).map(function (x) { return x.value; });
+        } else if (f.type === 'check') {
+          v[f.id] = document.getElementById(id).checked;
+        } else if (f.type === 'number') {
+          var r = TL.num(document.getElementById(id).value, f.min == null ? 0 : f.min, f.max == null ? 1e9 : f.max);
+          v[f.id] = r.value;
+          var capEl = document.getElementById(id + '-cap');
+          if (capEl) {
+            capEl.hidden = !r.capped;
+            capEl.textContent = r.capped ? 'Value changed to stay between ' + TL.fmt(f.min == null ? 0 : f.min, 2) + ' and ' + TL.fmt(f.max == null ? 1e9 : f.max, 2) + '.' : '';
+          }
+        } else if (f.type === 'textarea') {
+          v[f.id] = TL.cleanMulti(document.getElementById(id).value, f.maxlength || 2000);
+        } else if (f.type === 'select' || f.type === 'date') {
+          v[f.id] = document.getElementById(id).value;
+        } else {
+          v[f.id] = TL.clean(document.getElementById(id).value, f.maxlength || 80);
+        }
+        if (f.showIf) wrap.hidden = !f.showIf(v);
+      });
+      return v;
+    }
+
+    function blockHtml(b, i) {
+      var h = '<div class="tool-block' + (b.className ? ' ' + b.className : '') + '" data-block="' + i + '"' + (b.id ? ' id="' + uid + '-' + b.id + '"' : '') + '>';
+      h += '<h3>' + TL.esc(b.title) + '</h3>';
+      if (b.note) h += '<p class="tool-meta">' + TL.esc(b.note) + '</p>';
+      if (b.timer) h += '<p class="tool-meta tool-noprint tl-timer-row" data-timer="' + i + '"><span class="tl-est">' + b.timer.words + ' words: about ' + b.timer.seconds + ' seconds read aloud.</span> <span class="tl-flag ' + (b.timer.seconds > b.timer.target ? 'is-long' : 'is-ok') + '">' + (b.timer.seconds > b.timer.target ? 'Over ' + b.timer.target + ' seconds. Trim it.' : 'Under ' + b.timer.target + ' seconds.') + '</span></p>';
+      h += b.html ? '<div class="tool-block-body">' + b.html + '</div>' : '<div class="tool-msg tool-block-body">' + TL.esc(b.text || '') + '</div>';
+      h += '<div class="tool-actions tool-noprint">';
+      if (b.text) h += '<button type="button" class="tool-btn tool-btn-ghost" data-act="copy" data-i="' + i + '">Copy</button><button type="button" class="tool-btn tool-btn-ghost" data-act="txt" data-i="' + i + '">Download text</button>';
+      if (b.csv) h += '<button type="button" class="tool-btn tool-btn-ghost" data-act="csv" data-i="' + i + '">Download CSV</button>';
+      if (b.ics) h += '<button type="button" class="tool-btn tool-btn-ghost" data-act="ics" data-i="' + i + '">Download calendar file</button>';
+      if (b.htmlFile) h += '<button type="button" class="tool-btn tool-btn-ghost" data-act="htmlfile" data-i="' + i + '">Download as web page</button>';
+      if (b.qr) h += '<button type="button" class="tool-btn tool-btn-ghost" data-act="qrsvg" data-i="' + i + '">Download QR (SVG)</button><button type="button" class="tool-btn tool-btn-ghost" data-act="qrpng" data-i="' + i + '">Download QR (PNG)</button>';
+      if (b.timer) h += '<button type="button" class="tool-btn tool-btn-ghost" data-act="timer" data-i="' + i + '">Start read-aloud timer</button>';
+      if (b.print !== false) h += '<button type="button" class="tool-btn tool-btn-ghost" data-act="print" data-i="' + i + '">Print</button>';
+      return h + '</div></div>';
+    }
+
+    function allText() {
+      return blocks.filter(function (b) { return b.text; }).map(function (b) { return b.title.toUpperCase() + '\n' + b.text; }).join('\n\n----------\n\n') + '\n';
+    }
+
+    function render() {
+      stopTimer();
+      var v = read(), res = cfg.build(v, { fill: TL.fill, TL: TL }) || {};
+      blocks = res.blocks || [];
+      var h = '';
+      if (res.summary) h += '<div class="tool-summary">' + res.summary + '</div>';
+      if (res.warnings && res.warnings.length) h += '<ul class="tool-warn">' + res.warnings.map(function (w) { return '<li>' + TL.esc(w) + '</li>'; }).join('') + '</ul>';
+      h += blocks.map(blockHtml).join('');
+      h += '<div class="tool-actions tool-noprint tool-all"><button type="button" class="tool-btn" data-act="copyall">Copy everything</button><button type="button" class="tool-btn tool-btn-ghost" data-act="txtall">Download everything (.txt)</button><button type="button" class="tool-btn tool-btn-ghost" data-act="printall">Print everything</button></div>';
+      outEl.innerHTML = h;
+      var ex = formEl.querySelector('[data-example]'); if (ex) ex.hidden = edited;
+    }
+
+    function stopTimer() { if (timerId) { clearInterval(timerId); timerId = null; } }
+
+    outEl.addEventListener('click', function (e) {
+      var btn = e.target.closest ? e.target.closest('[data-act]') : null; if (!btn) return;
+      var act = btn.getAttribute('data-act'), i = parseInt(btn.getAttribute('data-i'), 10), b = blocks[i], base = cfg.filename || 'trueline-tool';
+      if (act === 'copyall') return TL.copy(allText(), btn);
+      if (act === 'txtall') return TL.download(base + '.txt', allText(), 'text/plain');
+      if (act === 'printall') return TL.print(null, cfg.pageSize);
+      if (!b) return;
+      var el = outEl.querySelector('[data-block="' + i + '"]');
+      if (act === 'copy') TL.copy(b.text, btn);
+      else if (act === 'txt') TL.download((b.file || base + '-' + b.id) + '.txt', b.title + '\n\n' + b.text + '\n', 'text/plain');
+      else if (act === 'csv') TL.download((b.file || base + '-' + b.id) + '.csv', b.csv, 'text/csv');
+      else if (act === 'ics') TL.download((b.file || base + '-' + b.id) + '.ics', b.ics, 'text/calendar');
+      else if (act === 'htmlfile') TL.download((b.file || base + '-' + b.id) + '.html', b.htmlFile, 'text/html');
+      else if (act === 'qrsvg') TL.download((b.file || base + '-qr') + '.svg', TL.qrSvg(b.qr, 600), 'image/svg+xml');
+      else if (act === 'qrpng') TL.qrPng(b.qr, 1000, function (blob) { TL.download((b.file || base + '-qr') + '.png', blob); });
+      else if (act === 'print') TL.print(el, b.pageSize || cfg.pageSize);
+      else if (act === 'timer') {
+        if (timerId) { stopTimer(); btn.textContent = 'Start read-aloud timer'; return; }
+        var t0 = Date.now(), row = outEl.querySelector('[data-timer="' + i + '"] .tl-est'), orig = row.textContent;
+        btn.textContent = 'Stop timer';
+        timerId = setInterval(function () {
+          var s = (Date.now() - t0) / 1000;
+          row.textContent = 'Timer: ' + s.toFixed(1) + ' seconds (goal: under ' + b.timer.target + ').';
+          if (s > 120) { stopTimer(); btn.textContent = 'Start read-aloud timer'; row.textContent = orig; }
+        }, 100);
+      }
+    });
+
+    function onChange(e) {
+      // Typing already re-rendered on each keystroke. A text box's later change event (fired when it loses focus)
+      // must not re-render, or it would replace the button the user is clicking and the click would be lost.
+      var t = e && e.target, isText = t && (t.tagName === 'TEXTAREA' || (t.tagName === 'INPUT' && (t.type === 'text' || t.type === 'search')));
+      if (e && e.type === 'change' && isText) return;
+      edited = true;
+      render();
+    }
+    formEl.addEventListener('input', onChange);
+    formEl.addEventListener('change', onChange);
+    formEl.addEventListener('click', function (e) {
+      var btn = e.target.closest ? e.target.closest('[data-act="reset"]') : null; if (!btn) return;
+      cfg.fields.forEach(function (f) {
+        var wrap = formEl.querySelector('[data-field="' + f.id + '"]'), id = uid + '-' + f.id;
+        if (f.type === 'radio') [].forEach.call(wrap.querySelectorAll('input'), function (x) { x.checked = x.value === f.value; });
+        else if (f.type === 'checks') [].forEach.call(wrap.querySelectorAll('input'), function (x) { x.checked = (f.value || []).indexOf(x.value) >= 0; });
+        else if (f.type === 'check') document.getElementById(id).checked = !!f.value;
+        else document.getElementById(id).value = f.value == null ? '' : f.value;
+      });
+      edited = false; render();
+    });
+    render();
+    return { render: render };
+  };
+
+  window.TL = TL;
+})();
