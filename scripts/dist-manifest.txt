@@ -49,7 +49,6 @@ assets/tailwind.css
 blog.html
 blog/staff-use-chatgpt-with-client-files.html
 blog/ai-automation-roi-guide.html
-blog/financial-integration-insurance-vulnerabilities.html
 blog/is-your-business-pipeda-compliant.html
 blog/sovereign-zapier-alternatives-compliance.html
 blog/voice-ai-law-accounting-confidentiality.html
