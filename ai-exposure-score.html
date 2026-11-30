@@ -85,7 +85,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
    "name": "How is the score worked out?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Each yes answer is one point. The score is the number of yes answers, from 0 to 15."
+    "text": "Each yes answer is one point. The score is the number of yes answers, from 0 to 15, and each band has its own label. Questions you have not answered are not counted as No, and the page shows how many are left. Your answers are added up in your browser, not on a server."
    }
   },
   {
@@ -101,7 +101,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
    "name": "Is this legal or compliance advice?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "No. It is a self-check. Privacy and professional rules differ by profession and by province or state. Ask your regulator, professional body or lawyer what applies to your firm."
+    "text": "No. It is a self-check, not legal or compliance advice. Privacy and professional rules differ by profession and by province or state, and the score cannot tell you what applies to your firm. Ask your regulator, professional body or lawyer what applies to you."
    }
   },
   {
@@ -109,7 +109,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
    "name": "Who should take the quiz?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "A partner, owner or office manager who knows how the firm handles client files, with whoever manages IT. Answer for how the firm works today, not how it plans to work."
+    "text": "A partner, owner or office manager who knows how the firm handles client files, with whoever manages IT. Answer for how the firm works today, not how it plans to work. If two people see it differently, pick the answer that matches what actually happens, and note the gap."
    }
   },
   {
@@ -123,6 +123,28 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
  ]
 }</script>
 
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@type": "WebApplication",
+ "name": "AI exposure score",
+ "url": "https://truelineit.com/ai-exposure-score",
+ "description": "AI exposure score for professional firms. Answer 15 yes-or-no questions on shadow AI, client data and your AI policy. Get a score and an action checklist.",
+ "applicationCategory": "BusinessApplication",
+ "operatingSystem": "Any",
+ "browserRequirements": "Requires JavaScript",
+ "inLanguage": "en",
+ "isAccessibleForFree": true,
+ "offers": {
+  "@type": "Offer",
+  "price": "0",
+  "priceCurrency": "USD"
+ },
+ "publisher": {
+  "@type": "Organization",
+  "name": "Trueline IT",
+  "url": "https://truelineit.com/"
+ }
+}</script>
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png">
 <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png">
@@ -262,7 +284,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </section>
 <section class="tool-section">
 <h2>How is the AI exposure score worked out?</h2>
-<p>Each yes is one point, so the score is the number of yes answers, from 0 to 15. Questions you have not answered are not counted as No. The page tells you how many are left.</p>
+<p>Each yes is one point, so the score is the number of yes answers, from 0 to 15. Questions you have not answered are not counted as No. The page tells you how many are left, and the score updates as you answer. A higher score means fewer gaps in how your firm uses AI.</p>
 <h2>What do the score bands mean?</h2>
 <ul>
 <li><strong>0&#8211;5, Critical Risk.</strong> Your business is vulnerable. Setting clear AI rules now lowers that risk.</li>
@@ -275,10 +297,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <section class="tool-section">
 <h2>Common questions</h2>
 <details><summary>What does the AI exposure score measure?</summary><p>The AI exposure score measures your firm's AI exposure across 15 yes-or-no questions about public tools, a written policy, client data, Copilot settings, training, vendors and cyber insurance. It covers shadow AI use, client data leaking into public tools, PIPEDA gaps and cyber insurance readiness.</p></details>
-<details><summary>How is the score worked out?</summary><p>Each yes answer is one point. The score is the number of yes answers, from 0 to 15.</p></details>
+<details><summary>How is the score worked out?</summary><p>Each yes answer is one point. The score is the number of yes answers, from 0 to 15, and each band has its own label. Questions you have not answered are not counted as No, and the page shows how many are left. Your answers are added up in your browser, not on a server.</p></details>
 <details><summary>What do I do after I get my AI exposure score?</summary><p>Work through the action checklist under your score, starting with the first three actions. Each No answer has one action. Copy, print or download the checklist, give each action an owner and a date, and take the quiz again in three months.</p></details>
-<details><summary>Is this legal or compliance advice?</summary><p>No. It is a self-check. Privacy and professional rules differ by profession and by province or state. Ask your regulator, professional body or lawyer what applies to your firm.</p></details>
-<details><summary>Who should take the quiz?</summary><p>A partner, owner or office manager who knows how the firm handles client files, with whoever manages IT. Answer for how the firm works today, not how it plans to work.</p></details>
+<details><summary>Is this legal or compliance advice?</summary><p>No. It is a self-check, not legal or compliance advice. Privacy and professional rules differ by profession and by province or state, and the score cannot tell you what applies to your firm. Ask your regulator, professional body or lawyer what applies to you.</p></details>
+<details><summary>Who should take the quiz?</summary><p>A partner, owner or office manager who knows how the firm handles client files, with whoever manages IT. Answer for how the firm works today, not how it plans to work. If two people see it differently, pick the answer that matches what actually happens, and note the gap.</p></details>
 <details><summary>Are my answers sent anywhere?</summary><p>No. The score is worked out in your browser from your answers. Nothing is sent or saved.</p></details>
 </section>
 <section class="tool-section tool-sources">

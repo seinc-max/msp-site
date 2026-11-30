@@ -74,18 +74,10 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
  "mainEntity": [
   {
    "@type": "Question",
-   "name": "Change the assumptions",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "Hours a week each of those people spends on thisThe starting value is 2.5 hours of a 40-hour week (6.25%). It is a planning assumption, not a measured result. Use your own number if you have one. Prompts per person a monthThe starting value is 12. It is a planning assumption."
-   }
-  },
-  {
-   "@type": "Question",
    "name": "What is margin leakage?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "It is unbilled time leaving the firm: hours of paid staff time that never turn into billed work."
+    "text": "Margin leakage is unbilled time leaving the firm: hours of paid staff time that never turn into billed work. This calculator estimates it from your headcount, the share of the team using unapproved AI, and average salary. It is a planning estimate based on salary cost, not a measured result."
    }
   },
   {
@@ -93,7 +85,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
    "name": "How is the margin leakage figure worked out?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "People who handle client work, times the share using unapproved AI, times average salary, times 6.25% (about 2.5 hours of a 40-hour week)."
+    "text": "People who handle client work, times the share using unapproved AI, times average salary, times 6.25%, which is about 2.5 hours of a 40-hour week. Those are planning assumptions, not measured results. You can change the hours under “Change the assumptions” and the figure updates as you type."
    }
   },
   {
@@ -101,7 +93,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
    "name": "What are the prompts a month?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "They are the same people times 12, assuming 12 prompts per person a month. They are prompts that could put confidential client work on a public tool."
+    "text": "They are the same people times 12, assuming 12 prompts per person a month. These are prompts that could put confidential client work on a public tool. Like the hours, the number of prompts is a planning assumption, and you can change it under “Change the assumptions” to match your firm."
    }
   },
   {
@@ -109,7 +101,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
    "name": "Is the number a measured result?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "No. It is a planning estimate based on salary cost, worked out from the numbers you enter. The starting numbers are example inputs you can change."
+    "text": "No. It is a planning estimate based on salary cost, worked out from the numbers you enter. The starting numbers are example inputs you can change, and the hours figure is an assumption, not something measured at your firm. Use your own numbers if you have them."
    }
   },
   {
@@ -117,7 +109,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
    "name": "Can I use my own numbers for hours and prompts?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. Open “Change the assumptions” and enter your own hours a week and prompts per person. The figures update as you type."
+    "text": "Yes. Open “Change the assumptions” and enter your own hours a week and prompts per person. The figures update as you type. Ask a few people how much time a week these tools save them and how many prompts they run, then use those answers instead of the starting values."
    }
   },
   {
@@ -131,6 +123,28 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
  ]
 }</script>
 
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@type": "WebApplication",
+ "name": "Margin leakage calculator",
+ "url": "https://truelineit.com/margin-leakage-calculator",
+ "description": "Margin leakage calculator for professional firms. Enter headcount, salary and the share of staff using unapproved AI for a yearly estimate of unbilled time.",
+ "applicationCategory": "BusinessApplication",
+ "operatingSystem": "Any",
+ "browserRequirements": "Requires JavaScript",
+ "inLanguage": "en",
+ "isAccessibleForFree": true,
+ "offers": {
+  "@type": "Offer",
+  "price": "0",
+  "priceCurrency": "USD"
+ },
+ "publisher": {
+  "@type": "Organization",
+  "name": "Trueline IT",
+  "url": "https://truelineit.com/"
+ }
+}</script>
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png">
 <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png">
@@ -229,11 +243,11 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </section>
 <section class="tool-section">
 <h2>Common questions</h2>
-<details><summary>What is margin leakage?</summary><p>It is unbilled time leaving the firm: hours of paid staff time that never turn into billed work.</p></details>
-<details><summary>How is the margin leakage figure worked out?</summary><p>People who handle client work, times the share using unapproved AI, times average salary, times 6.25% (about 2.5 hours of a 40-hour week).</p></details>
-<details><summary>What are the prompts a month?</summary><p>They are the same people times 12, assuming 12 prompts per person a month. They are prompts that could put confidential client work on a public tool.</p></details>
-<details><summary>Is the number a measured result?</summary><p>No. It is a planning estimate based on salary cost, worked out from the numbers you enter. The starting numbers are example inputs you can change.</p></details>
-<details><summary>Can I use my own numbers for hours and prompts?</summary><p>Yes. Open &ldquo;Change the assumptions&rdquo; and enter your own hours a week and prompts per person. The figures update as you type.</p></details>
+<details><summary>What is margin leakage?</summary><p>Margin leakage is unbilled time leaving the firm: hours of paid staff time that never turn into billed work. This calculator estimates it from your headcount, the share of the team using unapproved AI, and average salary. It is a planning estimate based on salary cost, not a measured result.</p></details>
+<details><summary>How is the margin leakage figure worked out?</summary><p>People who handle client work, times the share using unapproved AI, times average salary, times 6.25%, which is about 2.5 hours of a 40-hour week. Those are planning assumptions, not measured results. You can change the hours under “Change the assumptions” and the figure updates as you type.</p></details>
+<details><summary>What are the prompts a month?</summary><p>They are the same people times 12, assuming 12 prompts per person a month. These are prompts that could put confidential client work on a public tool. Like the hours, the number of prompts is a planning assumption, and you can change it under “Change the assumptions” to match your firm.</p></details>
+<details><summary>Is the number a measured result?</summary><p>No. It is a planning estimate based on salary cost, worked out from the numbers you enter. The starting numbers are example inputs you can change, and the hours figure is an assumption, not something measured at your firm. Use your own numbers if you have them.</p></details>
+<details><summary>Can I use my own numbers for hours and prompts?</summary><p>Yes. Open “Change the assumptions” and enter your own hours a week and prompts per person. The figures update as you type. Ask a few people how much time a week these tools save them and how many prompts they run, then use those answers instead of the starting values.</p></details>
 <details><summary>Are my numbers sent anywhere?</summary><p>No. The estimate is worked out in your browser. Nothing is sent or saved. Copy or download the summary if you want to keep it.</p></details>
 </section>
 <p class="tool-softlink">Trueline IT also offers <a href="/ai-governance">AI governance support</a> for professional firms.</p>

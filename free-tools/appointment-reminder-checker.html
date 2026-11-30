@@ -85,7 +85,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
    "name": "Why did my reminder count as more than one text?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Either it is longer than one text holds, or one character switched it to Unicode. The result names the characters that switched it."
+    "text": "Either it is longer than one text holds, or one character switched it to Unicode. A text of standard characters holds 160 in one part. One emoji or curly quote switches the whole text to Unicode, which holds 70. The result names the characters that switched it, so you can swap them."
    }
   },
   {
@@ -109,7 +109,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
    "name": "Should reminders include an opt-out line?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Including “Reply STOP to opt out” is standard practice, and your messaging provider may require it. Keep it in your texts, and honour requests to stop."
+    "text": "Including “Reply STOP to opt out” is standard practice, and your messaging provider may require it. Keep it in your texts, and honour requests to stop. Remember that the line adds characters, so check the count after you add it. Rules on opt-out differ by country, so check the ones that apply to you."
    }
   },
   {
@@ -117,7 +117,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
    "name": "Does the checker read my message?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "No. The tick-boxes are your own answers. The checker only counts characters."
+    "text": "No. The tick-boxes are your own answers about what your reminder says. The checker only counts characters and shows which ones switch the text to Unicode. It does not judge the wording or send it anywhere, so you decide whether the message says what it needs to say."
    }
   },
   {
@@ -131,6 +131,28 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
  ]
 }</script>
 
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@type": "WebApplication",
+ "name": "Appointment reminder text checker",
+ "url": "https://truelineit.com/free-tools/appointment-reminder-checker",
+ "description": "Appointment reminder text checker. Get a reminder schedule and copy-paste texts with character counts, then check your own. Your text stays in your browser.",
+ "applicationCategory": "BusinessApplication",
+ "operatingSystem": "Any",
+ "browserRequirements": "Requires JavaScript",
+ "inLanguage": "en",
+ "isAccessibleForFree": true,
+ "offers": {
+  "@type": "Offer",
+  "price": "0",
+  "priceCurrency": "USD"
+ },
+ "publisher": {
+  "@type": "Organization",
+  "name": "Trueline IT",
+  "url": "https://truelineit.com/"
+ }
+}</script>
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png">
 <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png">
@@ -229,6 +251,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <div class="tool-crumbs" role="navigation" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/free-tools">Free Tools</a></li><li aria-current="page">Appointment reminder checker</li></ol></div>
 <h1>Appointment reminder text checker</h1>
 <p class="tool-lede">For salons, clinics and any business that books appointments. Get a reminder schedule and copy-paste text messages with the character count for each, then paste your own reminder to check its length and what it says. Everything stays in your browser.</p>
+<section class="tool-section tool-answer">
+<h2>How many characters fit in one reminder text?</h2>
+<p>A text with only standard GSM-7 characters holds 160 characters, or 153 per part when it is longer. A text with any other character, such as an emoji or a curly quote, holds 70, or 67 per part. Carriers may count a little differently.</p>
+</section>
 <section class="tool-panel" id="plan-tool" aria-label="Reminder plan">
 <h2>1. Build your reminder plan</h2>
 <div class="tool-field"><label for="plan-biz">Business name</label><input type="text" id="plan-biz" maxlength="60" autocomplete="off" placeholder="For example: Rosewood Hair Studio"></div>
@@ -285,12 +311,11 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </section>
 <section class="tool-section">
 <h2>Common questions</h2>
-<details><summary>How many characters fit in one reminder text?</summary><p>A text with only standard GSM-7 characters holds 160 characters, or 153 per part when it is longer. A text with any other character, such as an emoji or a curly quote, holds 70, or 67 per part. Carriers may count a little differently.</p></details>
-<details><summary>Why did my reminder count as more than one text?</summary><p>Either it is longer than one text holds, or one character switched it to Unicode. The result names the characters that switched it.</p></details>
+<details><summary>Why did my reminder count as more than one text?</summary><p>Either it is longer than one text holds, or one character switched it to Unicode. A text of standard characters holds 160 in one part. One emoji or curly quote switches the whole text to Unicode, which holds 70. The result names the characters that switched it, so you can swap them.</p></details>
 <details><summary>When should I send an appointment reminder?</summary><p>A common pattern is a confirmation right after booking, a reminder 24 to 48 hours before, and for longer lead times an earlier one about a week out. The plan above picks a schedule from how far ahead you usually book. Test what works for your clients.</p></details>
 <details><summary>Do I need permission to text clients?</summary><p>In most cases yes. In Canada, the Canadian Anti-Spam Legislation covers commercial electronic messages. In the US, the Telephone Consumer Protection Act covers texts sent with automated systems. This tool is not legal advice. Check the rules that apply to you or ask a lawyer.</p></details>
-<details><summary>Should reminders include an opt-out line?</summary><p>Including &ldquo;Reply STOP to opt out&rdquo; is standard practice, and your messaging provider may require it. Keep it in your texts, and honour requests to stop.</p></details>
-<details><summary>Does the checker read my message?</summary><p>No. The tick-boxes are your own answers. The checker only counts characters.</p></details>
+<details><summary>Should reminders include an opt-out line?</summary><p>Including “Reply STOP to opt out” is standard practice, and your messaging provider may require it. Keep it in your texts, and honour requests to stop. Remember that the line adds characters, so check the count after you add it. Rules on opt-out differ by country, so check the ones that apply to you.</p></details>
+<details><summary>Does the checker read my message?</summary><p>No. The tick-boxes are your own answers about what your reminder says. The checker only counts characters and shows which ones switch the text to Unicode. It does not judge the wording or send it anywhere, so you decide whether the message says what it needs to say.</p></details>
 <details><summary>Is my message sent or saved?</summary><p>No. Everything you type stays in your browser and is never sent or stored. Copy or download the plan if you want to keep it.</p></details>
 </section>
 <section class="tool-section tool-sources">
