@@ -73,7 +73,6 @@ const LANDING = new Set([
   'fractional-ai-officer.html',
   'ai-support-agent.html',
   'lead-follow-up.html',
-  'cold-outreach.html',
   'crm-setup.html',
   'custom-dashboards.html',
   'speed-to-lead.html',
@@ -122,10 +121,14 @@ const TOOLS = new Set([
   'free-tools/quote-follow-up-messages.html',
   'free-tools/texting-rules.html',
 ]);
+// Pages that carry no sticky call bar even though they are not tools.
+const NO_STICKY = new Set(['cold-outreach.html']);
 const INFO = new Set(['about.html', 'terms.html', 'privacy.html']);
 const PAGE = new Set([
   '404.html',
   'thank-you.html',
+  // 2026-11-30: Cold Email Outreach is on hold; short notice page, no sticky call bar (Atlas 6:26 PM ET brief)
+  'cold-outreach.html',
 ]);
 
 const CALL = '<a href="tel:+16473605774" class="btn-primary" onclick="window.dataLayer=window.dataLayer||[];window.dataLayer.push({event:\'click_to_call\'});">Call (647) 360-5774</a>';
@@ -629,7 +632,7 @@ function legalModel(html, which) {
 function buildOne(rel) {
   const source = read(path.join(PAGE_ROOT, rel));
   const template = templateFor(rel);
-  const parts = splitPage(source, TOOLS.has(rel));
+  const parts = splitPage(source, TOOLS.has(rel) || NO_STICKY.has(rel));
   let beforeSticky = parts.beforeSticky;
   let bodyOpen = parts.bodyOpen;
   if (template === 'info') {

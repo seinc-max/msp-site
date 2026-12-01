@@ -28,9 +28,6 @@ const cases = [
   ["appointment-reminders-for-salons", {}, 1088, "About 13 appointments a month kept, or $13,056 a year."], // 320 x .08 x .5 x 85 = 1088 (2026-11-26, Ben t1861u)
   ["appointment-reminders-for-salons", { appts: 400, ns: 10, saved: 60, visit: 100 }, 2400, "About 24 appointments a month kept, or $28,800 a year."], // 400 x .1 x .6 x 100
   ["appointment-reminders-for-salons", { ns: 0 }, 0, "About 0 appointments a month kept, or $0 a year."],
-  ["cold-outreach", {}, 12000, "One client is worth about $6,000 per job, or $12,000 a year at 2 bookings."],
-  ["cold-outreach", { rep: 1 }, 6000, "One client is worth about $6,000 per job, or $6,000 a year at 1 booking."],
-  ["cold-outreach", { clients: 3 }, 36000, null],
   ["crm-setup", {}, 2568, "$1,600 in slipped jobs plus $968 of your time."],               // 2 x 800 + 3 x 75 x 4.3
   ["custom-dashboards", {}, 968, null],                                                      // 3 x 75 x 4.3 = 967.5
   ["ai-support-agent", {}, 1032, "About 17.2 staff hours a month, or $12,384 a year."],     // 40 x 6/60 x 60 x 4.3
