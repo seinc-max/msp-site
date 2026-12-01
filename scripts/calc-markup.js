@@ -30,7 +30,6 @@ const PAGES = {
   "lead-follow-up.html": "lead-follow-up",
   // 2026-11-26 (Ben t1861u): salon and clinic version of Appointment Reminders.
   "appointment-reminders-for-salons.html": "appointment-reminders-for-salons",
-  "cold-outreach.html": "cold-outreach",
   "crm-setup.html": "crm-setup",
   "custom-dashboards.html": "custom-dashboards",
   "ai-support-agent.html": "ai-support-agent",
