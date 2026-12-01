@@ -44,7 +44,7 @@ const cases = [
   ["website-chat-for-salons", {}, 319, "About 4 appointments a month, or $3,828 a year."],            // 500 x .03 x .25 x 85 = 318.75
   ["lead-follow-up-for-salons", {}, 255, "About 3 appointments a month, or $3,060 a year."],         // 40 x .3 x .25 x 85
   // 2026-11-26 (Ben t1835u): salon versions.
-  ["speed-to-lead-for-salons", {}, 255, "About 3 appointments a month, or $3,060 a year."],             // 30 x .4 x .25 x 85
+  ["speed-to-lead-for-salons", {}, 344, "About 4 appointments a month, or $4,128 a year."],             // 36 x .45 x .25 x 85
   ["google-business-profile-for-salons", {}, 170, "About 2 bookings a month, or $2,040 a year."],          // 5 x .4 x 85
   // 2026-11-26 (Ben t1825u): Property Managers group.
   ["ai-contract-review-for-property-managers", {}, 675, "About 9 hours a month, or $8,100 a year."],      // 12 x 45/60 x 75

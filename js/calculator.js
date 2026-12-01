@@ -130,8 +130,8 @@
     'speed-to-lead-for-salons': {
       title: 'What are the new-client requests you answer too late worth?',
       inputs: [
-        { k: 'leads', label: 'New-client requests each month', min: 0, max: 300, step: 1, v: 30, u: 'n' },
-        { k: 'late', label: 'Requests you can\u2019t answer in minutes', min: 0, max: 100, step: 5, v: 40, u: 'pct' },
+        { k: 'leads', label: 'New-client requests each month', min: 0, max: 300, step: 1, v: 36, u: 'n' },
+        { k: 'late', label: 'Requests you can\u2019t answer in minutes', min: 0, max: 100, step: 5, v: 45, u: 'pct' },
         { k: 'book', label: 'Of those, how many would book with a fast first reply', min: 0, max: 100, step: 5, v: 25, u: 'pct' },
         { k: 'visit', label: 'Your average first-visit value', min: 20, max: 500, step: 5, v: 85, u: 'money' }
       ],
