@@ -70,7 +70,6 @@ const homeMenu = [
   '/google-review-requests',
   '/lead-follow-up',
   '/crm-setup',
-  '/cold-outreach',
   '/custom-dashboards',
   '/ai-receptionist-for-salons',
   '/google-review-requests-for-salons',

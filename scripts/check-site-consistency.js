@@ -48,7 +48,7 @@ const CANON_BADGE = "✓ 30-day money-back guarantee";
 const TEL = "tel:+16473605774";
 const CAPTION_START = "Just a sample";
 // 2026-11-26 (Ben t1861u): the Salons & Clinics menu links /appointment-reminders-for-salons; /appointment-reminders is no longer in the menu.
-const NEW_PAGES = ["/lead-follow-up", "/cold-outreach", "/crm-setup", "/custom-dashboards",
+const NEW_PAGES = ["/lead-follow-up", "/crm-setup", "/custom-dashboards",
   // 2026-11-26 menu rebuild (Ben t1817u): the 9 new service pages plus the professional group.
   "/speed-to-lead", "/overdue-invoice-reminders", "/ai-estimate-drafts", "/job-scheduling-dispatch",
   "/google-business-profile-optimization", "/google-business-profile-for-professionals", "/document-automation", "/inbox-management",

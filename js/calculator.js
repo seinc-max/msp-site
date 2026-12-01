@@ -212,20 +212,6 @@
       sub: 'About {n} {n|appointment|appointments} a month kept, or {year} a year.',
       formula: 'Appointments a month × % who don\u2019t show × % a reminder gets to show up × average appointment value'
     },
-    'cold-outreach': {
-      title: 'What could one more commercial client be worth to you?',
-      lead: 'About',
-      per: '/year',
-      tail: 'is at stake.',
-      inputs: [
-        { k: 'clients', label: 'New commercial clients won', min: 0, max: 10, step: 1, v: 1, u: 'n' },
-        { k: 'job', label: 'Your average commercial job value', min: 500, max: 100000, step: 500, v: 6000, u: 'money' },
-        { k: 'rep', label: 'Times a year a commercial client books you', min: 1, max: 12, step: 1, v: 2, u: 'n' }
-      ],
-      f: function (v) { var year = v.clients * v.job * v.rep; return { main: year, t: { one: money(v.job), rep: count(v.rep), year: money(year), clientYear: money(v.job * v.rep) } }; },
-      sub: 'One client is worth about {one} per job, or {clientYear} a year at {rep} {rep|booking|bookings}.',
-      formula: 'New commercial clients won × average commercial job value × times a year they book you'
-    },
     'crm-setup': {
       title: 'What do slipped quotes and lost time cost you?',
       inputs: [
