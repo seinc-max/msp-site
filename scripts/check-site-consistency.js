@@ -164,9 +164,11 @@ for (const f of pages) {
   if (!links.includes("/free-tools")) err(f, "header nav must link to /free-tools (t2120u)");
   if (!/<footer[\s\S]*href="\/free-tools"[\s\S]*<\/footer>/.test(read(f))) err(f, "footer must link to /free-tools (t2120u)");
   if (/nav-services-hub/.test(nav)) err(f, "nav must not carry a nav-services-hub subheading (Ben t2121u)");
-  if (homeLinks && links.join("|") !== homeLinks.join("|")) {
-    const miss = homeLinks.filter((l) => !links.includes(l));
-    const extra = links.filter((l) => !homeLinks.includes(l));
+  // Audit L12 (2026-11-30): salon pages (*-for-salons.html) drop /missed-call-text-back from the nav. Everyone else matches home.
+  const expectedLinks = homeLinks && /-for-salons\.html$/.test(f) ? homeLinks.filter((l) => l !== "/missed-call-text-back") : homeLinks;
+  if (homeLinks && links.join("|") !== expectedLinks.join("|")) {
+    const miss = expectedLinks.filter((l) => !links.includes(l));
+    const extra = links.filter((l) => !expectedLinks.includes(l));
     err(f, "nav links differ from home. Missing [" + miss.join(", ") + "] Extra [" + extra.join(", ") + "]");
   }
   const ctas = (nav.match(/class="nav-cta/g) || []).length;
