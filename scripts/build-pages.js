@@ -73,6 +73,7 @@ const LANDING = new Set([
   'fractional-ai-officer.html',
   'ai-support-agent.html',
   'lead-follow-up.html',
+  'appointment-reminders.html',
   'crm-setup.html',
   'custom-dashboards.html',
   'speed-to-lead.html',
