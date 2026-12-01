@@ -164,7 +164,16 @@ function headerPartial(variant) {
 // The Nov 15 logo + CTA gating is retired. Keep this set empty; check-site-consistency.js fails the build otherwise.
 const GATED_NAV = new Set([]);
 
+// Salon pages (rel ends in -for-salons.html) do not list Missed-Call Text-Back under Trades & Contractors.
+// Every other page keeps it. (Ben/Atlas audit L12, 2026-11-30)
+const SALON_PAGE = /-for-salons\.html$/;
+const SALON_NAV_DROP = '\n          <a class="nav-services-sub" href="/missed-call-text-back">Missed-Call Text-Back</a>';
+
 function filterNav(header, rel) {
+  if (SALON_PAGE.test(rel)) {
+    if (!header.includes(SALON_NAV_DROP)) throw new Error('Salon nav link to drop not found on ' + rel);
+    header = header.replace(SALON_NAV_DROP, '');
+  }
   // Retired 2026-11-19: no page is gated; every page keeps the full Services menu.
   if (!GATED_NAV.has(rel)) return header;
   header = header.replace('<nav class="tl-nav"', '<nav class="tl-nav tl-nav-gated"');
