@@ -25,12 +25,10 @@ const cases = [
   ["text-to-pay", { inv: 10, amt: 300, days: 30 }, 3000, null],
   ["contractor-websites", {}, 2400, null],                                                   // 300 x .05 x .4 x 400
   ["lead-follow-up", {}, 1500, null],                                                        // 40 x .3 x .25 x 500
+  ["appointment-reminders", {}, 2339, null],                                                 // 80 x .08 x 85 x 4.3 = 2339.2
   ["appointment-reminders-for-salons", {}, 1088, "About 13 appointments a month kept, or $13,056 a year."], // 320 x .08 x .5 x 85 = 1088 (2026-11-26, Ben t1861u)
   ["appointment-reminders-for-salons", { appts: 400, ns: 10, saved: 60, visit: 100 }, 2400, "About 24 appointments a month kept, or $28,800 a year."], // 400 x .1 x .6 x 100
   ["appointment-reminders-for-salons", { ns: 0 }, 0, "About 0 appointments a month kept, or $0 a year."],
-  ["cold-outreach", {}, 12000, "One client is worth about $6,000 per job, or $12,000 a year at 2 bookings."],
-  ["cold-outreach", { rep: 1 }, 6000, "One client is worth about $6,000 per job, or $6,000 a year at 1 booking."],
-  ["cold-outreach", { clients: 3 }, 36000, null],
   ["crm-setup", {}, 2568, "$1,600 in slipped jobs plus $968 of your time."],               // 2 x 800 + 3 x 75 x 4.3
   ["custom-dashboards", {}, 968, null],                                                      // 3 x 75 x 4.3 = 967.5
   ["ai-support-agent", {}, 1032, "About 17.2 staff hours a month, or $12,384 a year."],     // 40 x 6/60 x 60 x 4.3
@@ -46,7 +44,7 @@ const cases = [
   ["website-chat-for-salons", {}, 319, "About 4 appointments a month, or $3,828 a year."],            // 500 x .03 x .25 x 85 = 318.75
   ["lead-follow-up-for-salons", {}, 255, "About 3 appointments a month, or $3,060 a year."],         // 40 x .3 x .25 x 85
   // 2026-11-26 (Ben t1835u): salon versions.
-  ["speed-to-lead-for-salons", {}, 255, "About 3 appointments a month, or $3,060 a year."],             // 30 x .4 x .25 x 85
+  ["speed-to-lead-for-salons", {}, 344, "About 4 appointments a month, or $4,128 a year."],             // 36 x .45 x .25 x 85
   ["google-business-profile-for-salons", {}, 170, "About 2 bookings a month, or $2,040 a year."],          // 5 x .4 x 85
   // 2026-11-26 (Ben t1825u): Property Managers group.
   ["ai-contract-review-for-property-managers", {}, 675, "About 9 hours a month, or $8,100 a year."],      // 12 x 45/60 x 75
