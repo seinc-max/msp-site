@@ -73,7 +73,7 @@ const LANDING = new Set([
   'fractional-ai-officer.html',
   'ai-support-agent.html',
   'lead-follow-up.html',
-  'cold-outreach.html',
+  'appointment-reminders.html',
   'crm-setup.html',
   'custom-dashboards.html',
   'speed-to-lead.html',
@@ -122,10 +122,14 @@ const TOOLS = new Set([
   'free-tools/quote-follow-up-messages.html',
   'free-tools/texting-rules.html',
 ]);
+// Pages that carry no sticky call bar even though they are not tools.
+const NO_STICKY = new Set(['cold-outreach.html']);
 const INFO = new Set(['about.html', 'terms.html', 'privacy.html']);
 const PAGE = new Set([
   '404.html',
   'thank-you.html',
+  // 2026-11-30: Cold Email Outreach is on hold; short notice page, no sticky call bar (Atlas 6:26 PM ET brief)
+  'cold-outreach.html',
 ]);
 
 const CALL = '<a href="tel:+16473605774" class="btn-primary" onclick="window.dataLayer=window.dataLayer||[];window.dataLayer.push({event:\'click_to_call\'});">Call (647) 360-5774</a>';
@@ -160,7 +164,16 @@ function headerPartial(variant) {
 // The Nov 15 logo + CTA gating is retired. Keep this set empty; check-site-consistency.js fails the build otherwise.
 const GATED_NAV = new Set([]);
 
+// Salon pages (rel ends in -for-salons.html) do not list Missed-Call Text-Back under Trades & Contractors.
+// Every other page keeps it. (Ben/Atlas audit L12, 2026-11-30)
+const SALON_PAGE = /-for-salons\.html$/;
+const SALON_NAV_DROP = '\n          <a class="nav-services-sub" href="/missed-call-text-back">Missed-Call Text-Back</a>';
+
 function filterNav(header, rel) {
+  if (SALON_PAGE.test(rel)) {
+    if (!header.includes(SALON_NAV_DROP)) throw new Error('Salon nav link to drop not found on ' + rel);
+    header = header.replace(SALON_NAV_DROP, '');
+  }
   // Retired 2026-11-19: no page is gated; every page keeps the full Services menu.
   if (!GATED_NAV.has(rel)) return header;
   header = header.replace('<nav class="tl-nav"', '<nav class="tl-nav tl-nav-gated"');
@@ -629,7 +642,7 @@ function legalModel(html, which) {
 function buildOne(rel) {
   const source = read(path.join(PAGE_ROOT, rel));
   const template = templateFor(rel);
-  const parts = splitPage(source, TOOLS.has(rel));
+  const parts = splitPage(source, TOOLS.has(rel) || NO_STICKY.has(rel));
   let beforeSticky = parts.beforeSticky;
   let bodyOpen = parts.bodyOpen;
   if (template === 'info') {

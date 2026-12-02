@@ -130,8 +130,8 @@
     'speed-to-lead-for-salons': {
       title: 'What are the new-client requests you answer too late worth?',
       inputs: [
-        { k: 'leads', label: 'New-client requests each month', min: 0, max: 300, step: 1, v: 30, u: 'n' },
-        { k: 'late', label: 'Requests you can\u2019t answer in minutes', min: 0, max: 100, step: 5, v: 40, u: 'pct' },
+        { k: 'leads', label: 'New-client requests each month', min: 0, max: 300, step: 1, v: 36, u: 'n' },
+        { k: 'late', label: 'Requests you can\u2019t answer in minutes', min: 0, max: 100, step: 5, v: 45, u: 'pct' },
         { k: 'book', label: 'Of those, how many would book with a fast first reply', min: 0, max: 100, step: 5, v: 25, u: 'pct' },
         { k: 'visit', label: 'Your average first-visit value', min: 20, max: 500, step: 5, v: 85, u: 'money' }
       ],
@@ -188,6 +188,17 @@
       sub: 'About {jobs} {jobs|job|jobs} a month, or {year} a year.',
       formula: 'Leads a month × % that go cold × % who would book × average job value'
     },
+    'appointment-reminders': {
+      title: 'What do no-shows cost you?',
+      inputs: [
+        { k: 'appts', label: 'Appointments each week', min: 0, max: 400, step: 5, v: 80, u: 'n' },
+        { k: 'ns', label: 'Clients who don\u2019t show up', min: 0, max: 40, step: 1, v: 8, u: 'pct' },
+        { k: 'visit', label: 'Your average visit value', min: 20, max: 500, step: 5, v: 85, u: 'money' }
+      ],
+      f: function (v) { var n = v.appts * pct(v.ns) * W; var m = n * v.visit; return { main: m, t: { n: whole(n) } }; },
+      sub: 'About {n} empty {n|appointment|appointments} a month, or {year} a year.',
+      formula: 'Appointments a week × % who don\u2019t show × average visit value × 4.3 weeks'
+    },
     // 2026-11-26 (Ben t1861u): salon and clinic version of Appointment Reminders.
     'appointment-reminders-for-salons': {
       title: 'What do no-shows cost you?',
@@ -200,20 +211,6 @@
       f: function (v) { var n = v.appts * pct(v.ns) * pct(v.saved); var m = n * v.visit; return { main: m, t: { n: whole(n) } }; },
       sub: 'About {n} {n|appointment|appointments} a month kept, or {year} a year.',
       formula: 'Appointments a month × % who don\u2019t show × % a reminder gets to show up × average appointment value'
-    },
-    'cold-outreach': {
-      title: 'What could one more commercial client be worth to you?',
-      lead: 'About',
-      per: '/year',
-      tail: 'is at stake.',
-      inputs: [
-        { k: 'clients', label: 'New commercial clients won', min: 0, max: 10, step: 1, v: 1, u: 'n' },
-        { k: 'job', label: 'Your average commercial job value', min: 500, max: 100000, step: 500, v: 6000, u: 'money' },
-        { k: 'rep', label: 'Times a year a commercial client books you', min: 1, max: 12, step: 1, v: 2, u: 'n' }
-      ],
-      f: function (v) { var year = v.clients * v.job * v.rep; return { main: year, t: { one: money(v.job), rep: count(v.rep), year: money(year), clientYear: money(v.job * v.rep) } }; },
-      sub: 'One client is worth about {one} per job, or {clientYear} a year at {rep} {rep|booking|bookings}.',
-      formula: 'New commercial clients won × average commercial job value × times a year they book you'
     },
     'crm-setup': {
       title: 'What do slipped quotes and lost time cost you?',

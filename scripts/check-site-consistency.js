@@ -48,7 +48,7 @@ const CANON_BADGE = "✓ 30-day money-back guarantee";
 const TEL = "tel:+16473605774";
 const CAPTION_START = "Just a sample";
 // 2026-11-26 (Ben t1861u): the Salons & Clinics menu links /appointment-reminders-for-salons; /appointment-reminders is no longer in the menu.
-const NEW_PAGES = ["/lead-follow-up", "/cold-outreach", "/crm-setup", "/custom-dashboards",
+const NEW_PAGES = ["/lead-follow-up", "/crm-setup", "/custom-dashboards",
   // 2026-11-26 menu rebuild (Ben t1817u): the 9 new service pages plus the professional group.
   "/speed-to-lead", "/overdue-invoice-reminders", "/ai-estimate-drafts", "/job-scheduling-dispatch",
   "/google-business-profile-optimization", "/google-business-profile-for-professionals", "/document-automation", "/inbox-management",
@@ -164,9 +164,11 @@ for (const f of pages) {
   if (!links.includes("/free-tools")) err(f, "header nav must link to /free-tools (t2120u)");
   if (!/<footer[\s\S]*href="\/free-tools"[\s\S]*<\/footer>/.test(read(f))) err(f, "footer must link to /free-tools (t2120u)");
   if (/nav-services-hub/.test(nav)) err(f, "nav must not carry a nav-services-hub subheading (Ben t2121u)");
-  if (homeLinks && links.join("|") !== homeLinks.join("|")) {
-    const miss = homeLinks.filter((l) => !links.includes(l));
-    const extra = links.filter((l) => !homeLinks.includes(l));
+  // Audit L12 (2026-11-30): salon pages (*-for-salons.html) drop /missed-call-text-back from the nav. Everyone else matches home.
+  const expectedLinks = homeLinks && /-for-salons\.html$/.test(f) ? homeLinks.filter((l) => l !== "/missed-call-text-back") : homeLinks;
+  if (homeLinks && links.join("|") !== expectedLinks.join("|")) {
+    const miss = expectedLinks.filter((l) => !links.includes(l));
+    const extra = links.filter((l) => !expectedLinks.includes(l));
     err(f, "nav links differ from home. Missing [" + miss.join(", ") + "] Extra [" + extra.join(", ") + "]");
   }
   const ctas = (nav.match(/class="nav-cta/g) || []).length;
