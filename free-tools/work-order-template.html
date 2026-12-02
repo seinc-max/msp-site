@@ -107,7 +107,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
    "name": "Is anything I type saved or sent?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "No. Everything is made in your browser and is gone when you close the page."
+    "text": "No. Everything is made in your browser. Nothing is uploaded, and your details are gone when you close the page unless you tick the optional box to remember them on this device."
    }
   }
  ]
@@ -164,7 +164,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <a class="nav-services-sub" href="/lead-follow-up">Lead Follow-Up</a>
           <a class="nav-services-sub" href="/speed-to-lead">Speed-to-Lead</a>
           <a class="nav-services-sub" href="/crm-setup">CRM Setup</a>
-          <a class="nav-services-sub" href="/cold-outreach">Cold Email Outreach</a>
           <a class="nav-services-sub" href="/custom-dashboards">Custom Dashboards</a>
           <a class="nav-services-sub" href="/overdue-invoice-reminders">Overdue Invoice Reminders</a>
           <a class="nav-services-sub" href="/ai-estimate-drafts">AI Estimate Drafts</a>
@@ -252,7 +251,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <details><summary>What is the difference between a work order and an invoice?</summary><p>A work order is issued before or during the job to say what work is to be done. An invoice is issued after the work to ask for payment. This page lets you price the work order lines if you want to, so the customer sees the cost before they sign.</p></details>
 <details><summary>Can I leave the prices off a work order?</summary><p>Yes. Leave the price box empty on any line and the line prints with its quantity and no amount. That suits jobs billed later or on time and materials. If you do price lines, the subtotal, tax and total are worked out for the province or state you pick.</p></details>
 <details><summary>Do I need the customer to sign it?</summary><p>A signature shows the customer saw and agreed to the work described. The PDF has a signature and date line for that purpose. Whether a signed work order is binding depends on your contract and local rules, so check with your licensing body or a lawyer for advice.</p></details>
-<details><summary>Is anything I type saved or sent?</summary><p>No. Everything is made in your browser and is gone when you close the page.</p></details>
+<details><summary>Is anything I type saved or sent?</summary><p>No. Everything is made in your browser. Nothing is uploaded, and your details are gone when you close the page unless you tick the optional box to remember them on this device.</p></details>
 </section>
 <!-- SXO: one soft text link to a service page. -->
 <p class="tool-softlink">Trueline IT also offers <a href="/job-scheduling-dispatch">Job Scheduling and Dispatch</a> and <a href="/ai-estimate-drafts">AI Estimate Drafts</a> for trades businesses that want jobs scheduled and drafted for them.</p>
@@ -274,17 +273,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <p class="footer-copy">© 2026 Trueline IT. All rights reserved.</p>
   </div>
 </footer>
-
-<script src="/assets/tools.js?v=f414dd84cc"></script>
-<script src="/assets/tool-shell.js?v=a67f0cb3d3" defer></script>
-<script>
-// Tool behaviour: TL.mount({ form, out, filename, fields, build }). See assets/tools.js and any page in templates/pages/free-tools.
-TL.mount({
-  form: '#tool-form', out: '#tool-out', filename: 'work-order-template',
-  fields: [ { id: 'name', type: 'text', label: '[[Label]]', maxlength: 60 } ],
-  build: function (v) { return { warnings: [], blocks: [ { id: 'out', title: '[[Block title]]', text: v.name || '' } ] }; }
-});
-</script>
 
 <script src="/assets/tools.js?v=f414dd84cc"></script>
 <script src="/assets/doc-builder.js"></script>

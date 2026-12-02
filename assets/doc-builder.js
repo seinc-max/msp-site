@@ -273,7 +273,7 @@
       tot('Total', money(c.total), true);
       if (c.paid) { tot('Paid', '-' + money(c.paid)); tot('Balance due', money(c.due), true); }
     }
-    if (T.payment && st.payMethod) { body(); doc.text(pdfText('Paid by: ' + st.payMethod), M, y - 16); }
+    if (T.payment && st.payMethod) { need(20); body(); doc.text(pdfText('Paid by: ' + st.payMethod), R, y, { align: 'right' }); y += 16; }
     y += 8;
 
     para('Timeline', T.timeline ? st.timeline : '');
@@ -419,6 +419,7 @@
           '<div class="tool-field" style="margin-bottom:8px"><label for="' + id('d' + i) + '">Item ' + (i + 1) + '</label><input type="text" id="' + id('d' + i) + '" data-k="desc" maxlength="160" value="' + TL.esc(it.desc) + '" placeholder="Describe the work or material"></div>' +
           '<div style="display:flex;gap:8px;flex-wrap:wrap"><div class="tool-field" style="margin:0;flex:1 1 90px"><label for="' + id('q' + i) + '">Qty</label><input type="text" inputmode="decimal" id="' + id('q' + i) + '" data-k="qty" maxlength="10" value="' + TL.esc(it.qty) + '"></div>' +
           '<div class="tool-field" style="margin:0;flex:1 1 120px"><label for="' + id('p' + i) + '">Price each ($)</label><input type="text" inputmode="decimal" id="' + id('p' + i) + '" data-k="price" maxlength="14" value="' + TL.esc(it.price) + '" placeholder="0.00"></div></div>' +
+          '<p class="tool-hint tl-cap" id="' + id('n' + i) + '" hidden></p>' +
           (st.items.length > 1 ? '<div class="tool-actions" style="margin-top:8px"><button type="button" class="tool-btn tool-btn-text" data-del="' + i + '">Remove line ' + (i + 1) + '</button></div>' : '') + '</div>';
       }).join('');
     }
@@ -470,7 +471,29 @@
     function persist() {
       saveSaved(st.remember ? { biz: st.biz, phone: st.phone, trade: st.trade, taxNo: st.taxNo, jur: st.jur } : null);
     }
-    function after() { st.taxLabel = taxLabel(); persist(); render(); updateSms(); }
+    /* Same "value changed" note as the other tools: a clamped number or a word that became a default. */
+    function fieldNote(raw, min, max, dflt, touched) {
+      var r = TL.num(raw, min, max), t = String(raw || '').trim();
+      if (r.capped) return 'Value changed to stay between ' + TL.fmt(min, 2) + ' and ' + TL.fmt(max, 2) + '.';
+      if (r.value === null && touched && /[^\s\-.$,]/.test(t) && !/[0-9]/.test(t)) return 'Not a number, so the value changed to ' + dflt + '.';
+      return '';
+    }
+    function updateNotes() {
+      st.items.forEach(function (it, i) {
+        var n = g('n' + i); if (!n) return;
+        var q = g('q' + i), p = g('p' + i);
+        var a = fieldNote(it.qty, 0, 100000, 1, q && q.getAttribute('data-touched') === '1');
+        var b = fieldNote(it.price, 0, 10000000, 0, p && p.getAttribute('data-touched') === '1');
+        var m = [a && 'Qty: ' + a, b && 'Price: ' + b].filter(Boolean).join(' ');
+        n.hidden = !m; n.textContent = m;
+        if (q) { if (a) q.setAttribute('aria-invalid', 'true'); else q.removeAttribute('aria-invalid'); }
+        if (p) { if (b) p.setAttribute('aria-invalid', 'true'); else p.removeAttribute('aria-invalid'); }
+      });
+    }
+    g('items').addEventListener('focusout', function (e) {
+      if (e.target.getAttribute && /^(qty|price)$/.test(e.target.getAttribute('data-k') || '')) { e.target.setAttribute('data-touched', '1'); updateNotes(); }
+    });
+    function after() { st.taxLabel = taxLabel(); persist(); render(); updateNotes(); updateSms(); }
 
     var map = { biz: 'biz', phone: 'phone', taxno: 'taxNo', no: 'no', date: 'date', date2: 'date2', cust: 'cust', caddr: 'custAddr', jaddr: 'jobAddr', pay: 'payMethod', paid: 'paid', timeline: 'timeline', notes: 'notes', terms: 'terms', trade: 'trade', color: 'color' };
     Object.keys(map).forEach(function (k) {
@@ -548,7 +571,7 @@
     function smsBody() {
       var c = compute(), first = TL.clean(st.cust, 80).split(' ')[0] || 'there';
       var due = (T.date2 && st.date2) ? ' ' + T.date2 + ': ' + prettyDate(st.date2) + '.' : '';
-      return TL.fill(T.sms, { name: first, doc: T.noun, no: st.no, total: money(c.total), biz: st.biz || 'us', due: due }).replace(/\s+/g, ' ');
+      return TL.fill(T.sms, { name: first, doc: T.noun, no: st.no, total: money(c.total), biz: st.biz || 'us', due: due }).replace(/\s+/g, ' ').replace(/([^.])\.\.(?!\.)/g, '$1.');
     }
     function updateSms() {
       var a = g('sms'); if (!a) return;

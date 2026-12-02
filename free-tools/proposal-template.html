@@ -156,7 +156,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <a class="nav-services-sub" href="/lead-follow-up">Lead Follow-Up</a>
           <a class="nav-services-sub" href="/speed-to-lead">Speed-to-Lead</a>
           <a class="nav-services-sub" href="/crm-setup">CRM Setup</a>
-          <a class="nav-services-sub" href="/cold-outreach">Cold Email Outreach</a>
           <a class="nav-services-sub" href="/custom-dashboards">Custom Dashboards</a>
           <a class="nav-services-sub" href="/overdue-invoice-reminders">Overdue Invoice Reminders</a>
           <a class="nav-services-sub" href="/ai-estimate-drafts">AI Estimate Drafts</a>
@@ -265,17 +264,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <p class="footer-copy">© 2026 Trueline IT. All rights reserved.</p>
   </div>
 </footer>
-
-<script src="/assets/tools.js?v=f414dd84cc"></script>
-<script src="/assets/tool-shell.js?v=a67f0cb3d3" defer></script>
-<script>
-// Tool behaviour: TL.mount({ form, out, filename, fields, build }). See assets/tools.js and any page in templates/pages/free-tools.
-TL.mount({
-  form: '#tool-form', out: '#tool-out', filename: 'proposal-template',
-  fields: [ { id: 'name', type: 'text', label: '[[Label]]', maxlength: 60 } ],
-  build: function (v) { return { warnings: [], blocks: [ { id: 'out', title: '[[Block title]]', text: v.name || '' } ] }; }
-});
-</script>
 
 <script src="/assets/tools.js?v=f414dd84cc"></script>
 <script src="/assets/doc-builder.js"></script>

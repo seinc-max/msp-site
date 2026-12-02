@@ -411,7 +411,7 @@ var TL = {
   function renderPlan() {
     var T = templates();
     var lead = document.getElementById('plan-lead').value;
-    var steps = SCHEDULE[lead].concat([['After a missed appointment, the same day', 'noshow']]);
+    var steps = SCHEDULE[lead].concat([ ['After a missed appointment, the same day', 'noshow']]);
     var html = '<h3>Send these</h3><div class="tool-table-wrap"><table class="tool-table"><thead><tr><th>When</th><th>Text</th></tr></thead><tbody>';
     steps.forEach(function (s) { html += '<tr><td>' + TL.esc(s[0]) + '</td><td>' + TL.esc(T[s[1]].title) + '</td></tr>'; });
     html += '</tbody></table></div><h3>Copy-paste texts</h3>';

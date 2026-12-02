@@ -317,11 +317,11 @@ TL.mount({
     var t2 = MARGINS.map(function (m) { return [m + '%', pct(m / (100 - m) * 100)]; });
     var th = '<div class="tool-table-wrap"><table class="tool-table"><thead><tr><th>If you add this markup</th><th>You keep this margin</th></tr></thead><tbody>' + t1.map(function (r) { return '<tr><td>' + r[0] + '</td><td>' + r[1] + '</td></tr>'; }).join('') + '</tbody></table></div>' +
       '<div class="tool-table-wrap"><table class="tool-table"><thead><tr><th>To keep this margin</th><th>You need this markup</th></tr></thead><tbody>' + t2.map(function (r) { return '<tr><td>' + r[0] + '</td><td>' + r[1] + '</td></tr>'; }).join('') + '</tbody></table></div>';
-    var rows = [['Markup', 'Margin']].concat(t1).concat([[], ['Margin', 'Markup needed']]).concat(t2);
+    var rows = [ ['Markup', 'Margin']].concat(t1).concat([ [], ['Margin', 'Markup needed']]).concat(t2);
     var tt = t1.map(function (r) { return 'Markup ' + r[0] + ' = margin ' + r[1]; }).concat(t2.map(function (r) { return 'Margin ' + r[0] + ' needs markup ' + r[1]; })).join('\n');
     res.blocks.push({ id: 'table', title: 'Markup and margin table', html: th, csv: TL.csv(rows), text: tt });
     // price list
-    var jobs = parseJobs(v.jobs), list = [['Job', 'Hours', 'Labour', 'Materials cost', 'Materials with markup', 'Price', 'Margin']], htm = '', txt = [];
+    var jobs = parseJobs(v.jobs), list = [ ['Job', 'Hours', 'Labour', 'Materials cost', 'Materials with markup', 'Price', 'Margin']], htm = '', txt = [];
     var step = parseInt(v.round, 10) || 0;
     jobs.forEach(function (j) {
       var labour = j.hours * target, matP = j.mat * (1 + (v.matup || 0) / 100), price = labour + matP;

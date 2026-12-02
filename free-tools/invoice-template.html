@@ -107,7 +107,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
    "name": "Is anything I type saved or sent?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "No. Everything is made in your browser and is gone when you close the page."
+    "text": "No. Everything is made in your browser. Nothing is uploaded, and your details are gone when you close the page unless you tick the optional box to remember them on this device."
    }
   }
  ]
@@ -164,7 +164,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <a class="nav-services-sub" href="/lead-follow-up">Lead Follow-Up</a>
           <a class="nav-services-sub" href="/speed-to-lead">Speed-to-Lead</a>
           <a class="nav-services-sub" href="/crm-setup">CRM Setup</a>
-          <a class="nav-services-sub" href="/cold-outreach">Cold Email Outreach</a>
           <a class="nav-services-sub" href="/custom-dashboards">Custom Dashboards</a>
           <a class="nav-services-sub" href="/overdue-invoice-reminders">Overdue Invoice Reminders</a>
           <a class="nav-services-sub" href="/ai-estimate-drafts">AI Estimate Drafts</a>
@@ -252,7 +251,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <details><summary>Do I have to give an email to download my invoice?</summary><p>No. The PDF downloads straight away with no email, no sign-up and no pop-up. Every download is free. Business name, logo, trade and phone are optional extras that only improve how the document looks, and none of them is needed to get the file or to print it.</p></details>
 <details><summary>How is tax worked out on the invoice?</summary><p>Pick your province or state and the standard tax lines fill in, each as a percentage of the subtotal. Canadian rates are the standard published rates. United States sales tax varies by state, county, city and item, so you type the rate that applies. Every rate box can be edited.</p></details>
 <details><summary>Why does my invoice need a number and a due date?</summary><p>A unique number lets you and the customer find the invoice again, and keeps your records in order. A due date tells the customer when payment is expected, which makes late payment easier to chase. Numbers like INV-001 then INV-002 are simple, and you can change the prefix.</p></details>
-<details><summary>Is anything I type saved or sent?</summary><p>No. Everything is made in your browser and is gone when you close the page.</p></details>
+<details><summary>Is anything I type saved or sent?</summary><p>No. Everything is made in your browser. Nothing is uploaded, and your details are gone when you close the page unless you tick the optional box to remember them on this device.</p></details>
 </section>
 <!-- SXO: one soft text link to a service page. -->
 <p class="tool-softlink">Trueline IT also offers <a href="/overdue-invoice-reminders">Overdue Invoice Reminders</a> and <a href="/text-to-pay">Text-to-Pay</a> for businesses that want unpaid invoices chased and paid by text for them.</p>
@@ -274,17 +273,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <p class="footer-copy">© 2026 Trueline IT. All rights reserved.</p>
   </div>
 </footer>
-
-<script src="/assets/tools.js?v=f414dd84cc"></script>
-<script src="/assets/tool-shell.js?v=a67f0cb3d3" defer></script>
-<script>
-// Tool behaviour: TL.mount({ form, out, filename, fields, build }). See assets/tools.js and any page in templates/pages/free-tools.
-TL.mount({
-  form: '#tool-form', out: '#tool-out', filename: 'invoice-template',
-  fields: [ { id: 'name', type: 'text', label: '[[Label]]', maxlength: 60 } ],
-  build: function (v) { return { warnings: [], blocks: [ { id: 'out', title: '[[Block title]]', text: v.name || '' } ] }; }
-});
-</script>
 
 <script src="/assets/tools.js?v=f414dd84cc"></script>
 <script src="/assets/doc-builder.js"></script>

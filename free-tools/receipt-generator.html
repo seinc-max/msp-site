@@ -107,7 +107,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
    "name": "Is anything I type saved or sent?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "No. Everything is made in your browser and is gone when you close the page."
+    "text": "No. Everything is made in your browser. Nothing is uploaded, and your details are gone when you close the page unless you tick the optional box to remember them on this device."
    }
   }
  ]
@@ -164,7 +164,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <a class="nav-services-sub" href="/lead-follow-up">Lead Follow-Up</a>
           <a class="nav-services-sub" href="/speed-to-lead">Speed-to-Lead</a>
           <a class="nav-services-sub" href="/crm-setup">CRM Setup</a>
-          <a class="nav-services-sub" href="/cold-outreach">Cold Email Outreach</a>
           <a class="nav-services-sub" href="/custom-dashboards">Custom Dashboards</a>
           <a class="nav-services-sub" href="/overdue-invoice-reminders">Overdue Invoice Reminders</a>
           <a class="nav-services-sub" href="/ai-estimate-drafts">AI Estimate Drafts</a>
@@ -252,7 +251,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <details><summary>Is a receipt the same as an invoice?</summary><p>No. An invoice asks for payment that is still owed. A receipt confirms that payment was received. They can look alike, but a receipt shows what was paid, when and how, and it usually says paid in full. This tool also lets you show a partial payment and the balance left.</p></details>
 <details><summary>Can I show a deposit on the receipt?</summary><p>Yes. Enter the amount already paid and the receipt shows the total, the amount paid and the balance. For a deposit, add a note such as deposit for the job so both sides know what it covers. The balance updates as you type.</p></details>
 <details><summary>Do I have to give an email to download my receipt?</summary><p>No. The PDF downloads straight away with no email, no sign-up and no pop-up. Every download is free. Business name, logo and phone are optional extras for how the document looks. None of them is needed to download, copy or print the receipt.</p></details>
-<details><summary>Is anything I type saved or sent?</summary><p>No. Everything is made in your browser and is gone when you close the page.</p></details>
+<details><summary>Is anything I type saved or sent?</summary><p>No. Everything is made in your browser. Nothing is uploaded, and your details are gone when you close the page unless you tick the optional box to remember them on this device.</p></details>
 </section>
 <!-- SXO: one soft text link to a service page. -->
 <p class="tool-softlink">Trueline IT also offers <a href="/text-to-pay">Text-to-Pay</a> and <a href="/overdue-invoice-reminders">Overdue Invoice Reminders</a> for businesses that want to get paid by text and have late invoices chased.</p>
@@ -274,17 +273,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <p class="footer-copy">© 2026 Trueline IT. All rights reserved.</p>
   </div>
 </footer>
-
-<script src="/assets/tools.js?v=f414dd84cc"></script>
-<script src="/assets/tool-shell.js?v=a67f0cb3d3" defer></script>
-<script>
-// Tool behaviour: TL.mount({ form, out, filename, fields, build }). See assets/tools.js and any page in templates/pages/free-tools.
-TL.mount({
-  form: '#tool-form', out: '#tool-out', filename: 'receipt-generator',
-  fields: [ { id: 'name', type: 'text', label: '[[Label]]', maxlength: 60 } ],
-  build: function (v) { return { warnings: [], blocks: [ { id: 'out', title: '[[Block title]]', text: v.name || '' } ] }; }
-});
-</script>
 
 <script src="/assets/tools.js?v=f414dd84cc"></script>
 <script src="/assets/doc-builder.js"></script>

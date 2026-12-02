@@ -275,17 +275,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </footer>
 
 <script src="/assets/tools.js?v=f414dd84cc"></script>
-<script src="/assets/tool-shell.js?v=a67f0cb3d3" defer></script>
-<script>
-// Tool behaviour: TL.mount({ form, out, filename, fields, build }). See assets/tools.js and any page in templates/pages/free-tools.
-TL.mount({
-  form: '#tool-form', out: '#tool-out', filename: 'estimate-checklist',
-  fields: [ { id: 'name', type: 'text', label: '[[Label]]', maxlength: 60 } ],
-  build: function (v) { return { warnings: [], blocks: [ { id: 'out', title: '[[Block title]]', text: v.name || '' } ] }; }
-});
-</script>
-
-<script src="/assets/tools.js?v=f414dd84cc"></script>
 <script src="/assets/doc-builder.js"></script>
 <script>DB.mount({ type: 'estimate', root: '#doc-form', out: '#doc-out' });</script>
 <script src="/assets/tool-shell.js?v=a67f0cb3d3" defer></script>
