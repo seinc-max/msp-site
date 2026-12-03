@@ -65,6 +65,7 @@ For law, accounting, advisory, insurance, consulting, and architecture and engin
 ## Guides for trades and home services
 Plain-English guides. Each links to the matching service page.
 - Missed Call Text Back: What It Is and How It Works: https://truelineit.com/blog/what-is-missed-call-text-back
+- Missed Call Cost by Trade (Canada and US), with CSV: https://truelineit.com/blog/missed-call-cost-by-trade
 - What Is Speed to Lead? A Guide for Home Services: https://truelineit.com/blog/what-is-speed-to-lead
 - How to Get More Google Reviews: A Simple Checklist: https://truelineit.com/blog/how-to-get-more-google-reviews
 - How to Ask for a Google Review: Scripts That Work: https://truelineit.com/blog/how-to-ask-for-a-google-review
@@ -152,6 +153,7 @@ Same content as the pages. Not for search results: these files are marked noinde
 - How to Send an Overdue Invoice Reminder: https://truelineit.com/blog/how-to-send-an-overdue-invoice-reminder.md
 - PIPEDA and Staff AI Use: A Compliance Checklist: https://truelineit.com/blog/is-your-business-pipeda-compliant.md
 - Marketing for Contractors: A Practical Guide: https://truelineit.com/blog/marketing-for-contractors.md
+- Missed Call Cost by Trade (Canada and US): https://truelineit.com/blog/missed-call-cost-by-trade.md
 - Staff Using ChatGPT With Client Files: A Policy Checklist: https://truelineit.com/blog/staff-use-chatgpt-with-client-files.md
 - AI Note-Takers on Client Calls: A Firm Checklist: https://truelineit.com/blog/voice-ai-law-accounting-confidentiality.md
 - Website for Contractors: What to Look For: https://truelineit.com/blog/website-for-contractors.md
