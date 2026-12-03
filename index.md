@@ -5,7 +5,7 @@ canonical: https://truelineit.com/
 
 # You do your job. We handle the phones.
 
-We answer, text and follow up with Missed-Call Text-Back and an AI Receptionist, for trades, salons and clinics, professional firms and property managers in Canada.
+We answer, text and follow up for you: Missed-Call Text-Back and an AI Receptionist for trades and contractors, an AI Receptionist for salons and clinics, AI governance for law, accounting and advisory firms, and AI and automation for property managers, in Canada and the US.
 
 Turn more of your calls into booked work.
 
