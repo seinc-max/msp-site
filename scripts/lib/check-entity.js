@@ -2,7 +2,7 @@
 /* Entity guard (card QCIbbVLu). One description for Trueline IT, one @id, no second identity.
    OFFICIAL is the text Atlas set on 1 Dec 2026. Change it here and in templates/partials/organization.json together. */
 const fs = require('fs'), path = require('path');
-const OFFICIAL = 'We set up and run the tools that answer your customers for you. We work with trades and contractors, salons and clinics, professional firms, and property managers in Canada.';
+const OFFICIAL = 'We set up and run the tools that answer your customers for you. We work with trades and contractors, salons and clinics, professional firms, and property managers in Canada and the US.';
 const ORG = 'https://truelineit.com/#organization';
 const walk = (o, acc) => { if (Array.isArray(o)) o.forEach((v) => walk(v, acc)); else if (o && typeof o === 'object') { acc.push(o); Object.values(o).forEach((v) => walk(v, acc)); } return acc; };
 
