@@ -657,13 +657,36 @@ function hubCounts(source) {
   return { tools, calcs, word: NUMBER_WORDS[tools] };
 }
 
-function fillHubCounts(source) {
-  const c = hubCounts(source);
-  return source.replace(/\{\{tool-count-word\}\}/g, c.word).replace(/\{\{calc-count\}\}/g, String(c.calcs));
+/* CollectionPage + ItemList for the hub (card 3Pvc3Ey4). Built from the hub's own tool cards, in page order.
+   Name = that page's <title> minus " | Trueline IT". Description = the hub's meta description, word for word.
+   No ratings, no counts of reviews, no tool that the hub does not link. */
+function hubCollectionJsonLd(source) {
+  const cards = [...source.matchAll(/<li class="tool-card"><a class="tool-card-a" href="(\/[^"]+)"/g)].map((m) => m[1]);
+  const desc = (source.match(/<meta name="description" content="([^"]*)"/) || [, ''])[1];
+  const items = cards.map((href, i) => {
+    const t = read(path.join(PAGE_ROOT, href.slice(1) + '.html')).match(/<title>([^<]*)<\/title>/);
+    if (!t) throw new Error('Hub card has no page title: ' + href);
+    return { '@type': 'ListItem', position: i + 1, url: 'https://truelineit.com' + href, name: t[1].replace(/\s*\|\s*Trueline IT\s*$/, '').replace(/&amp;/g, '&').trim() };
+  });
+  return JSON.stringify({
+    '@context': 'https://schema.org', '@type': 'CollectionPage', name: 'Free Tools', url: 'https://truelineit.com/free-tools',
+    description: desc.replace(/\{\{tool-count-word\}\}/g, hubCounts(source).word).replace(/&amp;/g, '&'),
+    hasPart: { '@type': 'ItemList', numberOfItems: items.length, itemListElement: items },
+  }, null, 2);
 }
 
+function fillHubCounts(source) {
+  const c = hubCounts(source);
+  const ld = source.includes('{{collection-jsonld}}') ? hubCollectionJsonLd(source) : '';
+  return source.replace(/\{\{collection-jsonld\}\}/g, () => ld).replace(/\{\{tool-count-word\}\}/g, c.word).replace(/\{\{calc-count\}\}/g, String(c.calcs));
+}
+
+/* One organization node for the whole site (card QCIbbVLu). Edit templates/partials/organization.json only.
+   {{organization-jsonld}} in a page head is replaced with it. Same @id everywhere. */
+const ORG_JSONLD = fs.readFileSync(path.join(PARTIALS, 'organization.json'), 'utf8').trim();
+
 function buildOne(rel) {
-  let source = read(path.join(PAGE_ROOT, rel));
+  let source = read(path.join(PAGE_ROOT, rel)).replace(/\{\{organization-jsonld\}\}/g, () => ORG_JSONLD);
   if (rel === 'free-tools.html') source = fillHubCounts(source);
   const template = templateFor(rel);
   const parts = splitPage(source, TOOLS.has(rel) || NO_STICKY.has(rel));
@@ -755,7 +778,7 @@ function addSavedExample(page) {
   if (!fs.existsSync(file) || page.html.includes('data-static-example')) return;
   const rec = JSON.parse(read(file));
   const h = crypto.createHash('sha256');
-  h.update(fs.readFileSync(path.join(PAGE_ROOT, page.rel)));
+  { const src = fs.readFileSync(path.join(PAGE_ROOT, page.rel), 'utf8'); h.update(src.slice(Math.max(0, src.indexOf('<main')))); }
   EX_ENGINE.forEach((e) => h.update(fs.readFileSync(path.join(ROOT, e))));
   if (h.digest('hex').slice(0, 16) !== rec.hash) throw new Error('Static example for ' + page.rel + ' is stale. Run: python3 scripts/build-static-examples.py');
   let first = true;
