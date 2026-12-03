@@ -9,6 +9,9 @@ const ROOT = path.join(__dirname, '..', '..');
 function loadTL() {
   const sandbox = { window: {}, document: {}, navigator: {}, Intl, Array, URL: {}, Blob: function () {}, setTimeout, location: { pathname: '/', hash: '' } };
   vm.createContext(sandbox);
+  /* Fixed clock: a tool that says "today" (quote dates, calendar files) must give the same example on every build,
+     in every time zone, or the stale-page check fails the day after. Real browsers still use the real date. */
+  vm.runInContext("(function(){var R=Date,F=new R(2026,11,1,9,0,0).getTime();function D(a,b,c,d,e,f,g){if(!(this instanceof D))return new R(F).toString();var n=arguments.length;return n===0?new R(F):n===1?new R(a):new R(a,b,c==null?1:c,d||0,e||0,f||0,g||0);}D.prototype=R.prototype;D.now=function(){return F;};D.UTC=R.UTC;D.parse=R.parse;Date=D;})();", sandbox);
   vm.runInContext(fs.readFileSync(path.join(ROOT, 'assets', 'tools.js'), 'utf8'), sandbox);
   return sandbox;
 }

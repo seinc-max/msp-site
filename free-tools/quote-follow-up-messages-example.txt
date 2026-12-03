@@ -56,6 +56,6 @@ Thanks for considering [your business name].
 ----------
 
 CALENDAR REMINDERS
-Day 2: 2026-12-04
-Day 5 to 7: 2026-12-08
-Final: 2026-12-12
+Day 2: 2026-12-03
+Day 5 to 7: 2026-12-07
+Final: 2026-12-11

@@ -80,9 +80,9 @@ Thanks for considering [your business name].
 
 Floating times at 9:00 am, so they show at 9:00 in your own time zone.
 
-Day 2: 2026-12-04
-Day 5 to 7: 2026-12-08
-Final: 2026-12-12
+Day 2: 2026-12-03
+Day 5 to 7: 2026-12-07
+Final: 2026-12-11
 
 [Download this example (txt)](/free-tools/quote-follow-up-messages-example.txt). Free, no sign-up.
 
