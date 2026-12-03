@@ -241,8 +241,6 @@ details.tool-advanced { margin: 0 0 24px; }
 .tool-cta h2 { margin-bottom: 8px; }
 .tool-cta .form-card { max-width: 480px; margin: 0 auto; text-align: left; color: var(--tool-navy); }
 .tool-cta .gov-form-wrap { max-width: 480px; margin: 0 auto 8px; text-align: left; }
-.tool-call-link { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 12px 24px; border-radius: 10px; background: var(--tool-navy); color: #fff !important; font-weight: 600; text-decoration: none; }
-.tool-call-link:hover { background: var(--tl-color-navy-light, #243354); }
 
 .tool-main .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; }
 
@@ -484,7 +482,6 @@ a.tool-btn.is-off { opacity: 0.55; cursor: not-allowed; }
 .tool-chips { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
 .tool-chips a { display: inline-flex; align-items: center; min-height: 44px; padding: 8px 16px; border-radius: 999px; border: 1.5px solid var(--tool-edge-input); background: #fff; color: var(--tool-navy); font-weight: 600; text-decoration: none; }
 .tool-chips a:hover { border-color: var(--tool-blue); color: var(--tool-blue); }
-.tool-callblock { text-align: center; }
 .tool-tells { display: block; color: var(--tool-text); }
 .tool-tells + span { display: block; color: var(--tool-muted, #5b6b8a); }
 
@@ -549,3 +546,10 @@ a.tool-btn.is-off { opacity: 0.55; cursor: not-allowed; }
 .tool-main details.tool-hint-fold > summary { padding: 0; border: 0; background: none; }
 .tool-main ul.tool-compact-list li { break-inside: avoid; margin: 0 0 12px; }
 .tool-main ul.tool-compact-list li > span { display: block; }
+
+/* Fold fix, small phones (375px and under): smaller H1 and a tighter lede so the first field sits above the fold with the cookie bar open */
+@media (max-width: 375px) {
+  .tool-main h1 { font-size: 1.5rem; line-height: 1.15; }
+  body.tool-page .tool-lede { font-size: 1rem !important; line-height: 1.4; }
+  .tool-panel > .tool-hint { font-size: 0.8125rem; line-height: 1.35; margin-bottom: 8px; }
+}

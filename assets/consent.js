@@ -35,7 +35,9 @@
     '#tl-consent .tl-consent-btns{display:flex;gap:8px;flex:0 0 auto}' +
     '#tl-consent button{font:inherit;font-weight:600;min-height:44px;min-width:88px;padding:6px 14px;border-radius:6px;cursor:pointer;' +
     'border:1px solid #1f2937;background:#fff;color:#1f2937}' +
-    '#tl-consent button:focus-visible{outline:2px solid #1d4ed8;outline-offset:2px}@media print{#tl-consent{display:none}}';
+    '#tl-consent button:focus-visible{outline:2px solid #1d4ed8;outline-offset:2px}@media print{#tl-consent{display:none}}' +
+    // Small phones (375px and under): one row, so the page content starts higher. The bar stays visible.
+    '@media (max-width:375px){#tl-consent{flex-wrap:nowrap;justify-content:space-between;gap:8px;padding:6px 10px;font-size:13px;line-height:1.3}#tl-consent p{flex:1 1 auto}#tl-consent .tl-consent-btns{gap:6px}#tl-consent button{min-width:64px;padding:6px 8px}}';
   function show() {
     if (document.getElementById('tl-consent')) return;
     if (!document.getElementById('tl-consent-css')) {

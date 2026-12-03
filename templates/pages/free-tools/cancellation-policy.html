@@ -231,7 +231,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <section class="tool-section">
 <h2>Worked example</h2>
 <div class="tool-example-box">
-<p><strong>Made-up salon.</strong> &ldquo;Studio Linden&rdquo; chooses a $25 deposit, 24 hours&rsquo; notice, a late cancellation that keeps the deposit, a no-show that charges 50% of the service price, and a first-time grace.</p>
+<p><strong>Made-up salon.</strong> &ldquo;Linden Salon&rdquo; chooses a $25 deposit, 24 hours&rsquo; notice, a late cancellation that keeps the deposit, a no-show that charges 50% of the service price, and a first-time grace.</p>
 <ul>
 <li>The policy says the deposit is returned or moved to a new time if the client gives 24 hours&rsquo; notice.</li>
 <li>The sign lists four short rules in large type.</li>
@@ -276,10 +276,10 @@ function rule(code, pctv, hasDep) {
   return '';
 }
 TL.mount({
-  examples: [{ label: 'Small shop', values: { biz: 'Example Studio', contact: '(555) 555-0100' } }, { label: 'Clinic', values: { biz: 'Example Clinic', contact: '(555) 555-0101' } }],
+  examples: [{ label: 'Small shop', values: { biz: 'Example Salon', contact: '222-333-4444' } }, { label: 'Clinic', values: { biz: 'Example Clinic', contact: '222-333-4444' } }],
   form: '#tool-form', out: '#tool-out', filename: 'cancellation-policy', pageSize: 'letter',
   fields: [
-    { id: 'biz', type: 'text', label: 'Business name', maxlength: 60, placeholder: 'For example: Studio Linden' },
+    { id: 'biz', type: 'text', label: 'Business name', maxlength: 60, placeholder: 'For example: Linden Salon' },
     { id: 'kind', type: 'select', label: 'Type of business', value: 'salon', options: [{ v: 'salon', l: 'Hair salon or barber' }, { v: 'esth', l: 'Esthetics, nails or spa' }, { v: 'clinic', l: 'Clinic or practice' }, { v: 'trade', l: 'Trade that books visits' }] },
     { id: 'contact', type: 'text', label: 'Phone number or contact for changes', maxlength: 60, placeholder: '(555) 555-0100', hint: 'Where clients cancel or reschedule.' },
     { id: 'notice', type: 'select', label: 'Notice needed', value: '24', options: [{ v: '12', l: '12 hours' }, { v: '24', l: '24 hours' }, { v: '48', l: '48 hours' }, { v: '72', l: '72 hours' }] },

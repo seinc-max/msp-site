@@ -231,7 +231,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <section class="tool-section">
 <h2>Worked example</h2>
 <div class="tool-example-box">
-<p><strong>Made-up business.</strong> &ldquo;Glow Studio&rdquo; picks &ldquo;Facials and skin care&rdquo; and ticks client details, health questions, consent and photo release. They allow website and social media photos only.</p>
+<p><strong>Made-up business.</strong> &ldquo;Glow Skin Care&rdquo; picks &ldquo;Facials and skin care&rdquo; and ticks client details, health questions, consent and photo release. They allow website and social media photos only.</p>
 <ul>
 <li>The form has client details, a short list of health questions with Yes and No boxes, five consent statements, and a photo release with two use boxes.</li>
 <li>They print it on US Letter. A client fills it in at the first visit.</li>
@@ -277,7 +277,7 @@ TL.mount({
   remember: false,
   form: '#tool-form', out: '#tool-out', filename: 'client-forms',
   fields: [
-    { id: 'biz', type: 'text', label: 'Business name', maxlength: 60, placeholder: 'For example: Glow Studio' },
+    { id: 'biz', type: 'text', label: 'Business name', maxlength: 60, placeholder: 'For example: Glow Skin Care' },
     { id: 'svc', type: 'select', label: 'Service', value: 'esth', options: Object.keys(SERVICES).map(function (k) { return { v: k, l: SERVICES[k].name }; }) },
     { id: 'inc', type: 'checks', label: 'Sections to include', value: ['details', 'emerg', 'health', 'consent', 'photo'], options: [{ v: 'details', l: 'Client details' }, { v: 'emerg', l: 'Emergency contact' }, { v: 'health', l: 'Health questions' }, { v: 'consent', l: 'Service consent' }, { v: 'photo', l: 'Photo release' }, { v: 'guardian', l: 'Parent or guardian line' }] },
     { id: 'uses', type: 'checks', label: 'Photo uses to offer', value: ['web', 'social'], options: USES, showIf: function (v) { return v.inc.indexOf('photo') >= 0; } },
