@@ -120,8 +120,9 @@ for (const f of [
 pass('table scroll regions are focusable and labelled');
 
 const calc = read('margin-leakage-calculator.html');
-if (!/calculateMargin\(\);\s*<\/script>/.test(calc)) fail('calculator does not run on load');
-else pass('calculator calls calculateMargin on load');
+// 2026-12-03 (Atlas): the page ships a static worked example (#614) and its script calls calc() on load, as the last line of the IIFE.
+if (!/\bcalc\(\);\s*\}\)\(\);\s*<\/script>/.test(calc)) fail('calculator does not run on load');
+else pass('calculator calls calc() on load');
 if (calc.includes('id="out-leakage">—')) pass('calculator placeholder remains until the script runs');
 for (const file of ['margin-leakage-calculator.html', 'templates/pages/margin-leakage-calculator.html']) {
   const html = read(file);
