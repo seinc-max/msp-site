@@ -60,22 +60,6 @@ const audienceOf = {
 // page, so the old "must not be in the nav" rule is flipped: each one must be in every nav.
 const proOfferHrefs = ['/ai-governance', '/fractional-ai-officer', '/ai-support-agent'];
 // 2026-11-26 (Ben t1892u): the "For Trades & Contractors", "For Salons & Clinics" and "For Property Managers" hub subheadings are out of the menu.
-const homeMenu = [
-  '/missed-call-text-back',
-  '/ai-receptionist',
-  '/quote-follow-up-win-back',
-  '/website-chat-to-text',
-  '/text-to-pay',
-  '/contractor-websites',
-  '/google-review-requests',
-  '/lead-follow-up',
-  '/crm-setup',
-  '/custom-dashboards',
-  '/ai-receptionist-for-salons',
-  '/google-review-requests-for-salons',
-  '/appointment-reminders-for-salons', // 2026-11-26 Ben t1861u: salon menu link moved to the salon version
-  '/for-law-firms-accountants-and-advisors',
-];
 
 function bodyClass(html) {
   return (html.match(/<body[^>]*\bclass="([^"]*)"/) || [])[1] || '';
@@ -105,13 +89,11 @@ for (const file of files) {
   if (gatedNav.has(file)) {
     if (n.includes('nav-services') || n.includes('class="nav-links"')) fail(file + ' landing nav still shows the Services menu');
     if (!n.includes('class="nav-cta"') && !n.includes('class="nav-logo"')) fail(file + ' gated nav missing logo or CTA');
-  } else {
-    for (const href of homeMenu) {
-      if (!n.includes('href="' + href + '"')) fail(file + ' nav missing ' + href);
-    }
   }
+  // 2026-12-03 (Atlas): the per-audience "nav missing <offer>" rules are retired. Nav gating ended 2026-11-19, salon pages
+  // must not link Missed-Call Text-Back, and law/accounting is a small background link. Only the professional offers are checked.
 }
-pass('every page keeps the full Services menu (nav gating retired 2026-11-19)');
+pass('every page nav lists the professional offers (nav gating retired 2026-11-19)');
 const notFound = read('404.html');
 if (bodyClass(notFound)) fail('404 should stay a neutral recovery page');
 const notFoundNav = nav(notFound);
