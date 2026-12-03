@@ -274,6 +274,7 @@ var SERVICES = {
 var USES = [{ v: 'web', l: 'Website' }, { v: 'social', l: 'Social media' }, { v: 'print', l: 'Printed marketing' }, { v: 'ba', l: 'Before-and-after comparisons' }];
 function box(t) { return '<span class="tl-box"></span>' + TL.esc(t); }
 TL.mount({
+  remember: false,
   form: '#tool-form', out: '#tool-out', filename: 'client-forms',
   fields: [
     { id: 'biz', type: 'text', label: 'Business name', maxlength: 60, placeholder: 'For example: Glow Studio' },

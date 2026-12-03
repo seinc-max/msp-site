@@ -288,6 +288,7 @@ function prep(raw) {
   return { url: s, warn: warn };
 }
 TL.mount({
+  examples: [{ label: 'Small shop', values: { link: 'https://g.page/r/EXAMPLE/review', biz: 'Example Plumbing', sender: 'Sam' } }, { label: 'Two-person crew', values: { link: 'https://g.page/r/EXAMPLE2/review', biz: 'Example Electric', sender: 'Alex' } }],
   form: '#tool-form', out: '#tool-out', filename: 'google-review-kit', pageSize: 'letter',
   fields: [
     { id: 'link', type: 'text', label: 'Your Google review link', maxlength: 500, placeholder: 'https://g.page/r/...', hint: 'Paste the link you copied from your Business Profile. It is not sent anywhere.' },

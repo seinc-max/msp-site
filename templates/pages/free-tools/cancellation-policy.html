@@ -276,6 +276,7 @@ function rule(code, pctv, hasDep) {
   return '';
 }
 TL.mount({
+  examples: [{ label: 'Small shop', values: { biz: 'Example Studio', contact: '(555) 555-0100' } }, { label: 'Clinic', values: { biz: 'Example Clinic', contact: '(555) 555-0101' } }],
   form: '#tool-form', out: '#tool-out', filename: 'cancellation-policy', pageSize: 'letter',
   fields: [
     { id: 'biz', type: 'text', label: 'Business name', maxlength: 60, placeholder: 'For example: Studio Linden' },

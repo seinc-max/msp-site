@@ -179,7 +179,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <link rel="preload" href="/assets/fonts/fraunces-latin-v38.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/fraunces-italic-latin-v38.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/site.css?v=a581551eaa">
-<link rel="stylesheet" href="/assets/tools.css?v=671d94f81d">
+<link rel="stylesheet" href="/assets/tools.css?v=aa006599bf">
 </head>
 
 <body class="tool-page audience-trades">
@@ -335,8 +335,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </div>
 </footer>
 
-<script src="/assets/tools.js?v=f414dd84cc"></script>
-<script src="/assets/tool-shell.js?v=a67f0cb3d3" defer></script>
+<script src="/assets/tools.js?v=758ea13f2e"></script>
+<script src="/assets/tool-shell.js?v=eca0dc7339" defer></script>
 <script>
 
 var MARKUPS = [10, 15, 20, 25, 30, 40, 50, 75, 100], MARGINS = [10, 20, 25, 30, 35, 40, 50];
@@ -353,7 +353,7 @@ function parseJobs(text) {
 }
 TL.mount({
   form: '#tool-form', out: '#tool-out', filename: 'markup-margin-price-list', pageSize: 'letter',
-  exampleNote: 'Made-up example numbers',
+  exampleNote: 'Made-up example numbers', shareLink: true,
   fields: [
     { id: 'overhead', type: 'number', label: 'Monthly overhead ($)', value: 3500, min: 0, max: 10000000, hint: 'Vehicle, insurance, software, phone, tools, rent. Not pay.' },
     { id: 'pay', type: 'number', label: 'Monthly pay for the people doing billable work ($)', value: 6000, min: 0, max: 10000000 },
@@ -372,7 +372,7 @@ TL.mount({
     var be = annual / hrs, mg = (v.margin || 0) / 100, target = be / (1 - mg);
     var lines = ['Yearly cost (overhead plus pay): ' + m2(annual), 'Billable hours per year: ' + TL.fmt(hrs), 'Break-even rate: ' + m2(be) + ' per hour', 'Target rate at ' + pct(v.margin || 0) + ' margin: ' + m2(target) + ' per hour', 'Margin means the share of the price left after costs and pay are covered.'];
     if (!annual) warns.push('Overhead and pay are both 0, so the break-even rate is $0. Enter your costs.');
-    res.summary = '<p class="tool-big-label">Break-even rate</p><p class="tool-big">' + TL.esc(m2(be)) + ' / hour</p><p class="tool-big-label">Target rate at ' + TL.esc(pct(v.margin || 0)) + ' margin</p><p class="tool-big">' + TL.esc(m2(target)) + ' / hour</p>';
+    res.summary = '<p class="tool-big-label">Break-even rate</p><p class="tool-big">' + TL.esc(m2(be)) + ' / hour</p><p class="tool-big-label">Target rate at ' + TL.esc(pct(v.margin || 0)) + ' margin</p><p class="tool-big">' + TL.esc(m2(target)) + ' / hour</p><p class="tool-math">The math: ' + TL.esc(m2(annual)) + ' a year in costs and pay, divided by ' + TL.esc(TL.fmt(hrs)) + ' billable hours, is ' + TL.esc(m2(be)) + ' an hour. Divide that by (1 minus ' + TL.esc(pct(v.margin || 0)) + ') to get ' + TL.esc(m2(target)) + '.</p>';
     if (v.cost != null && v.cost > 0) {
       var atMargin = v.cost / (1 - mg), atMarkup = v.cost * (1 + mg), mFromMk = mg / (1 + mg) * 100;
       lines.push('One item costing ' + m2(v.cost) + ': sell at ' + m2(atMargin) + ' for a ' + pct(v.margin || 0) + ' margin. A ' + pct(v.margin || 0) + ' markup only gives ' + m2(atMarkup) + ', which is a ' + pct(mFromMk) + ' margin.');

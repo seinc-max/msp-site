@@ -179,7 +179,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <link rel="preload" href="/assets/fonts/fraunces-latin-v38.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/fraunces-italic-latin-v38.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/site.css?v=a581551eaa">
-<link rel="stylesheet" href="/assets/tools.css?v=671d94f81d">
+<link rel="stylesheet" href="/assets/tools.css?v=aa006599bf">
 </head>
 
 <body class="tool-page audience-trades">
@@ -333,8 +333,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </footer>
 
 <script src="/assets/qrcode.js?v=79ec86f828"></script>
-<script src="/assets/tools.js?v=f414dd84cc"></script>
-<script src="/assets/tool-shell.js?v=a67f0cb3d3" defer></script>
+<script src="/assets/tools.js?v=758ea13f2e"></script>
+<script src="/assets/tool-shell.js?v=eca0dc7339" defer></script>
 <script>
 
 var AUD = {
@@ -354,6 +354,7 @@ function prep(raw) {
   return { url: s, warn: warn };
 }
 TL.mount({
+  examples: [{ label: 'Small shop', values: { link: 'https://g.page/r/EXAMPLE/review', biz: 'Example Plumbing', sender: 'Sam' } }, { label: 'Two-person crew', values: { link: 'https://g.page/r/EXAMPLE2/review', biz: 'Example Electric', sender: 'Alex' } }],
   form: '#tool-form', out: '#tool-out', filename: 'google-review-kit', pageSize: 'letter',
   fields: [
     { id: 'link', type: 'text', label: 'Your Google review link', maxlength: 500, placeholder: 'https://g.page/r/...', hint: 'Paste the link you copied from your Business Profile. It is not sent anywhere.' },

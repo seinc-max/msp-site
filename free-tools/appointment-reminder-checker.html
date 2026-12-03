@@ -176,7 +176,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <link rel="preload" href="/assets/fonts/fraunces-latin-v38.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/fraunces-italic-latin-v38.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/site.css?v=a581551eaa">
-<link rel="stylesheet" href="/assets/tools.css?v=671d94f81d">
+<link rel="stylesheet" href="/assets/tools.css?v=aa006599bf">
 </head>
 
 <body class="tool-page audience-salons">
@@ -285,6 +285,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <section class="tool-result" id="check-result" aria-labelledby="reminder-h" aria-live="polite">
 <h2 id="reminder-h">Your result</h2>
 <div id="reminder-result-body"></div>
+<div class="tool-actions tool-noprint"><button type="button" class="tool-btn" id="check-copy">Copy result</button><button type="button" class="tool-btn tool-btn-ghost" id="check-download">Download as text</button><button type="button" class="tool-btn tool-btn-ghost" id="check-print">Print or save as PDF</button></div>
 </section>
 </div>
 <div class="tool-after">
@@ -438,7 +439,11 @@ var TL = {
     html += '<h3>Covered</h3>' + (covered.length ? '<ul>' + covered.map(function (t) { return '<li>' + TL.esc(t) + '</li>'; }).join('') + '</ul>' : '<p>Nothing ticked yet.</p>');
     html += '<h3>Not mentioned yet</h3>' + (notYet.length ? '<ul>' + notYet.map(function (t) { return '<li>' + TL.esc(t) + '</li>'; }).join('') + '</ul>' : '<p>Everything on the list is covered.</p>');
     out.innerHTML = html;
+    checkText = 'APPOINTMENT REMINDER CHECK\n\n' + (a.count ? 'Your reminder:\n' + ta.value.trim() + '\n\n' + a.count + (a.count === 1 ? ' character' : ' characters') + ', ' + a.parts + (a.parts === 1 ? ' text' : ' texts') + ' (' + (a.unicode ? 'Unicode' : 'GSM-7') + ')\n\n' : 'No reminder text entered.\n\n') +
+      'COVERED\n' + (covered.length ? covered.map(function (t) { return '- ' + t; }).join('\n') : '- Nothing ticked yet') + '\n\nNOT MENTIONED YET\n' + (notYet.length ? notYet.map(function (t) { return '- ' + t; }).join('\n') : '- Everything on the list is covered') + '\n';
+    ['check-copy', 'check-download', 'check-print'].forEach(function (id) { var b = document.getElementById(id); if (b) b.disabled = !a.count; });
   }
+  var checkText = '';
 
   // Part 1: the plan and templates
   var SCHEDULE = {
@@ -518,11 +523,14 @@ var TL = {
     tool.querySelectorAll('input[type="checkbox"]').forEach(function (c) { c.checked = false; });
     renderCheck();
   });
+  document.getElementById('check-copy').addEventListener('click', function (e) { if (checkText) TL.copy(checkText, e.currentTarget); });
+  document.getElementById('check-download').addEventListener('click', function () { if (checkText) TL.download('reminder-check.txt', checkText, 'text/plain'); });
+  document.getElementById('check-print').addEventListener('click', function () { document.body.classList.add('tl-print-check'); window.addEventListener('afterprint', function done() { document.body.classList.remove('tl-print-check'); window.removeEventListener('afterprint', done); }); window.print(); });
   renderPlan();
   renderCheck();
 })();
 </script>
 
-<script src="/assets/tool-shell.js?v=a67f0cb3d3" defer></script>
+<script src="/assets/tool-shell.js?v=eca0dc7339" defer></script>
 </body>
 </html>

@@ -171,7 +171,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <link rel="preload" href="/assets/fonts/fraunces-latin-v38.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/fraunces-italic-latin-v38.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/site.css?v=a581551eaa">
-<link rel="stylesheet" href="/assets/tools.css?v=671d94f81d">
+<link rel="stylesheet" href="/assets/tools.css?v=aa006599bf">
 </head>
 
 <body class="tool-page audience-trades">
@@ -314,8 +314,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </div>
 </footer>
 
-<script src="/assets/tools.js?v=f414dd84cc"></script>
-<script src="/assets/tool-shell.js?v=a67f0cb3d3" defer></script>
+<script src="/assets/tools.js?v=758ea13f2e"></script>
+<script src="/assets/tool-shell.js?v=eca0dc7339" defer></script>
 <script>
 
 var KINDS = {
@@ -328,6 +328,7 @@ var KINDS = {
 var CALLBACKS = { r2: 'within 2 business hours', same: 'the same business day', next: 'the next business day', one: 'within one business day' };
 function g(tpl, vars) { return TL.fill(tpl, vars); }
 TL.mount({
+  examples: [{ label: 'Small shop', values: { biz: 'Example Shop', hours: 'Monday to Friday, 9 am to 5 pm' } }, { label: 'Two-person crew', values: { biz: 'Example Crew', hours: 'Monday to Saturday, 7 am to 4 pm' } }],
   form: '#tool-form', out: '#tool-out', filename: 'voicemail-greetings', pageSize: 'letter',
   fields: [
     { id: 'biz', type: 'text', label: 'Business name', maxlength: 60, placeholder: 'For example: Lakeside Heating and Cooling' },

@@ -287,7 +287,7 @@ function parseJobs(text) {
 }
 TL.mount({
   form: '#tool-form', out: '#tool-out', filename: 'markup-margin-price-list', pageSize: 'letter',
-  exampleNote: 'Made-up example numbers',
+  exampleNote: 'Made-up example numbers', shareLink: true,
   fields: [
     { id: 'overhead', type: 'number', label: 'Monthly overhead ($)', value: 3500, min: 0, max: 10000000, hint: 'Vehicle, insurance, software, phone, tools, rent. Not pay.' },
     { id: 'pay', type: 'number', label: 'Monthly pay for the people doing billable work ($)', value: 6000, min: 0, max: 10000000 },
@@ -306,7 +306,7 @@ TL.mount({
     var be = annual / hrs, mg = (v.margin || 0) / 100, target = be / (1 - mg);
     var lines = ['Yearly cost (overhead plus pay): ' + m2(annual), 'Billable hours per year: ' + TL.fmt(hrs), 'Break-even rate: ' + m2(be) + ' per hour', 'Target rate at ' + pct(v.margin || 0) + ' margin: ' + m2(target) + ' per hour', 'Margin means the share of the price left after costs and pay are covered.'];
     if (!annual) warns.push('Overhead and pay are both 0, so the break-even rate is $0. Enter your costs.');
-    res.summary = '<p class="tool-big-label">Break-even rate</p><p class="tool-big">' + TL.esc(m2(be)) + ' / hour</p><p class="tool-big-label">Target rate at ' + TL.esc(pct(v.margin || 0)) + ' margin</p><p class="tool-big">' + TL.esc(m2(target)) + ' / hour</p>';
+    res.summary = '<p class="tool-big-label">Break-even rate</p><p class="tool-big">' + TL.esc(m2(be)) + ' / hour</p><p class="tool-big-label">Target rate at ' + TL.esc(pct(v.margin || 0)) + ' margin</p><p class="tool-big">' + TL.esc(m2(target)) + ' / hour</p><p class="tool-math">The math: ' + TL.esc(m2(annual)) + ' a year in costs and pay, divided by ' + TL.esc(TL.fmt(hrs)) + ' billable hours, is ' + TL.esc(m2(be)) + ' an hour. Divide that by (1 minus ' + TL.esc(pct(v.margin || 0)) + ') to get ' + TL.esc(m2(target)) + '.</p>';
     if (v.cost != null && v.cost > 0) {
       var atMargin = v.cost / (1 - mg), atMarkup = v.cost * (1 + mg), mFromMk = mg / (1 + mg) * 100;
       lines.push('One item costing ' + m2(v.cost) + ': sell at ' + m2(atMargin) + ' for a ' + pct(v.margin || 0) + ' margin. A ' + pct(v.margin || 0) + ' markup only gives ' + m2(atMarkup) + ', which is a ' + pct(mFromMk) + ' margin.');

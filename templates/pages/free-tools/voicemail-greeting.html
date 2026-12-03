@@ -262,6 +262,7 @@ var KINDS = {
 var CALLBACKS = { r2: 'within 2 business hours', same: 'the same business day', next: 'the next business day', one: 'within one business day' };
 function g(tpl, vars) { return TL.fill(tpl, vars); }
 TL.mount({
+  examples: [{ label: 'Small shop', values: { biz: 'Example Shop', hours: 'Monday to Friday, 9 am to 5 pm' } }, { label: 'Two-person crew', values: { biz: 'Example Crew', hours: 'Monday to Saturday, 7 am to 4 pm' } }],
   form: '#tool-form', out: '#tool-out', filename: 'voicemail-greetings', pageSize: 'letter',
   fields: [
     { id: 'biz', type: 'text', label: 'Business name', maxlength: 60, placeholder: 'For example: Lakeside Heating and Cooling' },
