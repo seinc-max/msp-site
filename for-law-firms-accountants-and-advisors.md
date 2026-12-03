@@ -5,7 +5,7 @@ canonical: https://truelineit.com/for-law-firms-accountants-and-advisors
 
 # Your staff use AI. We set the rules.
 
-Trueline IT builds done-for-you automation for professional firms: an AI receptionist that takes intake calls, appointment reminders, and document help — with client files handled under your firm's own rules. Every tool is set up so nothing a client tells you leaves your control.
+Trueline IT helps professional firms use AI without the risk: AI governance, an AI support agent that answers routine client questions from material you approve, and inbox and document help — with client files handled under your firm's own rules. Every tool is set up so nothing a client tells you leaves your control.
 
 Book My AI Consultation
 

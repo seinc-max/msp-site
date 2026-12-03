@@ -7,7 +7,7 @@ canonical: https://truelineit.com/text-to-pay
 
 No app, no login.
 
-Send the invoice by text and your customer pays straight from the message, with a card, without an app or a login. It cuts the chasing: the payment link is right where they already read you. You see the payment land and the invoice closes itself.
+Send the invoice by text and your customer pays straight from the message, with a card, without an app or a login. It cuts the chasing: the payment link is right where they already read you.
 
 Texts come from a dedicated number for your business, with your name at the start, so they know it's you.
 
