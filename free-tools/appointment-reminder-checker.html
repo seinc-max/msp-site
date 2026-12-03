@@ -176,7 +176,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <link rel="preload" href="/assets/fonts/fraunces-latin-v38.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/fraunces-italic-latin-v38.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/site.css?v=a581551eaa">
-<link rel="stylesheet" href="/assets/tools.css?v=ac2ebcf97c">
+<link rel="stylesheet" href="/assets/tools.css?v=671d94f81d">
 </head>
 
 <body class="tool-page audience-salons">
@@ -477,7 +477,7 @@ var TL = {
   function renderPlan() {
     var T = templates();
     var lead = document.getElementById('plan-lead').value;
-    var steps = SCHEDULE[lead].concat([['After a missed appointment, the same day', 'noshow']]);
+    var steps = SCHEDULE[lead].concat([ ['After a missed appointment, the same day', 'noshow']]);
     var html = '<h3>Send these</h3><div class="tool-table-wrap"><table class="tool-table"><thead><tr><th>When</th><th>Text</th></tr></thead><tbody>';
     steps.forEach(function (s) { html += '<tr><td>' + TL.esc(s[0]) + '</td><td>' + TL.esc(T[s[1]].title) + '</td></tr>'; });
     html += '</tbody></table></div><h3>Copy-paste texts</h3>';

@@ -91,7 +91,11 @@ Plain-English guides. Each links to the matching service page.
 - Free Tools: https://truelineit.com/free-tools
 - AI Exposure Score: https://truelineit.com/ai-exposure-score
 - Margin Leakage Calculator: https://truelineit.com/margin-leakage-calculator
-- Estimate Checklist: https://truelineit.com/free-tools/estimate-checklist
+- Job Estimate Template (PDF estimate maker): https://truelineit.com/free-tools/estimate-checklist
+- Invoice Template with Tax (PDF): https://truelineit.com/free-tools/invoice-template
+- Work Order Template (PDF): https://truelineit.com/free-tools/work-order-template
+- Receipt Generator (PDF): https://truelineit.com/free-tools/receipt-generator
+- Proposal Template (PDF): https://truelineit.com/free-tools/proposal-template
 - Lead-Path Map: https://truelineit.com/free-tools/lead-path-map
 - Appointment Reminder Text Checker: https://truelineit.com/free-tools/appointment-reminder-checker
 - Google Review Card and QR Code Maker: https://truelineit.com/free-tools/google-review-card

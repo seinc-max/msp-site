@@ -121,6 +121,11 @@ const TOOLS = new Set([
   'free-tools/ai-use-policy.html',
   'free-tools/quote-follow-up-messages.html',
   'free-tools/texting-rules.html',
+  // Ben t2319u/t2321u 1 Dec 2026: document builders that make a finished PDF (assets/doc-builder.js).
+  'free-tools/invoice-template.html',
+  'free-tools/work-order-template.html',
+  'free-tools/receipt-generator.html',
+  'free-tools/proposal-template.html',
 ]);
 // Pages that carry no sticky call bar even though they are not tools.
 const NO_STICKY = new Set(['cold-outreach.html']);

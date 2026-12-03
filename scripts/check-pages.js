@@ -102,6 +102,15 @@ function main() {
   }
   console.log('All ' + pages.length + ' heads match, including tracking and meta.');
 
+  // Leftover starter placeholders such as "[[Label]]" must never ship (Ben, avMlIan1 6:46 PM ET 1 Dec 2026).
+  const leftovers = pages.filter((page) => page.html.includes('[['));
+  if (leftovers.length) {
+    leftovers.forEach((page) => console.error('FAIL\t' + page.rel + '\tbuilt page contains "[["'));
+    console.error(leftovers.length + ' pages contain "[[" (unfilled starter placeholder).');
+    process.exit(1);
+  }
+  console.log('No built page contains "[[".');
+
   const byVariant = Object.fromEntries(Object.keys(HEADER_CTAS).map((name) => [name, []]));
   let ctaFailed = 0;
   console.log('Header CTA check (' + pages.length + ' pages)');
