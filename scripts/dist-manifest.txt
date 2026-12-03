@@ -16,6 +16,7 @@ assets/anthropic-logo.svg
 assets/audio/ai-receptionist-demo/salon-booking-v2.mp3
 assets/audio/ai-receptionist-demo/trades-no-heat-v2.mp3
 assets/consent.js
+assets/doc-builder.js
 assets/fonts/OFL.txt
 assets/fonts/fraunces-italic-latin-v38.woff2
 assets/fonts/fraunces-latin-v38.woff2
@@ -50,6 +51,8 @@ assets/site.css
 assets/tools.css
 assets/tool-shell.js
 assets/tools.js
+assets/vendor/jspdf-LICENSE.txt
+assets/vendor/jspdf.umd.min.js
 assets/tailwind.css
 blog.html
 blog/staff-use-chatgpt-with-client-files.html
@@ -95,6 +98,10 @@ for-law-firms-accountants-and-advisors.html
 fractional-ai-officer.html
 free-tools.html
 free-tools/estimate-checklist.html
+free-tools/invoice-template.html
+free-tools/work-order-template.html
+free-tools/receipt-generator.html
+free-tools/proposal-template.html
 free-tools/lead-path-map.html
 free-tools/appointment-reminder-checker.html
 free-tools/google-review-card.html

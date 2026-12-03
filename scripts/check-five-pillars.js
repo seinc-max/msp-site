@@ -31,7 +31,7 @@ const KEYWORDS = {
   'free-tools.html': 'free tools',
   'ai-exposure-score.html': 'ai exposure score',
   'margin-leakage-calculator.html': 'margin leakage calculator',
-  'free-tools/estimate-checklist.html': 'estimate checklist',
+  'free-tools/estimate-checklist.html': 'job estimate',
   'free-tools/lead-path-map.html': 'lead path map',
   'free-tools/appointment-reminder-checker.html': 'appointment reminder',
   'free-tools/google-review-card.html': 'google review card',
@@ -42,6 +42,10 @@ const KEYWORDS = {
   'free-tools/ai-use-policy.html': 'ai use policy',
   'free-tools/quote-follow-up-messages.html': 'quote follow up',
   'free-tools/texting-rules.html': 'texting rules',
+  'free-tools/invoice-template.html': 'invoice template',
+  'free-tools/work-order-template.html': 'work order template',
+  'free-tools/receipt-generator.html': 'receipt generator',
+  'free-tools/proposal-template.html': 'proposal template',
 };
 const HUB = 'free-tools.html';
 const PILLARS = ['SEO', 'AEO', 'GEO', 'AIO', 'SXO'];
