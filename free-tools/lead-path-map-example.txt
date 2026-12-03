@@ -1,0 +1,17 @@
+1 channel to fix
+
+Your map
+Channel	Who sees it	Same-day reply
+Phone calls	Me	Yes
+Text messages	Me	Yes
+Website contact form	Me	No
+Email	Me	Yes
+What to fix
+Website contact form (no same-day reply)
+Set a rule that every form enquiry gets a reply the same day. A short human note that says when you will call is enough to start.
+Working: has an owner and a same-day reply
+Phone calls (Me)
+Text messages (Me)
+Email (Me)
+
+After you fix these, send yourself a test enquiry through each channel and time how long it takes to reach a person.

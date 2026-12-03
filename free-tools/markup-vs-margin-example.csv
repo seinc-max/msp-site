@@ -1,0 +1,24 @@
+Markup,Margin
+10%,9.1%
+15%,13.0%
+20%,16.7%
+25%,20.0%
+30%,23.1%
+40%,28.6%
+50%,33.3%
+75%,42.9%
+100%,50.0%
+
+Margin,Markup needed
+10%,11.1%
+20%,25.0%
+25%,33.3%
+30%,42.9%
+35%,53.8%
+40%,66.7%
+50%,100.0%
+
+Job,Hours,Labour,Materials cost,Materials with markup,Price,Margin
+Replace kitchen faucet,1.5,203.57,85.00,106.25,310.00,26.6%
+Clear a blocked drain,1,135.71,10.00,12.50,150.00,30.0%
+Install a water heater,4,542.86,900.00,1125.00,1670.00,23.4%

@@ -29,13 +29,15 @@
   // Ben voice 2026-11-27 staging review C3: the banner sits at the top of the page, in the
   // normal flow above the header. It never covers the hero demos or the sticky call bar.
   var css = '#tl-consent{position:relative;z-index:10000;width:100%;margin:0;' +
-    'background:#fff;color:#1f2937;border-bottom:1px solid #cbd5e1;padding:8px 12px;box-sizing:border-box;' +
+    'background:#fff;color:#1f2937;border-bottom:1px solid #cbd5e1;padding:6px 12px;box-sizing:border-box;' +
     'font:14px/1.4 "DM Sans","DM Sans Fallback",system-ui,sans-serif;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:6px 12px}' +
-    '#tl-consent p{margin:0;flex:0 1 auto}#tl-consent a{color:#1d4ed8;text-decoration:underline}' +
+    '#tl-consent p{margin:0;flex:0 1 auto}#tl-consent a{color:#1d4ed8;text-decoration:underline;display:inline-block;padding:11px 4px;margin:-11px 0;line-height:22px}' +
     '#tl-consent .tl-consent-btns{display:flex;gap:8px;flex:0 0 auto}' +
-    '#tl-consent button{font:inherit;font-weight:600;min-height:40px;min-width:88px;padding:6px 14px;border-radius:6px;cursor:pointer;' +
+    '#tl-consent button{font:inherit;font-weight:600;min-height:44px;min-width:88px;padding:6px 14px;border-radius:6px;cursor:pointer;' +
     'border:1px solid #1f2937;background:#fff;color:#1f2937}' +
-    '#tl-consent button:focus-visible{outline:2px solid #1d4ed8;outline-offset:2px}@media print{#tl-consent{display:none}}';
+    '#tl-consent button:focus-visible{outline:2px solid #1d4ed8;outline-offset:2px}@media print{#tl-consent{display:none}}' +
+    // Small phones (375px and under): one row, so the page content starts higher. The bar stays visible.
+    '@media (max-width:375px){#tl-consent{flex-wrap:nowrap;justify-content:space-between;gap:8px;padding:6px 10px;font-size:13px;line-height:1.3}#tl-consent p{flex:1 1 auto}#tl-consent .tl-consent-btns{gap:6px}#tl-consent button{min-width:64px;padding:6px 8px}}';
   function show() {
     if (document.getElementById('tl-consent')) return;
     if (!document.getElementById('tl-consent-css')) {

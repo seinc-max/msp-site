@@ -121,6 +121,11 @@ const TOOLS = new Set([
   'free-tools/ai-use-policy.html',
   'free-tools/quote-follow-up-messages.html',
   'free-tools/texting-rules.html',
+  // Ben t2319u/t2321u 1 Dec 2026: document builders that make a finished PDF (assets/doc-builder.js).
+  'free-tools/invoice-template.html',
+  'free-tools/work-order-template.html',
+  'free-tools/receipt-generator.html',
+  'free-tools/proposal-template.html',
 ]);
 // Pages that carry no sticky call bar even though they are not tools.
 const NO_STICKY = new Set(['cold-outreach.html']);
@@ -639,8 +644,50 @@ function legalModel(html, which) {
   };
 }
 
+const NUMBER_WORDS = ['Zero', 'One', 'Two', 'Three', 'Four', 'Five', 'Six', 'Seven', 'Eight', 'Nine', 'Ten', 'Eleven', 'Twelve', 'Thirteen', 'Fourteen', 'Fifteen', 'Sixteen', 'Seventeen', 'Eighteen', 'Nineteen', 'Twenty', 'Twenty-one', 'Twenty-two', 'Twenty-three', 'Twenty-four', 'Twenty-five'];
+
+// Free Tools hub: the counts in the lede, meta, og/twitter text and the calculators note
+// come from the lists on the page itself. {{tool-count-word}} = own-page cards (a <li class="tool-card">),
+// {{calc-count}} = links under "More calculators, on service pages".
+function hubCounts(source) {
+  const tools = (source.match(/<li class="tool-card">/g) || []).length;
+  const compact = source.slice(source.indexOf('<section class="tool-section tool-compact">'));
+  const calcs = (compact.slice(0, compact.indexOf('</section>')).match(/<li><a href=/g) || []).length;
+  if (!NUMBER_WORDS[tools]) throw new Error('No number word for ' + tools + ' tools');
+  return { tools, calcs, word: NUMBER_WORDS[tools] };
+}
+
+/* CollectionPage + ItemList for the hub (card 3Pvc3Ey4). Built from the hub's own tool cards, in page order.
+   Name = that page's <title> minus " | Trueline IT". Description = the hub's meta description, word for word.
+   No ratings, no counts of reviews, no tool that the hub does not link. */
+function hubCollectionJsonLd(source) {
+  const cards = [...source.matchAll(/<li class="tool-card"><a class="tool-card-a" href="(\/[^"]+)"/g)].map((m) => m[1]);
+  const desc = (source.match(/<meta name="description" content="([^"]*)"/) || [, ''])[1];
+  const items = cards.map((href, i) => {
+    const t = read(path.join(PAGE_ROOT, href.slice(1) + '.html')).match(/<title>([^<]*)<\/title>/);
+    if (!t) throw new Error('Hub card has no page title: ' + href);
+    return { '@type': 'ListItem', position: i + 1, url: 'https://truelineit.com' + href, name: t[1].replace(/\s*\|\s*Trueline IT\s*$/, '').replace(/&amp;/g, '&').trim() };
+  });
+  return JSON.stringify({
+    '@context': 'https://schema.org', '@type': 'CollectionPage', name: 'Free Tools', url: 'https://truelineit.com/free-tools',
+    description: desc.replace(/\{\{tool-count-word\}\}/g, hubCounts(source).word).replace(/&amp;/g, '&'),
+    hasPart: { '@type': 'ItemList', numberOfItems: items.length, itemListElement: items },
+  }, null, 2);
+}
+
+function fillHubCounts(source) {
+  const c = hubCounts(source);
+  const ld = source.includes('{{collection-jsonld}}') ? hubCollectionJsonLd(source) : '';
+  return source.replace(/\{\{collection-jsonld\}\}/g, () => ld).replace(/\{\{tool-count-word\}\}/g, c.word).replace(/\{\{calc-count\}\}/g, String(c.calcs));
+}
+
+/* One organization node for the whole site (card QCIbbVLu). Edit templates/partials/organization.json only.
+   {{organization-jsonld}} in a page head is replaced with it. Same @id everywhere. */
+const ORG_JSONLD = fs.readFileSync(path.join(PARTIALS, 'organization.json'), 'utf8').trim();
+
 function buildOne(rel) {
-  const source = read(path.join(PAGE_ROOT, rel));
+  let source = read(path.join(PAGE_ROOT, rel)).replace(/\{\{organization-jsonld\}\}/g, () => ORG_JSONLD);
+  if (rel === 'free-tools.html') source = fillHubCounts(source);
   const template = templateFor(rel);
   const parts = splitPage(source, TOOLS.has(rel) || NO_STICKY.has(rel));
   let beforeSticky = parts.beforeSticky;
@@ -700,11 +747,85 @@ function headOf(html) {
   return html.slice(start, end + 7);
 }
 
+/* AI-crawler delivery (card kOjuZfie). Two build-made additions, both from the page's own code:
+   1. a static "Example result" inside the empty result box, plus a plain .txt/.csv of it;
+   2. a Markdown twin (/path.md) for every indexable page. */
+const staticExample = require('./lib/static-example');
+const twins = require('./lib/twins');
+
+function addStaticExample(page) {
+  const marker = '<div id="tool-out"></div>';
+  if (!page.html.includes(marker)) return;
+  const ex = staticExample.render(page.html);
+  if (!ex || !ex.blocks) throw new Error('No static example could be built for ' + page.rel);
+  const base = page.rel.replace(/\.html$/, '') + '-example';
+  const files = [{ rel: base + '.txt', content: ex.text }];
+  if (ex.csv) files.push({ rel: base + '.csv', content: ex.csv });
+  const links = files.map((f) => '<a href="/' + f.rel + '" download>Download this example (' + path.extname(f.rel).slice(1) + ')</a>').join(' &middot; ');
+  page.html = page.html.replace(marker,
+    '<div id="tool-out"><div class="tool-static-example" data-static-example><p class="tool-meta">Example result from made-up numbers. Change the boxes above to use yours.</p>' + ex.html + '</div></div>\n' +
+    '<p class="tool-meta tool-noprint tool-example-dl">' + links + '. Free, no sign-up.</p>');
+  page.extras.push(...files);
+}
+
+/* Tools whose results need a browser: the fragment is made by scripts/build-static-examples.py
+   and saved in templates/static-examples/. The build only injects it, and refuses a stale one. */
+const EX_DIR = path.join(ROOT, 'templates', 'static-examples');
+const EX_ENGINE = ['assets/tools.js', 'assets/doc-builder.js', 'assets/tool-shell.js'];
+function addSavedExample(page) {
+  const slug = page.rel.replace(/\.html$/, '');
+  const file = path.join(EX_DIR, slug.replace(/\//g, '__') + '.json');
+  if (!fs.existsSync(file) || page.html.includes('data-static-example')) return;
+  const rec = JSON.parse(read(file));
+  const h = crypto.createHash('sha256');
+  { const src = fs.readFileSync(path.join(PAGE_ROOT, page.rel), 'utf8'); h.update(src.slice(Math.max(0, src.indexOf('<main')))); }
+  EX_ENGINE.forEach((e) => h.update(fs.readFileSync(path.join(ROOT, e))));
+  if (h.digest('hex').slice(0, 16) !== rec.hash) throw new Error('Static example for ' + page.rel + ' is stale. Run: python3 scripts/build-static-examples.py');
+  let first = true;
+  const mark = () => { const m = first ? ' data-static-example' : ''; first = false; return m; };
+  const note = '<p class="tool-meta">Example result from made-up numbers. Change the boxes above to use yours.</p>';
+  for (const id of Object.keys(rec.containers)) {
+    const re = new RegExp('<div id="' + id + '"></div>');
+    if (!re.test(page.html)) throw new Error(page.rel + ': result box #' + id + ' not found');
+    const body = rec.containers[id];
+    page.html = page.html.replace(re, () => '<div id="' + id + '"' + mark() + '>' + (first === false && id === Object.keys(rec.containers)[0] ? note : '') + body + '</div>');
+  }
+  for (const id of Object.keys(rec.fills)) {
+    const re = new RegExp('(<(\\w+)\\b[^>]*\\bid="' + id + '")([^>]*>)[\\s\\S]*?(</\\2>)');
+    if (!re.test(page.html)) throw new Error(page.rel + ': result element #' + id + ' not found');
+    page.html = page.html.replace(re, (m, a, tag, b, c) => a + mark() + b + rec.fills[id] + c);
+  }
+  const base = slug + '-example';
+  page.html = page.html.replace(/(<[^>]*data-static-example[^>]*>[\s\S]*?<\/(?:div|p)>)/, (m) => m);
+  page.extras.push({ rel: base + '.txt', content: rec.text });
+  const dl = '<p class="tool-meta tool-noprint tool-example-dl"><a href="/' + base + '.txt" download>Download this example (txt)</a>. Free, no sign-up.</p>';
+  const firstId = Object.keys(rec.containers)[0];
+  if (firstId) page.html = page.html.replace(new RegExp('(<div id="' + firstId + '"[\\s\\S]*?</div>)(?=\\s*</)'), '$1\n' + dl);
+  else page.html = page.html.replace(/(<div id="out-detail"[^>]*>[\s\S]*?<\/div>)/, '$1\n' + dl);
+}
+
 function buildAll() {
-  return walkPages(PAGE_ROOT)
+  const pages = walkPages(PAGE_ROOT)
     .map((file) => path.relative(PAGE_ROOT, file).split(path.sep).join('/'))
     .sort()
     .map(buildOne);
+  pages.forEach((page) => { page.extras = []; addStaticExample(page); addSavedExample(page); });
+  const indexable = new Set(twins.indexablePages());
+  pages.forEach((page) => {
+    if (indexable.has(page.rel)) page.extras.push({ rel: twins.twinPath(page.rel), content: twins.twin(page.html) });
+  });
+  /* llms.txt: the hand-written part stays; the Markdown-copies list below the marker is built. */
+  const MARK = '<!-- md-twins:start (built by scripts/build-pages.js, do not edit below) -->';
+  const llmsPath = path.join(ROOT, 'llms.txt');
+  const llms = read(llmsPath);
+  const head = llms.includes(MARK) ? llms.slice(0, llms.indexOf(MARK)).replace(/\s+$/, '') : llms.replace(/\s+$/, '');
+  const lines = pages.filter((pg) => indexable.has(pg.rel)).map((pg) => {
+    const title = (pg.html.match(/<title>([\s\S]*?)<\/title>/i) || [, pg.rel])[1].replace(/\s*\|\s*Trueline IT\s*$/i, '').trim();
+    return '- ' + twins.decode(title) + ': https://truelineit.com/' + twins.twinPath(pg.rel);
+  });
+  const block = head + '\n\n' + MARK + '\n## Markdown copies of every page (plain text, for AI tools)\nSame content as the pages. Not for search results: these files are marked noindex.\n' + lines.join('\n') + '\n';
+  pages[0].extras.push({ rel: 'llms.txt', content: block });
+  return pages;
 }
 
 function main() {
@@ -712,17 +833,20 @@ function main() {
   const pages = buildAll();
   const stale = [];
   for (const page of pages) {
-    const outPath = path.join(ROOT, page.rel);
     const nextHead = headOf(page.html);
     if (nextHead !== page.sourceHead) {
       throw new Error('Head changed while building ' + page.rel);
     }
-    if (check) {
-      const current = fs.existsSync(outPath) ? read(outPath) : '';
-      if (current !== page.html) stale.push(page.rel);
-    } else {
-      fs.mkdirSync(path.dirname(outPath), { recursive: true });
-      fs.writeFileSync(outPath, page.html);
+    const outputs = [{ rel: page.rel, content: page.html }].concat(page.extras || []);
+    for (const o of outputs) {
+      const target = path.join(ROOT, o.rel);
+      if (check) {
+        const current = fs.existsSync(target) ? read(target) : '';
+        if (current !== o.content) stale.push(o.rel);
+      } else {
+        fs.mkdirSync(path.dirname(target), { recursive: true });
+        fs.writeFileSync(target, o.content);
+      }
     }
   }
   if (check) {
@@ -738,4 +862,4 @@ function main() {
 
 if (require.main === module) main();
 
-module.exports = { buildAll, headOf, templateFor, HEADER_CTAS, CSS_VERSIONS };
+module.exports = { hubCounts, buildAll, headOf, templateFor, HEADER_CTAS, CSS_VERSIONS };

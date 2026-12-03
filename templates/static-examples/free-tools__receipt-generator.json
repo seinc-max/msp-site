@@ -1,0 +1,8 @@
+{
+ "hash": "21ab41ffa92cf328",
+ "containers": {
+  "doc-out": "<div><div class=\"doc-sheet\" style=\"--doc-accent:#1d4ed8\"><div class=\"doc-head\"><div><strong class=\"doc-biz\">Example Plumbing Co.</strong><span>222-333-4444</span></div><div class=\"doc-title\"><strong>RECEIPT</strong><span>No. INV-001</span><span>Date paid: Dec 1, 2026</span></div></div><p class=\"doc-to\"><strong>Received from</strong><br>Sample Customer<br>123 Example Street, Exampleville</p><div class=\"doc-scroll\"><table class=\"doc-table\"><thead><tr><th>Description</th><th class=\"num\">Qty</th><th class=\"num\">Price</th><th class=\"num\">Amount</th></tr></thead><tbody><tr><td>Replace kitchen faucet</td><td class=\"num\">1</td><td class=\"num\">$250.00</td><td class=\"num\">$250.00</td></tr></tbody><tfoot><tr><td colspan=\"3\">Subtotal</td><td class=\"num\">$250.00</td></tr><tr><td colspan=\"3\">HST (13%)</td><td class=\"num\">$32.50</td></tr><tr class=\"doc-total\"><td colspan=\"3\">Total</td><td class=\"num\">$282.50</td></tr></tfoot></table></div><p><strong>Notes</strong><br>Paid in full. Thank you.</p></div></div>"
+ },
+ "fills": {},
+ "text": "Example Plumbing Co.\n222-333-4444\nRECEIPT\nNo. INV-001\nDate paid: Dec 1, 2026\n\nReceived from\nSample Customer\n123 Example Street, Exampleville\n\nDescription\tQty\tPrice\tAmount\nReplace kitchen faucet\t1\t$250.00\t$250.00\nSubtotal\t$250.00\nHST (13%)\t$32.50\nTotal\t$282.50\n\nNotes\nPaid in full. Thank you.\n"
+}

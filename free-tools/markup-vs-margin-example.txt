@@ -1,0 +1,34 @@
+YOUR HOURLY RATES
+Yearly cost (overhead plus pay): $114,000.00
+Billable hours per year: 1,200
+Break-even rate: $95.00 per hour
+Target rate at 30.0% margin: $135.71 per hour
+Margin means the share of the price left after costs and pay are covered.
+One item costing $80.00: sell at $114.29 for a 30.0% margin. A 30.0% markup only gives $104.00, which is a 23.1% margin.
+
+----------
+
+MARKUP AND MARGIN TABLE
+Markup 10% = margin 9.1%
+Markup 15% = margin 13.0%
+Markup 20% = margin 16.7%
+Markup 25% = margin 20.0%
+Markup 30% = margin 23.1%
+Markup 40% = margin 28.6%
+Markup 50% = margin 33.3%
+Markup 75% = margin 42.9%
+Markup 100% = margin 50.0%
+Margin 10% needs markup 11.1%
+Margin 20% needs markup 25.0%
+Margin 25% needs markup 33.3%
+Margin 30% needs markup 42.9%
+Margin 35% needs markup 53.8%
+Margin 40% needs markup 66.7%
+Margin 50% needs markup 100.0%
+
+----------
+
+FLAT-RATE PRICE LIST
+Replace kitchen faucet: $310.00 (margin 26.6%)
+Clear a blocked drain: $150.00 (margin 30.0%)
+Install a water heater: $1,670.00 (margin 23.4%)

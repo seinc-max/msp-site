@@ -1,0 +1,24 @@
+# To enable: copy this file to .github/workflows/indexnow.yml (needs a token with workflow scope) and add the repo secret INDEXNOW_KEY.
+# Tell IndexNow engines (Bing and others) which pages changed, after a production deploy.
+# Runs only on pushes to main. Preview and staging branches never trigger it.
+# Needs the repository secret INDEXNOW_KEY (the same key as the public key file in the site root).
+# Without that secret the script does nothing but print what it would send.
+name: IndexNow ping
+on:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - name: Wait for the Pages deploy to go live
+        run: sleep 180
+      - name: Ping IndexNow
+        env:
+          INDEXNOW_KEY: ${{ secrets.INDEXNOW_KEY }}
+        run: node scripts/indexnow-ping.js --since "${{ github.event.before }}" --live

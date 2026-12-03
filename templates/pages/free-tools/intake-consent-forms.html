@@ -5,7 +5,7 @@
 <script>window.__tlProd=/^(www\.)?truelineit\.com$/.test(location.hostname);</script>
 <!-- Cookie choice (Google Consent Mode v2): default set before Google Tag Manager loads. Banner: /assets/consent.js -->
 <script>(function(){var c=null;try{c=localStorage.getItem('tl_consent')}catch(e){}window.__tlConsent=c;window.dataLayer=window.dataLayer||[];if(typeof window.gtag!=='function')window.gtag=function(){window.dataLayer.push(arguments)};var v=c==='denied'?'denied':'granted';window.gtag('consent','default',{analytics_storage:v,ad_storage:v,ad_user_data:v,ad_personalization:v});if(c==='denied')(window._hsq=window._hsq||[]).push(['doNotTrack']);})();</script>
-<script src="/assets/consent.js?v=20261127c" defer></script>
+<script src="/assets/consent.js?v=20261202a" defer></script>
 <script>if(window.__tlProd)(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
 new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
 j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
@@ -20,6 +20,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <!-- SEO: Canonical -->
 <link rel="canonical" href="https://truelineit.com/free-tools/intake-consent-forms" />
 
+<link rel="alternate" type="text/markdown" href="/free-tools/intake-consent-forms.md">
 <!-- SEO: Meta -->
 <meta name="description" content="Build a photo release form, client intake form or consent form in your browser. Pick a service, tick the fields, then print on Letter or A4. No sign-up." />
 <meta name="robots" content="index, follow" />
@@ -29,16 +30,18 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <meta property="og:url" content="https://truelineit.com/free-tools/intake-consent-forms" />
 <meta property="og:title" content="Photo Release Form Builder | Trueline IT" />
 <meta property="og:description" content="Build a photo release form, client intake form or consent form in your browser. Pick a service, tick the fields, then print on Letter or A4. No sign-up." />
-<meta property="og:image" content="https://truelineit.com/og-image-trades.jpg" />
-<meta property="og:image:width" content="2400" />
-<meta property="og:image:height" content="1260" />
+<meta property="og:image" content="https://truelineit.com/assets/og/free-tools-intake-consent-forms.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Trueline IT card: Photo release form builder, with client intake and consent forms" />
 <meta property="og:site_name" content="Trueline IT" />
 
 <!-- SEO: Twitter Card -->
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="Photo Release Form Builder | Trueline IT" />
 <meta name="twitter:description" content="Build a photo release form, client intake form or consent form in your browser. Pick a service, tick the fields, then print on Letter or A4. No sign-up." />
-<meta name="twitter:image" content="https://truelineit.com/og-image-trades.jpg" />
+<meta name="twitter:image" content="https://truelineit.com/assets/og/free-tools-intake-consent-forms.jpg" />
+<meta name="twitter:image:alt" content="Trueline IT card: Photo release form builder, with client intake and consent forms" />
 
 <script type="application/ld+json">{
  "@context": "https://schema.org",
@@ -82,6 +85,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
  },
  "publisher": {
   "@type": "Organization",
+  "@id": "https://truelineit.com/#organization",
   "name": "Trueline IT",
   "url": "https://truelineit.com/"
  }
@@ -231,7 +235,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <section class="tool-section">
 <h2>Worked example</h2>
 <div class="tool-example-box">
-<p><strong>Made-up business.</strong> &ldquo;Glow Studio&rdquo; picks &ldquo;Facials and skin care&rdquo; and ticks client details, health questions, consent and photo release. They allow website and social media photos only.</p>
+<p><strong>Made-up business.</strong> &ldquo;Glow Skin Care&rdquo; picks &ldquo;Facials and skin care&rdquo; and ticks client details, health questions, consent and photo release. They allow website and social media photos only.</p>
 <ul>
 <li>The form has client details, a short list of health questions with Yes and No boxes, five consent statements, and a photo release with two use boxes.</li>
 <li>They print it on US Letter. A client fills it in at the first visit.</li>
@@ -274,9 +278,10 @@ var SERVICES = {
 var USES = [{ v: 'web', l: 'Website' }, { v: 'social', l: 'Social media' }, { v: 'print', l: 'Printed marketing' }, { v: 'ba', l: 'Before-and-after comparisons' }];
 function box(t) { return '<span class="tl-box"></span>' + TL.esc(t); }
 TL.mount({
+  remember: false,
   form: '#tool-form', out: '#tool-out', filename: 'client-forms',
   fields: [
-    { id: 'biz', type: 'text', label: 'Business name', maxlength: 60, placeholder: 'For example: Glow Studio' },
+    { id: 'biz', type: 'text', label: 'Business name', maxlength: 60, placeholder: 'For example: Glow Skin Care' },
     { id: 'svc', type: 'select', label: 'Service', value: 'esth', options: Object.keys(SERVICES).map(function (k) { return { v: k, l: SERVICES[k].name }; }) },
     { id: 'inc', type: 'checks', label: 'Sections to include', value: ['details', 'emerg', 'health', 'consent', 'photo'], options: [{ v: 'details', l: 'Client details' }, { v: 'emerg', l: 'Emergency contact' }, { v: 'health', l: 'Health questions' }, { v: 'consent', l: 'Service consent' }, { v: 'photo', l: 'Photo release' }, { v: 'guardian', l: 'Parent or guardian line' }] },
     { id: 'uses', type: 'checks', label: 'Photo uses to offer', value: ['web', 'social'], options: USES, showIf: function (v) { return v.inc.indexOf('photo') >= 0; } },

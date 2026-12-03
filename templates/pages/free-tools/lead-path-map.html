@@ -5,7 +5,7 @@
 <script>window.__tlProd=/^(www\.)?truelineit\.com$/.test(location.hostname);</script>
 <!-- Cookie choice (Google Consent Mode v2): default set before Google Tag Manager loads. Banner: /assets/consent.js -->
 <script>(function(){var c=null;try{c=localStorage.getItem('tl_consent')}catch(e){}window.__tlConsent=c;window.dataLayer=window.dataLayer||[];if(typeof window.gtag!=='function')window.gtag=function(){window.dataLayer.push(arguments)};var v=c==='denied'?'denied':'granted';window.gtag('consent','default',{analytics_storage:v,ad_storage:v,ad_user_data:v,ad_personalization:v});if(c==='denied')(window._hsq=window._hsq||[]).push(['doNotTrack']);})();</script>
-<script src="/assets/consent.js?v=20261127c" defer></script>
+<script src="/assets/consent.js?v=20261202a" defer></script>
 <script>if(window.__tlProd)(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
 new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
 j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
@@ -20,6 +20,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <!-- SEO: Canonical -->
 <link rel="canonical" href="https://truelineit.com/free-tools/lead-path-map" />
 
+<link rel="alternate" type="text/markdown" href="/free-tools/lead-path-map.md">
 <!-- SEO: Meta -->
 <meta name="description" content="Lead-path map: list every way a customer can reach you, who sees each one and whether someone replies the same day. Get a printable map and a fix for each gap." />
 <meta name="robots" content="index, follow" />
@@ -29,16 +30,18 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <meta property="og:url" content="https://truelineit.com/free-tools/lead-path-map" />
 <meta property="og:title" content="Lead-Path Map for Trades and Salons | Trueline IT" />
 <meta property="og:description" content="Lead-path map: list every way a customer can reach you, who sees each one and whether someone replies the same day. Get a printable map and a fix for each gap." />
-<meta property="og:image" content="https://truelineit.com/og-image-trades.jpg" />
-<meta property="og:image:width" content="2400" />
-<meta property="og:image:height" content="1260" />
+<meta property="og:image" content="https://truelineit.com/assets/og/free-tools-lead-path-map.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Trueline IT card: Where can a customer reach you, and who sees it?" />
 <meta property="og:site_name" content="Trueline IT" />
 
 <!-- SEO: Twitter Card -->
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="Lead-Path Map for Trades and Salons | Trueline IT" />
 <meta name="twitter:description" content="Lead-path map: list every way a customer can reach you, who sees each one and whether someone replies the same day. Get a printable map and a fix for each gap." />
-<meta name="twitter:image" content="https://truelineit.com/og-image-trades.jpg" />
+<meta name="twitter:image" content="https://truelineit.com/assets/og/free-tools-lead-path-map.jpg" />
+<meta name="twitter:image:alt" content="Trueline IT card: Where can a customer reach you, and who sees it?" />
 
 <script type="application/ld+json">{
  "@context": "https://schema.org",
@@ -141,6 +144,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
  },
  "publisher": {
   "@type": "Organization",
+  "@id": "https://truelineit.com/#organization",
   "name": "Trueline IT",
   "url": "https://truelineit.com/"
  }
@@ -198,36 +202,37 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <div class="tool-field"><span class="tool-label" id="lp-aud-l">What kind of business? (optional)</span>
 <div class="tool-options" role="radiogroup" aria-labelledby="lp-aud-l"><label class="tool-option"><input type="radio" name="lp-aud" value="trades"> <span>Trades</span></label><label class="tool-option"><input type="radio" name="lp-aud" value="salons"> <span>Salons and clinics</span></label></div><p class="tool-hint">Changes the wording from &ldquo;job&rdquo; to &ldquo;booking&rdquo; in the fixes.</p></div>
 <p class="tool-label" style="font-weight:700;">Tick every way a customer can reach you</p>
+<p><button type="button" class="tool-btn tool-btn-ghost" id="leadpath-preset">Start with phone, text, website form, email</button></p>
 <div class="tool-channel" id="lp-box-phone"><label class="tool-check"><input type="checkbox" id="lp-on-phone"> <span>Phone calls</span></label>
-<div class="tool-channel-detail"><div class="tool-field"><label for="lp-who-phone">Who sees it?</label><select id="lp-who-phone"><option value="">Choose</option><option value="me">Me</option><option value="staff">Office or staff</option><option value="nobody">Nobody</option></select></div>
-<div class="tool-field"><span class="tool-label">Someone replies the same day?</span><div class="tool-options"><label class="tool-option"><input type="radio" name="lp-reply-phone" value="yes"> <span>Yes</span></label><label class="tool-option"><input type="radio" name="lp-reply-phone" value="no"> <span>No</span></label></div></div></div></div>
+<div class="tool-channel-detail"><div class="tool-field"><label for="lp-who-phone">Who sees phone calls?</label><select id="lp-who-phone"><option value="">Choose</option><option value="me">Me</option><option value="staff">Office or staff</option><option value="nobody">Nobody</option></select></div>
+<div class="tool-field"><fieldset class="tool-q"><legend>Someone replies the same day to phone calls?</legend><div class="tool-options"><label class="tool-option"><input type="radio" name="lp-reply-phone" value="yes"> <span>Yes</span></label><label class="tool-option"><input type="radio" name="lp-reply-phone" value="no"> <span>No</span></label></div></fieldset></div></div></div>
 <div class="tool-channel" id="lp-box-voicemail"><label class="tool-check"><input type="checkbox" id="lp-on-voicemail"> <span>Voicemail</span></label>
-<div class="tool-channel-detail"><div class="tool-field"><label for="lp-who-voicemail">Who sees it?</label><select id="lp-who-voicemail"><option value="">Choose</option><option value="me">Me</option><option value="staff">Office or staff</option><option value="nobody">Nobody</option></select></div>
-<div class="tool-field"><span class="tool-label">Someone replies the same day?</span><div class="tool-options"><label class="tool-option"><input type="radio" name="lp-reply-voicemail" value="yes"> <span>Yes</span></label><label class="tool-option"><input type="radio" name="lp-reply-voicemail" value="no"> <span>No</span></label></div></div></div></div>
+<div class="tool-channel-detail"><div class="tool-field"><label for="lp-who-voicemail">Who sees voicemail?</label><select id="lp-who-voicemail"><option value="">Choose</option><option value="me">Me</option><option value="staff">Office or staff</option><option value="nobody">Nobody</option></select></div>
+<div class="tool-field"><fieldset class="tool-q"><legend>Someone replies the same day to voicemail?</legend><div class="tool-options"><label class="tool-option"><input type="radio" name="lp-reply-voicemail" value="yes"> <span>Yes</span></label><label class="tool-option"><input type="radio" name="lp-reply-voicemail" value="no"> <span>No</span></label></div></fieldset></div></div></div>
 <div class="tool-channel" id="lp-box-text"><label class="tool-check"><input type="checkbox" id="lp-on-text"> <span>Text messages</span></label>
-<div class="tool-channel-detail"><div class="tool-field"><label for="lp-who-text">Who sees it?</label><select id="lp-who-text"><option value="">Choose</option><option value="me">Me</option><option value="staff">Office or staff</option><option value="nobody">Nobody</option></select></div>
-<div class="tool-field"><span class="tool-label">Someone replies the same day?</span><div class="tool-options"><label class="tool-option"><input type="radio" name="lp-reply-text" value="yes"> <span>Yes</span></label><label class="tool-option"><input type="radio" name="lp-reply-text" value="no"> <span>No</span></label></div></div></div></div>
+<div class="tool-channel-detail"><div class="tool-field"><label for="lp-who-text">Who sees text messages?</label><select id="lp-who-text"><option value="">Choose</option><option value="me">Me</option><option value="staff">Office or staff</option><option value="nobody">Nobody</option></select></div>
+<div class="tool-field"><fieldset class="tool-q"><legend>Someone replies the same day to text messages?</legend><div class="tool-options"><label class="tool-option"><input type="radio" name="lp-reply-text" value="yes"> <span>Yes</span></label><label class="tool-option"><input type="radio" name="lp-reply-text" value="no"> <span>No</span></label></div></fieldset></div></div></div>
 <div class="tool-channel" id="lp-box-form"><label class="tool-check"><input type="checkbox" id="lp-on-form"> <span>Website contact form</span></label>
-<div class="tool-channel-detail"><div class="tool-field"><label for="lp-who-form">Who sees it?</label><select id="lp-who-form"><option value="">Choose</option><option value="me">Me</option><option value="staff">Office or staff</option><option value="nobody">Nobody</option></select></div>
-<div class="tool-field"><span class="tool-label">Someone replies the same day?</span><div class="tool-options"><label class="tool-option"><input type="radio" name="lp-reply-form" value="yes"> <span>Yes</span></label><label class="tool-option"><input type="radio" name="lp-reply-form" value="no"> <span>No</span></label></div></div></div></div>
+<div class="tool-channel-detail"><div class="tool-field"><label for="lp-who-form">Who sees website contact form?</label><select id="lp-who-form"><option value="">Choose</option><option value="me">Me</option><option value="staff">Office or staff</option><option value="nobody">Nobody</option></select></div>
+<div class="tool-field"><fieldset class="tool-q"><legend>Someone replies the same day to website contact form?</legend><div class="tool-options"><label class="tool-option"><input type="radio" name="lp-reply-form" value="yes"> <span>Yes</span></label><label class="tool-option"><input type="radio" name="lp-reply-form" value="no"> <span>No</span></label></div></fieldset></div></div></div>
 <div class="tool-channel" id="lp-box-email"><label class="tool-check"><input type="checkbox" id="lp-on-email"> <span>Email</span></label>
-<div class="tool-channel-detail"><div class="tool-field"><label for="lp-who-email">Who sees it?</label><select id="lp-who-email"><option value="">Choose</option><option value="me">Me</option><option value="staff">Office or staff</option><option value="nobody">Nobody</option></select></div>
-<div class="tool-field"><span class="tool-label">Someone replies the same day?</span><div class="tool-options"><label class="tool-option"><input type="radio" name="lp-reply-email" value="yes"> <span>Yes</span></label><label class="tool-option"><input type="radio" name="lp-reply-email" value="no"> <span>No</span></label></div></div></div></div>
+<div class="tool-channel-detail"><div class="tool-field"><label for="lp-who-email">Who sees email?</label><select id="lp-who-email"><option value="">Choose</option><option value="me">Me</option><option value="staff">Office or staff</option><option value="nobody">Nobody</option></select></div>
+<div class="tool-field"><fieldset class="tool-q"><legend>Someone replies the same day to email?</legend><div class="tool-options"><label class="tool-option"><input type="radio" name="lp-reply-email" value="yes"> <span>Yes</span></label><label class="tool-option"><input type="radio" name="lp-reply-email" value="no"> <span>No</span></label></div></fieldset></div></div></div>
 <div class="tool-channel" id="lp-box-social"><label class="tool-check"><input type="checkbox" id="lp-on-social"> <span>Facebook or Instagram messages</span></label>
-<div class="tool-channel-detail"><div class="tool-field"><label for="lp-who-social">Who sees it?</label><select id="lp-who-social"><option value="">Choose</option><option value="me">Me</option><option value="staff">Office or staff</option><option value="nobody">Nobody</option></select></div>
-<div class="tool-field"><span class="tool-label">Someone replies the same day?</span><div class="tool-options"><label class="tool-option"><input type="radio" name="lp-reply-social" value="yes"> <span>Yes</span></label><label class="tool-option"><input type="radio" name="lp-reply-social" value="no"> <span>No</span></label></div></div></div></div>
+<div class="tool-channel-detail"><div class="tool-field"><label for="lp-who-social">Who sees facebook or Instagram messages?</label><select id="lp-who-social"><option value="">Choose</option><option value="me">Me</option><option value="staff">Office or staff</option><option value="nobody">Nobody</option></select></div>
+<div class="tool-field"><fieldset class="tool-q"><legend>Someone replies the same day to facebook or Instagram messages?</legend><div class="tool-options"><label class="tool-option"><input type="radio" name="lp-reply-social" value="yes"> <span>Yes</span></label><label class="tool-option"><input type="radio" name="lp-reply-social" value="no"> <span>No</span></label></div></fieldset></div></div></div>
 <div class="tool-channel" id="lp-box-gbp"><label class="tool-check"><input type="checkbox" id="lp-on-gbp"> <span>Google Business Profile messages or calls</span></label>
-<div class="tool-channel-detail"><div class="tool-field"><label for="lp-who-gbp">Who sees it?</label><select id="lp-who-gbp"><option value="">Choose</option><option value="me">Me</option><option value="staff">Office or staff</option><option value="nobody">Nobody</option></select></div>
-<div class="tool-field"><span class="tool-label">Someone replies the same day?</span><div class="tool-options"><label class="tool-option"><input type="radio" name="lp-reply-gbp" value="yes"> <span>Yes</span></label><label class="tool-option"><input type="radio" name="lp-reply-gbp" value="no"> <span>No</span></label></div></div></div></div>
+<div class="tool-channel-detail"><div class="tool-field"><label for="lp-who-gbp">Who sees Google Business Profile messages or calls?</label><select id="lp-who-gbp"><option value="">Choose</option><option value="me">Me</option><option value="staff">Office or staff</option><option value="nobody">Nobody</option></select></div>
+<div class="tool-field"><fieldset class="tool-q"><legend>Someone replies the same day to Google Business Profile messages or calls?</legend><div class="tool-options"><label class="tool-option"><input type="radio" name="lp-reply-gbp" value="yes"> <span>Yes</span></label><label class="tool-option"><input type="radio" name="lp-reply-gbp" value="no"> <span>No</span></label></div></fieldset></div></div></div>
 <div class="tool-channel" id="lp-box-chat"><label class="tool-check"><input type="checkbox" id="lp-on-chat"> <span>Website chat box</span></label>
-<div class="tool-channel-detail"><div class="tool-field"><label for="lp-who-chat">Who sees it?</label><select id="lp-who-chat"><option value="">Choose</option><option value="me">Me</option><option value="staff">Office or staff</option><option value="nobody">Nobody</option></select></div>
-<div class="tool-field"><span class="tool-label">Someone replies the same day?</span><div class="tool-options"><label class="tool-option"><input type="radio" name="lp-reply-chat" value="yes"> <span>Yes</span></label><label class="tool-option"><input type="radio" name="lp-reply-chat" value="no"> <span>No</span></label></div></div></div></div>
+<div class="tool-channel-detail"><div class="tool-field"><label for="lp-who-chat">Who sees website chat box?</label><select id="lp-who-chat"><option value="">Choose</option><option value="me">Me</option><option value="staff">Office or staff</option><option value="nobody">Nobody</option></select></div>
+<div class="tool-field"><fieldset class="tool-q"><legend>Someone replies the same day to website chat box?</legend><div class="tool-options"><label class="tool-option"><input type="radio" name="lp-reply-chat" value="yes"> <span>Yes</span></label><label class="tool-option"><input type="radio" name="lp-reply-chat" value="no"> <span>No</span></label></div></fieldset></div></div></div>
 <div class="tool-actions"><button type="button" class="tool-btn tool-btn-ghost" id="leadpath-reset">Reset</button></div>
 </section>
 <section class="tool-result tool-printable" aria-labelledby="leadpath-h" aria-live="polite">
 <h2 id="leadpath-h">Your lead-path map</h2>
 <div id="leadpath-result-body"></div>
-<div class="tool-actions tool-noprint"><button type="button" class="tool-btn" id="leadpath-copy">Copy map</button><button type="button" class="tool-btn tool-btn-ghost" id="leadpath-download">Download as text</button><button type="button" class="tool-btn tool-btn-ghost" id="leadpath-print">Print</button></div>
+<div class="tool-actions tool-noprint"><button type="button" class="tool-btn" id="leadpath-copy">Copy map</button><button type="button" class="tool-btn tool-btn-ghost" id="leadpath-download">Download as text</button><button type="button" class="tool-btn tool-btn-ghost" id="leadpath-print">Print or save as PDF</button></div>
 </section>
 </div>
 <div class="tool-after">
@@ -357,6 +362,7 @@ var TL = {
     });
     return rows;
   }
+  function setBtns(off) { ['leadpath-copy', 'leadpath-download', 'leadpath-print'].forEach(function (id) { var b = document.getElementById(id); if (b) b.disabled = off; }); }
   function render() {
     var rows = state();
     var aud = root.querySelector('input[name="lp-aud"]:checked');
@@ -367,8 +373,10 @@ var TL = {
     if (!rows.length) {
       out.innerHTML = '<p class="tool-big">No channels ticked yet</p><p>Tick every way a customer can reach you. Then say who sees each one.</p>';
       text = '';
+      setBtns(true);
       return;
     }
+    setBtns(false);
     var noun = aud === 'salons' ? 'booking request' : aud === 'trades' ? 'job enquiry' : 'enquiry';
     var flagged = [], fine = [], todo = [];
     rows.forEach(function (r) {
@@ -417,6 +425,10 @@ var TL = {
     root.querySelectorAll('select').forEach(function (s) { s.value = ''; });
     document.getElementById('lp-biz').value = '';
     render();
+  });
+  document.getElementById('leadpath-preset').addEventListener('click', function () {
+    ['phone', 'text', 'form', 'email'].forEach(function (id) { var c = document.getElementById('lp-on-' + id); if (c && !c.checked) { c.checked = true; c.dispatchEvent(new Event('change', { bubbles: true })); } });
+    var f = document.getElementById('lp-who-phone'); if (f) f.focus();
   });
   document.getElementById('leadpath-copy').addEventListener('click', function (e) { if (text) TL.copy(text, e.currentTarget); });
   document.getElementById('leadpath-download').addEventListener('click', function () { if (text) TL.download('lead-path-map.txt', text); });

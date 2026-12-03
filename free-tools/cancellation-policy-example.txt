@@ -1,0 +1,53 @@
+CANCELLATION AND NO-SHOW POLICY
+[YOUR BUSINESS NAME]: CANCELLATION AND NO-SHOW POLICY
+
+We set time aside for each appointment. These rules help us keep that time fair for everyone.
+
+1. Notice. Please give us at least 24 hours' notice if you need to cancel or reschedule. Contact us at [how to reach you].
+
+2. Deposit. A deposit of $25.00 is needed to book. It is applied to your service. If you cancel or reschedule with at least 24 hours' notice, it is returned to you or moved to your new appointment.
+
+3. Late cancellation. If you cancel or reschedule with less than 24 hours' notice, we keep your deposit.
+
+4. No-shows. If you do not arrive and have not told us, we charge 50% of the service price.
+
+5. Late arrival. If you arrive more than 15 minutes late, we may need to shorten your service or reschedule it. We will always try to fit you in.
+
+6. First time. The first time you miss your appointment or cancel late, we are happy to waive the fee. It applies once.
+
+7. Emergencies. We understand that illness and emergencies happen. Please tell us as soon as you can, and we will consider each case.
+
+By booking, you agree to this policy. Thank you for helping us keep our schedule fair.
+
+----------
+
+SHORT BLURB FOR YOUR BOOKING PAGE
+Please give 24 hours' notice to cancel or reschedule. A $25.00 deposit holds your appointment. Late cancellations: we keep your deposit. No-shows: we charge 50% of the service price. We waive the fee the first time. Questions? Contact [how to reach you].
+
+----------
+
+FRONT-DESK SIGN (PRINTABLE)
+[your business name]
+CANCELLATION POLICY
+- Please give 24 hours notice to cancel or reschedule.
+- A deposit of $25.00 holds your appointment.
+- Late cancellation: we keep your deposit.
+- No-show: we charge 50% of the service price.
+- More than 15 minutes late: we may need to reschedule.
+- First time? We will waive the fee once.
+To cancel or reschedule: [how to reach you]
+
+----------
+
+BOOKING CONFIRMATION TEXT
+Hi [first name], your appointment at [your business name] is booked for [day] at [time]. Deposit: $25.00. Need to change it? Please tell us at least 24 hours ahead at [how to reach you]. Reply STOP to stop texts.
+
+----------
+
+REMINDER TEXT
+Reminder from [your business name]: your appointment is [day] at [time]. To cancel or change it, tell us by [deadline] (24 hours before) at [how to reach you]. Reply STOP to stop texts.
+
+----------
+
+MESSAGE AFTER A NO-SHOW
+Hi [first name], this is [your business name]. We missed you at your appointment on [day]. Under our policy, we charge 50% of the service price. Since this is the first time, we have waived it. We would love to rebook you. Contact [how to reach you].

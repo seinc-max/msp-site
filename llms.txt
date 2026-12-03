@@ -65,6 +65,7 @@ For law, accounting, advisory, insurance, consulting, and architecture and engin
 ## Guides for trades and home services
 Plain-English guides. Each links to the matching service page.
 - Missed Call Text Back: What It Is and How It Works: https://truelineit.com/blog/what-is-missed-call-text-back
+- Missed Call Cost by Trade (Canada and US), with CSV: https://truelineit.com/blog/missed-call-cost-by-trade
 - What Is Speed to Lead? A Guide for Home Services: https://truelineit.com/blog/what-is-speed-to-lead
 - How to Get More Google Reviews: A Simple Checklist: https://truelineit.com/blog/how-to-get-more-google-reviews
 - How to Ask for a Google Review: Scripts That Work: https://truelineit.com/blog/how-to-ask-for-a-google-review
@@ -91,7 +92,11 @@ Plain-English guides. Each links to the matching service page.
 - Free Tools: https://truelineit.com/free-tools
 - AI Exposure Score: https://truelineit.com/ai-exposure-score
 - Margin Leakage Calculator: https://truelineit.com/margin-leakage-calculator
-- Estimate Checklist: https://truelineit.com/free-tools/estimate-checklist
+- Job Estimate Template (PDF estimate maker): https://truelineit.com/free-tools/estimate-checklist
+- Invoice Template with Tax (PDF): https://truelineit.com/free-tools/invoice-template
+- Work Order Template (PDF): https://truelineit.com/free-tools/work-order-template
+- Receipt Generator (PDF): https://truelineit.com/free-tools/receipt-generator
+- Proposal Template (PDF): https://truelineit.com/free-tools/proposal-template
 - Lead-Path Map: https://truelineit.com/free-tools/lead-path-map
 - Appointment Reminder Text Checker: https://truelineit.com/free-tools/appointment-reminder-checker
 - Google Review Card and QR Code Maker: https://truelineit.com/free-tools/google-review-card
@@ -115,3 +120,99 @@ Plain-English guides. Each links to the matching service page.
 Website: https://truelineit.com
 Phone: (647) 360-5774 — trades, contractor, salon and property-manager services are call-only. Governance and Fractional AI Officer use forms.
 Email: hello@truelineit.com
+
+<!-- md-twins:start (built by scripts/build-pages.js, do not edit below) -->
+## Markdown copies of every page (plain text, for AI tools)
+Same content as the pages. Not for search results: these files are marked noindex.
+- About Us and How We Work: https://truelineit.com/about.md
+- Accounts Payable Automation: Property Managers: https://truelineit.com/accounts-payable-automation-for-property-managers.md
+- AI Concierge for Property Managers: https://truelineit.com/ai-concierge-for-property-managers.md
+- AI Contract Review for Property Managers: https://truelineit.com/ai-contract-review-for-property-managers.md
+- Estimates drafted in minutes, not evenings: https://truelineit.com/ai-estimate-drafts.md
+- AI Exposure Score for Professional Firms: https://truelineit.com/ai-exposure-score.md
+- AI Governance for Professional Firms: https://truelineit.com/ai-governance.md
+- AI Receptionist for Salons and Clinics: https://truelineit.com/ai-receptionist-for-salons.md
+- An AI receptionist that answers every call and books the job: https://truelineit.com/ai-receptionist.md
+- AI Support Agent for Professional Firms: https://truelineit.com/ai-support-agent.md
+- Appointment Reminders for Property Managers: https://truelineit.com/appointment-reminders-for-property-managers.md
+- Appointment Reminders for Salons: https://truelineit.com/appointment-reminders-for-salons.md
+- Online Booking & Appointment Reminders for Salons: https://truelineit.com/appointment-reminders.md
+- Blog: https://truelineit.com/blog.md
+- AI Automation ROI: Shadow AI and Admin Costs: https://truelineit.com/blog/ai-automation-roi-guide.md
+- AI Policy Template for Professional Firms: https://truelineit.com/blog/ai-policy-template.md
+- AI Receptionist for Salons: What It Does: https://truelineit.com/blog/ai-receptionist-for-salons.md
+- Appointment Reminder Text Message Templates: https://truelineit.com/blog/appointment-reminder-text-message-templates.md
+- Before You Connect an Automation Tool to Client Files: https://truelineit.com/blog/before-you-connect-an-automation-tool-to-client-files.md
+- Google Review Rules: A Plain-English Checklist: https://truelineit.com/blog/google-review-rules.md
+- How to Ask for a Google Review: Scripts That Work: https://truelineit.com/blog/how-to-ask-for-a-google-review.md
+- How to Follow Up on a Quote: Scripts and Timing: https://truelineit.com/blog/how-to-follow-up-on-a-quote.md
+- How to Get More Google Reviews: A Simple Checklist: https://truelineit.com/blog/how-to-get-more-google-reviews.md
+- How to Optimize Google Business Profile: A Checklist: https://truelineit.com/blog/how-to-optimize-google-business-profile.md
+- How to Reduce No-Shows: Reminder Texts and Timing: https://truelineit.com/blog/how-to-reduce-no-shows.md
+- How to Reply to Google Reviews (With Examples): https://truelineit.com/blog/how-to-reply-to-google-reviews.md
+- How to Send an Overdue Invoice Reminder: https://truelineit.com/blog/how-to-send-an-overdue-invoice-reminder.md
+- PIPEDA and Staff AI Use: A Compliance Checklist: https://truelineit.com/blog/is-your-business-pipeda-compliant.md
+- Marketing for Contractors: A Practical Guide: https://truelineit.com/blog/marketing-for-contractors.md
+- Missed Call Cost by Trade (Canada and US): https://truelineit.com/blog/missed-call-cost-by-trade.md
+- Staff Using ChatGPT With Client Files: A Policy Checklist: https://truelineit.com/blog/staff-use-chatgpt-with-client-files.md
+- AI Note-Takers on Client Calls: A Firm Checklist: https://truelineit.com/blog/voice-ai-law-accounting-confidentiality.md
+- Website for Contractors: What to Look For: https://truelineit.com/blog/website-for-contractors.md
+- What Is a Lead Follow-Up System? A Guide for Trades: https://truelineit.com/blog/what-is-a-lead-follow-up-system.md
+- Accounts Payable Automation: Property Managers: https://truelineit.com/blog/what-is-accounts-payable-automation.md
+- What Is AI Contract Review? A Property Manager Guide: https://truelineit.com/blog/what-is-ai-contract-review.md
+- After Hours Answering Service: A Guide for Trades: https://truelineit.com/blog/what-is-an-after-hours-answering-service.md
+- What Is an AI Quote Generator for Trades?: https://truelineit.com/blog/what-is-an-ai-quote-generator.md
+- What Is an AI Receptionist? A Guide for Trades: https://truelineit.com/blog/what-is-an-ai-receptionist.md
+- Missed Call Text Back: What It Is and How It Works: https://truelineit.com/blog/what-is-missed-call-text-back.md
+- What Is Speed to Lead? A Guide for Home Services: https://truelineit.com/blog/what-is-speed-to-lead.md
+- What Sovereign AI Means for Your Firm's Client Data: https://truelineit.com/blog/what-sovereign-ai-actually-means.md
+- Cold Email Outreach Not Available Right Now: https://truelineit.com/cold-outreach.md
+- Done-for-You Contractor Websites: https://truelineit.com/contractor-websites.md
+- A CRM set up for your business, not a system you have to learn: https://truelineit.com/crm-setup.md
+- Custom Business Dashboards: https://truelineit.com/custom-dashboards.md
+- Document Automation for Professional Offices: https://truelineit.com/document-automation.md
+- For Salons & Clinics: https://truelineit.com/for-appointment-businesses.md
+- For Trades & Contractors: https://truelineit.com/for-home-services.md
+- AI help for law firms, accountants and advisors — without the risk: https://truelineit.com/for-law-firms-accountants-and-advisors.md
+- For Property Managers: https://truelineit.com/for-property-managers.md
+- Fractional AI Officer: https://truelineit.com/fractional-ai-officer.md
+- Free Tools: https://truelineit.com/free-tools.md
+- AI Use Policy Generator: https://truelineit.com/free-tools/ai-use-policy.md
+- Check your appointment reminder before sending: https://truelineit.com/free-tools/appointment-reminder-checker.md
+- Salon Cancellation Policy Maker: https://truelineit.com/free-tools/cancellation-policy.md
+- Job Estimate Template: Free PDF Estimate Maker: https://truelineit.com/free-tools/estimate-checklist.md
+- Google Review Card Maker: https://truelineit.com/free-tools/google-review-card.md
+- Photo Release Form Builder: https://truelineit.com/free-tools/intake-consent-forms.md
+- Invoice Template with Tax: Free PDF Download: https://truelineit.com/free-tools/invoice-template.md
+- Lead-Path Map for Trades and Salons: https://truelineit.com/free-tools/lead-path-map.md
+- Markup vs margin: what to charge per hour: https://truelineit.com/free-tools/markup-vs-margin.md
+- Proposal Template: Free PDF Proposal Maker: https://truelineit.com/free-tools/proposal-template.md
+- Write your quote follow-up messages in minutes: https://truelineit.com/free-tools/quote-follow-up-messages.md
+- Receipt Generator: Free PDF Receipt with Tax: https://truelineit.com/free-tools/receipt-generator.md
+- 10DLC Texting Rules Kit: https://truelineit.com/free-tools/texting-rules.md
+- Voicemail Greeting Script Builder: https://truelineit.com/free-tools/voicemail-greeting.md
+- Work Order Template: Free PDF Work Order Maker: https://truelineit.com/free-tools/work-order-template.md
+- Google Business Profile for Professionals: https://truelineit.com/google-business-profile-for-professionals.md
+- Google Business Profile for Property Managers: https://truelineit.com/google-business-profile-for-property-managers.md
+- Google Business Profile for Salons and Clinics: https://truelineit.com/google-business-profile-for-salons.md
+- Google Business Profile Optimization: Trades: https://truelineit.com/google-business-profile-optimization.md
+- Google Review Requests for Salons and Clinics: https://truelineit.com/google-review-requests-for-salons.md
+- More Google reviews, asked for at the right moment: https://truelineit.com/google-review-requests.md
+- Your inbox, sorted and answered — without you living in it: https://truelineit.com/inbox-management.md
+- Missed-Call Text-Back & AI Receptionist: https://truelineit.com/index.md
+- Job Scheduling & Dispatch: Property Managers: https://truelineit.com/job-scheduling-dispatch-for-property-managers.md
+- Job Scheduling & Dispatch for Trades: https://truelineit.com/job-scheduling-dispatch.md
+- Lead Follow-Up for Salons and Clinics: https://truelineit.com/lead-follow-up-for-salons.md
+- Lead follow-up that never lets a quote go cold: https://truelineit.com/lead-follow-up.md
+- Margin Leakage Calculator for Firms: https://truelineit.com/margin-leakage-calculator.md
+- Missed a call? Your customer gets a text back in minutes: https://truelineit.com/missed-call-text-back.md
+- Overdue Invoice Reminders for Trades: https://truelineit.com/overdue-invoice-reminders.md
+- Privacy Policy: What We Collect and Why: https://truelineit.com/privacy.md
+- Quotes that don't get answered get followed up — automatically: https://truelineit.com/quote-follow-up-win-back.md
+- Speed-to-Lead for Property Managers: https://truelineit.com/speed-to-lead-for-property-managers.md
+- Speed-to-Lead for Salons and Clinics: https://truelineit.com/speed-to-lead-for-salons.md
+- Speed-to-Lead for Trades: https://truelineit.com/speed-to-lead.md
+- Terms of Service: https://truelineit.com/terms.md
+- Get paid by text — the customer pays from the message: https://truelineit.com/text-to-pay.md
+- Website Chat for Salons and Clinics: https://truelineit.com/website-chat-for-salons.md
+- Website Chat-to-Text for Trades & Contractors: https://truelineit.com/website-chat-to-text.md

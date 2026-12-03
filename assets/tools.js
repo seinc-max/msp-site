@@ -86,8 +86,9 @@
     if (btn) { btn.setAttribute('data-label', label); btn.setAttribute('aria-live', 'polite'); }
     function done(ok) {
       if (!btn) return;
-      btn.textContent = ok ? 'Copied' : 'Select the text and press Ctrl+C';
-      setTimeout(function () { btn.textContent = label; }, 2200);
+      btn.textContent = ok ? 'Copied \u2713' : 'Select the text and press Ctrl+C';
+      if (ok) { btn.classList.add('is-done'); }
+      setTimeout(function () { btn.textContent = label; btn.classList.remove('is-done'); }, 2200);
     }
     function fallback() {
       var t = document.createElement('textarea');
@@ -100,6 +101,40 @@
     if (navigator.clipboard && window.isSecureContext) {
       navigator.clipboard.writeText(text).then(function () { done(true); }, fallback);
     } else { fallback(); }
+  };
+
+  /* Copy a table so it pastes as a table in email and Word (HTML plus plain text). Falls back to plain text. */
+  TL.parseCsv = function (csv) {
+    var rows = [], row = [], cell = '', q = false, i, ch, t = String(csv || '');
+    for (i = 0; i < t.length; i++) {
+      ch = t.charAt(i);
+      if (q) { if (ch === '"' && t.charAt(i + 1) === '"') { cell += '"'; i++; } else if (ch === '"') q = false; else cell += ch; }
+      else if (ch === '"') q = true;
+      else if (ch === ',') { row.push(cell); cell = ''; }
+      else if (ch === '\n' || ch === '\r') { if (ch === '\r' && t.charAt(i + 1) === '\n') i++; row.push(cell); rows.push(row); row = []; cell = ''; }
+      else cell += ch;
+    }
+    if (cell !== '' || row.length) { row.push(cell); rows.push(row); }
+    return rows;
+  };
+  TL.copyTable = function (csv, btn) {
+    var rows = TL.parseCsv(csv), plain = rows.map(function (r) { return r.join('\t'); }).join('\n');
+    var html = '<table border="1" cellpadding="4" style="border-collapse:collapse">' + rows.map(function (r, i) {
+      return '<tr>' + r.map(function (c) { return '<' + (i ? 'td' : 'th') + '>' + TL.esc(c) + '</' + (i ? 'td' : 'th') + '>'; }).join('') + '</tr>';
+    }).join('') + '</table>';
+    if (navigator.clipboard && window.ClipboardItem && window.isSecureContext) {
+      var label = btn.getAttribute('data-label') || btn.textContent; btn.setAttribute('data-label', label);
+      navigator.clipboard.write([new ClipboardItem({ 'text/html': new Blob([html], { type: 'text/html' }), 'text/plain': new Blob([plain], { type: 'text/plain' }) })]).then(function () {
+        btn.textContent = 'Copied ✓'; btn.classList.add('is-done');
+        setTimeout(function () { btn.textContent = label; btn.classList.remove('is-done'); }, 2200);
+      }, function () { TL.copy(plain, btn); });
+    } else { TL.copy(plain, btn); }
+  };
+  /* Share sheet on phones that have one. The text is only passed to the visitor's own share sheet. */
+  TL.canShare = !!(navigator.share);
+  TL.share = function (title, text, btn) {
+    if (!navigator.share) return TL.copy(text, btn);
+    navigator.share({ title: title, text: text }).catch(function () {});
   };
   TL.download = function (name, content, mime) {
     var blob = content instanceof Blob ? content : new Blob([content], { type: (mime || 'text/plain') + ';charset=utf-8' });
@@ -228,10 +263,42 @@
   }
 
   var mountCount = 0;
+  TL.blockHtml = function (b, i, uid, st) {
+      var leadCopy = b.text && !st.leadDone; if (leadCopy) st.leadDone = true;
+      var h = '<div class="tool-block' + (b.className ? ' ' + b.className : '') + '" data-block="' + i + '"' + (b.id ? ' id="' + uid + '-' + b.id + '"' : '') + '>';
+      h += '<h3>' + TL.esc(b.title) + '</h3>';
+      if (b.note) h += '<p class="tool-meta">' + TL.esc(b.note) + '</p>';
+      if (b.timer) h += '<p class="tool-meta tool-noprint tl-timer-row" data-timer="' + i + '"><span class="tl-est">' + b.timer.words + ' words: about ' + b.timer.seconds + ' seconds read aloud.</span> <span class="tl-flag ' + (b.timer.seconds > b.timer.target ? 'is-long' : 'is-ok') + '">' + (b.timer.seconds > b.timer.target ? 'Over ' + b.timer.target + ' seconds. Trim it.' : 'Under ' + b.timer.target + ' seconds.') + '</span></p>';
+      h += b.html ? '<div class="tool-block-body">' + b.html + '</div>' : '<div class="tool-msg tool-block-body">' + TL.esc(b.text || '') + '</div>';
+      h += '<div class="tool-actions tool-noprint">';
+      if (b.text) h += '<button type="button" class="tool-btn' + (leadCopy ? '' : ' tool-btn-ghost') + '" data-act="copy" data-i="' + i + '">Copy</button><button type="button" class="tool-btn tool-btn-ghost" data-act="txt" data-i="' + i + '">Download text</button>';
+      if (b.text && TL.canShare) h += '<button type="button" class="tool-btn tool-btn-ghost" data-act="share" data-i="' + i + '">Share</button>';
+      if (b.csv) h += '<button type="button" class="tool-btn tool-btn-ghost" data-act="copytable" data-i="' + i + '">Copy for email or Word</button>';
+      if (b.csv) h += '<button type="button" class="tool-btn tool-btn-ghost" data-act="csv" data-i="' + i + '">Download CSV</button>';
+      if (b.ics) h += '<button type="button" class="tool-btn tool-btn-ghost" data-act="ics" data-i="' + i + '">Download calendar file</button>';
+      if (b.htmlFile) h += '<button type="button" class="tool-btn tool-btn-ghost" data-act="htmlfile" data-i="' + i + '">Download as web page</button>';
+      if (b.qr) h += '<button type="button" class="tool-btn tool-btn-ghost" data-act="qrsvg" data-i="' + i + '">Download QR (SVG)</button><button type="button" class="tool-btn tool-btn-ghost" data-act="qrpng" data-i="' + i + '">Download QR (PNG)</button>';
+      if (b.timer) h += '<button type="button" class="tool-btn tool-btn-ghost" data-act="timer" data-i="' + i + '">Start read-aloud timer</button>';
+      if (b.print !== false) h += '<button type="button" class="tool-btn tool-btn-ghost" data-act="print" data-i="' + i + '">Print or save as PDF</button>';
+      return h + '</div></div>';
+    };
+
+  /* Result markup, shared by the browser (TL.mount) and the build (static example). */
+  TL.resultHtml = function (res, uid, st) {
+    var blocks = res.blocks || [];
+      var h = '';
+      if (res.summary) h += '<div class="tool-summary">' + res.summary + '</div>';
+      if (res.warnings && res.warnings.length) h += '<ul class="tool-warn">' + res.warnings.map(function (w) { return '<li>' + TL.esc(w) + '</li>'; }).join('') + '</ul>';
+      h += blocks.map(function (b, i) { return TL.blockHtml(b, i, uid, st); }).join('');
+      if (!blocks.length && !res.summary) h += '<div class="tool-empty"><p>Nothing to show yet. <a href="#" data-focus="first">Start with the first empty box</a> and your result will appear here.</p></div>';
+      if (blocks.length) h += '<div class="tool-actions tool-noprint tool-all"><button type="button" class="tool-btn tool-btn-ghost" data-act="copyall">Copy everything</button><button type="button" class="tool-btn tool-btn-text" data-act="txtall">Download everything (.txt)</button><button type="button" class="tool-btn tool-btn-text" data-act="printall">Print or save as PDF</button></div>';
+    return h;
+  };
+
   TL.mount = function (cfg) {
     var formEl = document.querySelector(cfg.form), outEl = document.querySelector(cfg.out);
     if (!formEl || !outEl) return null;
-    var uid = 'tl' + (++mountCount), blocks = [], timerId = null, edited = false, leadDone = false;
+    var uid = 'tl' + (++mountCount), blocks = [], timerId = null, edited = false, st = { leadDone: false };
 
     /* Input card header: step badge + heading on the left, Reset on the right, the example pill on its own line below.
        If the page has no panel heading, Reset and the pill stay under the fields as before. */
@@ -279,23 +346,7 @@
       return v;
     }
 
-    function blockHtml(b, i) {
-      var leadCopy = b.text && !leadDone; if (leadCopy) leadDone = true;
-      var h = '<div class="tool-block' + (b.className ? ' ' + b.className : '') + '" data-block="' + i + '"' + (b.id ? ' id="' + uid + '-' + b.id + '"' : '') + '>';
-      h += '<h3>' + TL.esc(b.title) + '</h3>';
-      if (b.note) h += '<p class="tool-meta">' + TL.esc(b.note) + '</p>';
-      if (b.timer) h += '<p class="tool-meta tool-noprint tl-timer-row" data-timer="' + i + '"><span class="tl-est">' + b.timer.words + ' words: about ' + b.timer.seconds + ' seconds read aloud.</span> <span class="tl-flag ' + (b.timer.seconds > b.timer.target ? 'is-long' : 'is-ok') + '">' + (b.timer.seconds > b.timer.target ? 'Over ' + b.timer.target + ' seconds. Trim it.' : 'Under ' + b.timer.target + ' seconds.') + '</span></p>';
-      h += b.html ? '<div class="tool-block-body">' + b.html + '</div>' : '<div class="tool-msg tool-block-body">' + TL.esc(b.text || '') + '</div>';
-      h += '<div class="tool-actions tool-noprint">';
-      if (b.text) h += '<button type="button" class="tool-btn' + (leadCopy ? '' : ' tool-btn-ghost') + '" data-act="copy" data-i="' + i + '">Copy</button><button type="button" class="tool-btn tool-btn-ghost" data-act="txt" data-i="' + i + '">Download text</button>';
-      if (b.csv) h += '<button type="button" class="tool-btn tool-btn-ghost" data-act="csv" data-i="' + i + '">Download CSV</button>';
-      if (b.ics) h += '<button type="button" class="tool-btn tool-btn-ghost" data-act="ics" data-i="' + i + '">Download calendar file</button>';
-      if (b.htmlFile) h += '<button type="button" class="tool-btn tool-btn-ghost" data-act="htmlfile" data-i="' + i + '">Download as web page</button>';
-      if (b.qr) h += '<button type="button" class="tool-btn tool-btn-ghost" data-act="qrsvg" data-i="' + i + '">Download QR (SVG)</button><button type="button" class="tool-btn tool-btn-ghost" data-act="qrpng" data-i="' + i + '">Download QR (PNG)</button>';
-      if (b.timer) h += '<button type="button" class="tool-btn tool-btn-ghost" data-act="timer" data-i="' + i + '">Start read-aloud timer</button>';
-      if (b.print !== false) h += '<button type="button" class="tool-btn tool-btn-ghost" data-act="print" data-i="' + i + '">Print</button>';
-      return h + '</div></div>';
-    }
+    function blockHtml(b, i) { return TL.blockHtml(b, i, uid, st); }
 
     function allText() {
       return blocks.filter(function (b) { return b.text; }).map(function (b) { return b.title.toUpperCase() + '\n' + b.text; }).join('\n\n----------\n\n') + '\n';
@@ -303,20 +354,25 @@
 
     function render() {
       stopTimer();
-      var v = read(), res = cfg.build(v, { fill: TL.fill, TL: TL }) || {}; leadDone = false;
+      var v = read(), res = cfg.build(v, { fill: TL.fill, TL: TL }) || {}; st.leadDone = false;
       blocks = res.blocks || [];
-      var h = '';
-      if (res.summary) h += '<div class="tool-summary">' + res.summary + '</div>';
-      if (res.warnings && res.warnings.length) h += '<ul class="tool-warn">' + res.warnings.map(function (w) { return '<li>' + TL.esc(w) + '</li>'; }).join('') + '</ul>';
-      h += blocks.map(blockHtml).join('');
-      h += '<div class="tool-actions tool-noprint tool-all"><button type="button" class="tool-btn tool-btn-ghost" data-act="copyall">Copy everything</button><button type="button" class="tool-btn tool-btn-text" data-act="txtall">Download everything (.txt)</button><button type="button" class="tool-btn tool-btn-text" data-act="printall">Print everything</button></div>';
+      var h = TL.resultHtml(res, uid, st);
+      var ae = document.activeElement, keep = ae && outEl.contains(ae) && ae.getAttribute ? [ae.getAttribute('data-act'), ae.getAttribute('data-i')] : null;
       outEl.innerHTML = h;
+      if (keep && keep[0]) { var again = outEl.querySelector('[data-act="' + keep[0] + '"]' + (keep[1] != null ? '[data-i="' + keep[1] + '"]' : '')); if (again) again.focus(); }
       var ex = root.querySelector('[data-example]'); if (ex) ex.hidden = edited;
     }
 
     function stopTimer() { if (timerId) { clearInterval(timerId); timerId = null; } }
 
     outEl.addEventListener('click', function (e) {
+      var fl = e.target.closest ? e.target.closest('[data-focus]') : null;
+      if (fl) {
+        e.preventDefault();
+        var cand = [].slice.call(formEl.querySelectorAll('input[type="text"],textarea,select')).filter(function (x) { return !x.closest('[hidden]'); });
+        var target = cand.filter(function (x) { return !x.value; })[0] || cand[0]; if (target) target.focus();
+        return;
+      }
       var btn = e.target.closest ? e.target.closest('[data-act]') : null; if (!btn) return;
       var act = btn.getAttribute('data-act'), i = parseInt(btn.getAttribute('data-i'), 10), b = blocks[i], base = cfg.filename || 'trueline-tool';
       if (act === 'copyall') return TL.copy(allText(), btn);
@@ -326,6 +382,8 @@
       var el = outEl.querySelector('[data-block="' + i + '"]');
       if (act === 'copy') TL.copy(b.text, btn);
       else if (act === 'txt') TL.download((b.file || base + '-' + b.id) + '.txt', b.title + '\n\n' + b.text + '\n', 'text/plain');
+      else if (act === 'share') TL.share(b.title, b.text, btn);
+      else if (act === 'copytable') TL.copyTable(b.csv, btn);
       else if (act === 'csv') TL.download((b.file || base + '-' + b.id) + '.csv', b.csv, 'text/csv');
       else if (act === 'ics') TL.download((b.file || base + '-' + b.id) + '.ics', b.ics, 'text/calendar');
       else if (act === 'htmlfile') TL.download((b.file || base + '-' + b.id) + '.html', b.htmlFile, 'text/html');
@@ -344,6 +402,68 @@
       }
     });
 
+
+    /* ---------- examples, remember on this device (opt-in), copy link to answers (opt-in) ----------
+       Saved answers stay in this browser (localStorage) and are never sent anywhere. */
+    function getState() {
+      var st = {};
+      cfg.fields.forEach(function (f) {
+        var wrap = formEl.querySelector('[data-field="' + f.id + '"]'), id = uid + '-' + f.id;
+        if (f.type === 'radio') { var r = wrap.querySelector('input:checked'); st[f.id] = r ? r.value : ''; }
+        else if (f.type === 'checks') st[f.id] = [].slice.call(wrap.querySelectorAll('input:checked')).map(function (x) { return x.value; });
+        else if (f.type === 'check') st[f.id] = document.getElementById(id).checked;
+        else st[f.id] = document.getElementById(id).value;
+      });
+      return st;
+    }
+    function setState(st) {
+      cfg.fields.forEach(function (f) {
+        if (!(f.id in st)) return;
+        var wrap = formEl.querySelector('[data-field="' + f.id + '"]'), id = uid + '-' + f.id, v = st[f.id];
+        if (f.type === 'radio') [].forEach.call(wrap.querySelectorAll('input'), function (x) { x.checked = x.value === v; });
+        else if (f.type === 'checks') [].forEach.call(wrap.querySelectorAll('input'), function (x) { x.checked = (v || []).indexOf(x.value) >= 0; });
+        else if (f.type === 'check') document.getElementById(id).checked = !!v;
+        else document.getElementById(id).value = v == null ? '' : v;
+      });
+    }
+    var key = 'tl:' + location.pathname, hasLS = false;
+    try { localStorage.setItem('tl:t', '1'); localStorage.removeItem('tl:t'); hasLS = true; } catch (e) { hasLS = false; }
+    var wantRemember = cfg.remember !== false && hasLS, wantLink = cfg.shareLink === true, examples = cfg.examples || [];
+    var remBox = null;
+    if (wantRemember || wantLink || examples.length) {
+      var ex = document.createElement('div'); ex.className = 'tool-extras tool-noprint';
+      var xh = '';
+      examples.forEach(function (e, i) { xh += '<button type="button" class="tool-btn tool-btn-ghost" data-extra="example" data-i="' + i + '">Try an example: ' + TL.esc(e.label) + '</button>'; });
+      if (wantLink) xh += '<button type="button" class="tool-btn tool-btn-ghost" data-extra="link">Copy link to these answers</button>';
+      if (wantRemember) xh += '<label class="tool-remember"><input type="checkbox" data-extra="remember"> <span>Remember my answers on this device</span></label>';
+      if (wantRemember || wantLink) xh += '<p class="tool-extras-note">' + (wantRemember ? 'Saved only in this browser. Nothing is sent to us. ' : '') + (wantLink ? 'A shared link contains what you typed.' : '') + '</p>';
+      ex.innerHTML = xh;
+      formEl.parentNode.insertBefore(ex, formEl.nextSibling);
+      remBox = ex.querySelector('[data-extra="remember"]');
+      ex.addEventListener('click', function (e) {
+        var b = e.target.closest ? e.target.closest('button[data-extra]') : null; if (!b) return;
+        if (b.getAttribute('data-extra') === 'example') { setState(examples[parseInt(b.getAttribute('data-i'), 10)].values || {}); edited = true; render(); persist(); }
+        else if (b.getAttribute('data-extra') === 'link') {
+          var enc = ''; try { enc = encodeURIComponent(JSON.stringify(getState())); } catch (er) { enc = ''; }
+          var url = location.origin + location.pathname + '#a=' + enc;
+          if (enc.length > 1500) { b.textContent = 'Too many answers to fit in a link'; setTimeout(function () { b.textContent = 'Copy link to these answers'; }, 2500); }
+          else TL.copy(url, b);
+        }
+      });
+      if (remBox) remBox.addEventListener('change', function () {
+        if (remBox.checked) persist(); else { try { localStorage.removeItem(key); } catch (er) {} }
+      });
+    }
+    function persist() {
+      if (!remBox || !remBox.checked) return;
+      try { localStorage.setItem(key, JSON.stringify({ v: getState() })); } catch (er) {}
+    }
+    if (wantLink && /^#a=/.test(location.hash)) {
+      try { var hs = JSON.parse(decodeURIComponent(location.hash.slice(3))); if (hs && typeof hs === 'object') { setState(hs); edited = true; } } catch (er) {}
+    } else if (remBox) {
+      try { var sv = JSON.parse(localStorage.getItem(key) || 'null'); if (sv && sv.v) { setState(sv.v); remBox.checked = true; edited = true; } } catch (er) {}
+    }
+
     function onChange(e) {
       // Typing already re-rendered on each keystroke. A text box's later change event (fired when it loses focus)
       // must not re-render, or it would replace the button the user is clicking and the click would be lost.
@@ -351,6 +471,7 @@
       if (e && e.type === 'change' && isText) return;
       edited = true;
       render();
+      persist();
     }
     formEl.addEventListener('focusout', function (e) {
       var t = e.target; if (t && t.tagName === 'INPUT' && t.type === 'text') { t.setAttribute('data-touched', '1'); var rv = t.value.trim(); if (t.getAttribute('inputmode') === 'decimal' && rv && !/[0-9]/.test(rv)) render(); }
@@ -366,7 +487,7 @@
         else if (f.type === 'check') document.getElementById(id).checked = !!f.value;
         else document.getElementById(id).value = f.value == null ? '' : f.value;
       });
-      edited = false; render();
+      edited = false; render(); persist();
     });
     render();
     return { render: render };

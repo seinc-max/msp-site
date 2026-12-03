@@ -5,7 +5,7 @@
 <script>window.__tlProd=/^(www\.)?truelineit\.com$/.test(location.hostname);</script>
 <!-- Cookie choice (Google Consent Mode v2): default set before Google Tag Manager loads. Banner: /assets/consent.js -->
 <script>(function(){var c=null;try{c=localStorage.getItem('tl_consent')}catch(e){}window.__tlConsent=c;window.dataLayer=window.dataLayer||[];if(typeof window.gtag!=='function')window.gtag=function(){window.dataLayer.push(arguments)};var v=c==='denied'?'denied':'granted';window.gtag('consent','default',{analytics_storage:v,ad_storage:v,ad_user_data:v,ad_personalization:v});if(c==='denied')(window._hsq=window._hsq||[]).push(['doNotTrack']);})();</script>
-<script src="/assets/consent.js?v=20261127c" defer></script>
+<script src="/assets/consent.js?v=20261202a" defer></script>
 <script>if(window.__tlProd)(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
 new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
 j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
@@ -15,11 +15,12 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <!-- SEO: Title -->
-<title>Appointment Reminder Text Checker | Trueline IT</title>
+<title>Check your appointment reminder before sending | Trueline IT</title>
 
 <!-- SEO: Canonical -->
 <link rel="canonical" href="https://truelineit.com/free-tools/appointment-reminder-checker" />
 
+<link rel="alternate" type="text/markdown" href="/free-tools/appointment-reminder-checker.md">
 <!-- SEO: Meta -->
 <meta name="description" content="Appointment reminder text checker. Get a reminder schedule and copy-paste texts with character counts, then check your own. Your text stays in your browser." />
 <meta name="robots" content="index, follow" />
@@ -27,18 +28,20 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <!-- SEO: Open Graph -->
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://truelineit.com/free-tools/appointment-reminder-checker" />
-<meta property="og:title" content="Appointment Reminder Text Checker | Trueline IT" />
+<meta property="og:title" content="Check your appointment reminder before sending | Trueline IT" />
 <meta property="og:description" content="Appointment reminder text checker. Get a reminder schedule and copy-paste texts with character counts, then check your own. Your text stays in your browser." />
-<meta property="og:image" content="https://truelineit.com/og-image-trades.jpg" />
-<meta property="og:image:width" content="2400" />
-<meta property="og:image:height" content="1260" />
+<meta property="og:image" content="https://truelineit.com/assets/og/free-tools-appointment-reminder-checker.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Trueline IT card: Appointment reminder text checker" />
 <meta property="og:site_name" content="Trueline IT" />
 
 <!-- SEO: Twitter Card -->
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Appointment Reminder Text Checker | Trueline IT" />
+<meta name="twitter:title" content="Check your appointment reminder before sending | Trueline IT" />
 <meta name="twitter:description" content="Appointment reminder text checker. Get a reminder schedule and copy-paste texts with character counts, then check your own. Your text stays in your browser." />
-<meta name="twitter:image" content="https://truelineit.com/og-image-trades.jpg" />
+<meta name="twitter:image" content="https://truelineit.com/assets/og/free-tools-appointment-reminder-checker.jpg" />
+<meta name="twitter:image:alt" content="Trueline IT card: Appointment reminder text checker" />
 
 <script type="application/ld+json">{
  "@context": "https://schema.org",
@@ -149,6 +152,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
  },
  "publisher": {
   "@type": "Organization",
+  "@id": "https://truelineit.com/#organization",
   "name": "Trueline IT",
   "url": "https://truelineit.com/"
  }
@@ -202,7 +206,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <div class="tool-area is-multi is-stack">
 <section class="tool-panel" id="plan-tool" aria-label="Reminder plan">
 <h2>1. Build your reminder plan</h2>
-<div class="tool-field"><label for="plan-biz">Business name</label><input type="text" id="plan-biz" maxlength="60" autocomplete="off" placeholder="For example: Rosewood Hair Studio"></div>
+<div class="tool-field"><label for="plan-biz">Business name</label><input type="text" id="plan-biz" maxlength="60" autocomplete="off" placeholder="For example: Rosewood Hair Salon"></div>
 <div class="tool-field"><label for="plan-phone">Phone number clients can call (optional)</label><input type="text" id="plan-phone" maxlength="30" autocomplete="off" inputmode="tel" placeholder="Your business number"></div>
 <div class="tool-field"><label for="plan-lead">How far ahead are appointments usually booked?</label><select id="plan-lead"><option value="same">Same day or next day</option><option value="week" selected>2 to 7 days ahead</option><option value="long">More than a week ahead</option></select></div>
 <div class="tool-field"><span class="tool-label" id="plan-reply-l">Can clients reply to your texts?</span>
@@ -230,6 +234,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <section class="tool-result" id="check-result" aria-labelledby="reminder-h" aria-live="polite">
 <h2 id="reminder-h">Your result</h2>
 <div id="reminder-result-body"></div>
+<div class="tool-actions tool-noprint"><button type="button" class="tool-btn" id="check-copy">Copy result</button><button type="button" class="tool-btn tool-btn-ghost" id="check-download">Download as text</button><button type="button" class="tool-btn tool-btn-ghost" id="check-print">Print or save as PDF</button></div>
 </section>
 </div>
 <div class="tool-after">
@@ -250,9 +255,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <section class="tool-section">
 <h2>Worked example</h2>
 <div class="tool-example-box">
-<p><strong>Made-up business.</strong> Rosewood Hair Studio books most visits 2 to 7 days ahead and clients call to change. The plan suggests a confirmation at booking and a reminder 24 to 48 hours before. The reminder text reads:</p>
-<p>&ldquo;Hi [First name], a reminder from Rosewood Hair Studio: your appointment is [Day] at [Time]. Need to change it? Call [phone number]. Reply STOP to opt out.&rdquo;</p>
-<p>That is 154 characters with the placeholders, so it fits in one text with 6 characters to spare. A real first name and date wording will use some of that room. If a curly apostrophe or an emoji slips in, the checker shows that the message has switched to Unicode, where one text holds 70 characters, and names the character that did it.</p>
+<p><strong>Made-up business.</strong> Rosewood Hair Salon books most visits 2 to 7 days ahead and clients call to change. The plan suggests a confirmation at booking and a reminder 24 to 48 hours before. The reminder text reads:</p>
+<p>&ldquo;Hi [First name], a reminder from Rosewood Hair Salon: your appointment is [Day] at [Time]. Need to change it? Call [phone number]. Reply STOP to opt out.&rdquo;</p>
+<p>The checker counts the placeholder version as 161 characters and 2 texts, because each square bracket counts as two characters. With real details (Hi Sarah, Tuesday at 2:30 pm, Call 222-333-4444) it is 147 characters and 1 text. If a curly apostrophe or an emoji slips in, the checker shows that the message has switched to Unicode, where one text holds 70 characters, and names the character that did it.</p>
 </div>
 </section>
 <section class="tool-section">
@@ -372,7 +377,11 @@ var TL = {
     html += '<h3>Covered</h3>' + (covered.length ? '<ul>' + covered.map(function (t) { return '<li>' + TL.esc(t) + '</li>'; }).join('') + '</ul>' : '<p>Nothing ticked yet.</p>');
     html += '<h3>Not mentioned yet</h3>' + (notYet.length ? '<ul>' + notYet.map(function (t) { return '<li>' + TL.esc(t) + '</li>'; }).join('') + '</ul>' : '<p>Everything on the list is covered.</p>');
     out.innerHTML = html;
+    checkText = 'APPOINTMENT REMINDER CHECK\n\n' + (a.count ? 'Your reminder:\n' + ta.value.trim() + '\n\n' + a.count + (a.count === 1 ? ' character' : ' characters') + ', ' + a.parts + (a.parts === 1 ? ' text' : ' texts') + ' (' + (a.unicode ? 'Unicode' : 'GSM-7') + ')\n\n' : 'No reminder text entered.\n\n') +
+      'COVERED\n' + (covered.length ? covered.map(function (t) { return '- ' + t; }).join('\n') : '- Nothing ticked yet') + '\n\nNOT MENTIONED YET\n' + (notYet.length ? notYet.map(function (t) { return '- ' + t; }).join('\n') : '- Everything on the list is covered') + '\n';
+    ['check-copy', 'check-download', 'check-print'].forEach(function (id) { var b = document.getElementById(id); if (b) b.disabled = !a.count; });
   }
+  var checkText = '';
 
   // Part 1: the plan and templates
   var SCHEDULE = {
@@ -411,7 +420,7 @@ var TL = {
   function renderPlan() {
     var T = templates();
     var lead = document.getElementById('plan-lead').value;
-    var steps = SCHEDULE[lead].concat([['After a missed appointment, the same day', 'noshow']]);
+    var steps = SCHEDULE[lead].concat([ ['After a missed appointment, the same day', 'noshow']]);
     var html = '<h3>Send these</h3><div class="tool-table-wrap"><table class="tool-table"><thead><tr><th>When</th><th>Text</th></tr></thead><tbody>';
     steps.forEach(function (s) { html += '<tr><td>' + TL.esc(s[0]) + '</td><td>' + TL.esc(T[s[1]].title) + '</td></tr>'; });
     html += '</tbody></table></div><h3>Copy-paste texts</h3>';
@@ -452,6 +461,9 @@ var TL = {
     tool.querySelectorAll('input[type="checkbox"]').forEach(function (c) { c.checked = false; });
     renderCheck();
   });
+  document.getElementById('check-copy').addEventListener('click', function (e) { if (checkText) TL.copy(checkText, e.currentTarget); });
+  document.getElementById('check-download').addEventListener('click', function () { if (checkText) TL.download('reminder-check.txt', checkText, 'text/plain'); });
+  document.getElementById('check-print').addEventListener('click', function () { document.body.classList.add('tl-print-check'); window.addEventListener('afterprint', function done() { document.body.classList.remove('tl-print-check'); window.removeEventListener('afterprint', done); }); window.print(); });
   renderPlan();
   renderCheck();
 })();

@@ -1,0 +1,76 @@
+OPT-IN WORDING, CANADA (CASL): FORM CHECKBOX
+[ ] I agree to receive text messages from [your business name] ([mailing address], [phone or email]) about appointment reminders and replies to missed calls. I can withdraw my consent at any time by replying STOP to any message or by contacting [phone or email].
+
+----------
+
+OPT-IN WORDING, US (TCPA): FORM CHECKBOX
+[ ] I agree to receive text messages from [your business name] about appointment reminders and replies to missed calls at the number I gave. Message frequency varies. Message and data rates may apply. Reply STOP to opt out or HELP for help.
+
+----------
+
+FRONT-DESK WORDING
+Script: "May we text you about appointment reminders and replies to missed calls? You can reply STOP at any time to stop the texts."
+
+Sign: "Texts from [your business name] about appointment reminders and replies to missed calls are sent only to people who say yes. Reply STOP to stop. Ask us if you have questions."
+
+Record: date ____  number ____  asked by ____  what they were told ____
+
+----------
+
+WELCOME, STOP AND HELP REPLIES
+WELCOME (first text after opt-in)
+[your business name]: You are signed up for texts about appointment reminders and replies to missed calls. Message frequency varies. Message and data rates may apply. Reply STOP to opt out, HELP for help.
+
+STOP reply
+[your business name]: You are unsubscribed and will get no more texts from us. Reply START to join again.
+
+HELP reply
+[your business name]: For help, contact [phone or email]. Reply STOP to opt out.
+
+----------
+
+10DLC REGISTRATION CHECKLIST (US)
+1. Gather your business details exactly as they appear on your registration documents.
+2. Pick the use case that matches your texts: Appointment reminders and customer care; Customer care. Names vary by provider.
+3. Paste the campaign description below into your provider's form.
+4. Add the sample messages below. Providers often ask for two or more.
+5. Describe how people opt in: The customer checks an unticked box on our web form that names the business, says what texts they will get, and explains how to stop.
+6. Confirm STOP and HELP replies are on, using the replies in this kit.
+7. Put your Privacy Policy and Terms on your website and mention texting in them. Providers often look for these.
+8. Give your expected message volume honestly.
+9. Ask your provider about link shorteners and message content they do not allow.
+10. Wait for approval before you send, and keep the approval with your records.
+
+SAMPLE CAMPAIGN DESCRIPTION
+[your business name] sends text messages to customers who gave us their phone number and agreed to be texted. The messages are appointment reminders and replies to missed calls. Customers agree by checking a box on our booking or contact form. Every program message can be stopped by replying STOP, and customers can reply HELP for help.
+
+SAMPLE MESSAGES
+1. [your business name]: Reminder: your appointment is [day] at [time]. To change it, contact [phone or email]. Reply STOP to opt out.
+2. [your business name]: Sorry we missed your call. How can we help? Reply here and we will get back to you. Reply STOP to opt out.
+
+OPT-IN DESCRIPTION
+The customer checks an unticked box on our web form that names the business, says what texts they will get, and explains how to stop.
+
+----------
+
+TCPA BASICS CHECKLIST (US)
+[ ] Get consent before you text, and keep a record.
+[ ] For marketing texts, expect to need prior written consent.
+[ ] Say who is texting and how to stop.
+[ ] Honour STOP right away.
+[ ] Check state rules too, since some states add their own.
+[ ] Read 47 U.S.C. § 227 and ask a lawyer about your own use.
+
+----------
+
+CASL BASICS CHECKLIST (CANADA)
+[ ] Get consent (express or implied) before you send a commercial text, and keep a record of it.
+[ ] Identify who is sending: business name and contact details. Keep the contact details valid for at least 60 days after sending.
+[ ] Include a working way to unsubscribe, such as STOP.
+[ ] Act on unsubscribe requests within 10 business days at most. Doing it right away is better.
+[ ] Read the Government of Canada guidance and ask a lawyer about your own use.
+
+----------
+
+SMS SEGMENT COUNTER
+Type a message in the box above to count its segments.

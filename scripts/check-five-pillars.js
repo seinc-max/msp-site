@@ -14,6 +14,8 @@
 //      schema; >=3 answers in 40-60 words; at most ONE short (15-39 words) privacy/storage FAQ answer; no other short answers.
 // GEO  URL in llms.txt; no province/city names in <main>; no USD/CAD/"Canadian dollars"/"US dollars" words in <main>.
 // AIO  WebApplication + FAQPage + BreadcrumbList JSON-LD, all valid (hub: valid JSON-LD only).
+// AIO  (AI-crawler delivery, card kOjuZfie, blocking) Markdown twin on disk + <link rel="alternate" type="text/markdown"> +
+//      twin URL in llms.txt; every tool page (not the hub) shows a real example result in its raw HTML (data-static-example).
 // SXO  no <form> in <main>; no "Book My AI Consultation" or meeting/Calendly/HubSpot-meetings URL in <main>;
 //      "How to use the result" and "Worked example" headings; every <img> in <main> has non-empty alt.
 'use strict';
@@ -31,7 +33,7 @@ const KEYWORDS = {
   'free-tools.html': 'free tools',
   'ai-exposure-score.html': 'ai exposure score',
   'margin-leakage-calculator.html': 'margin leakage calculator',
-  'free-tools/estimate-checklist.html': 'estimate checklist',
+  'free-tools/estimate-checklist.html': 'job estimate',
   'free-tools/lead-path-map.html': 'lead path map',
   'free-tools/appointment-reminder-checker.html': 'appointment reminder',
   'free-tools/google-review-card.html': 'google review card',
@@ -42,6 +44,10 @@ const KEYWORDS = {
   'free-tools/ai-use-policy.html': 'ai use policy',
   'free-tools/quote-follow-up-messages.html': 'quote follow up',
   'free-tools/texting-rules.html': 'texting rules',
+  'free-tools/invoice-template.html': 'invoice template',
+  'free-tools/work-order-template.html': 'work order template',
+  'free-tools/receipt-generator.html': 'receipt generator',
+  'free-tools/proposal-template.html': 'proposal template',
 };
 const HUB = 'free-tools.html';
 const PILLARS = ['SEO', 'AEO', 'GEO', 'AIO', 'SXO'];
@@ -155,6 +161,13 @@ function checkPage(rel, ctx) {
   if (place) fail('GEO', `place name in main copy: ${place[0]}`);
   const cur = mainText.match(CURRENCY);
   if (cur) fail('GEO', `currency word in main copy: ${cur[0]}`);
+
+  // AIO: AI-crawler delivery (card kOjuZfie)
+  const twinRel = rel.replace(/\.html$/, '.md');
+  if (!fs.existsSync(path.join(ROOT, twinRel))) fail('AIO', `Markdown twin missing: ${twinRel} (run node scripts/build-pages.js)`);
+  if (!head.includes(`<link rel="alternate" type="text/markdown" href="/${twinRel}">`)) fail('AIO', `no <link rel="alternate" type="text/markdown" href="/${twinRel}"> in <head>`);
+  if (!ctx.llms.includes(`${ORIGIN}/${twinRel}`)) fail('AIO', `twin ${ORIGIN}/${twinRel} missing from llms.txt`);
+  if (!isHub && !/data-static-example/.test(html)) fail('AIO', 'no static example result in the raw HTML (data-static-example). TL.mount tools get one at build; other tools need scripts/build-static-examples.py');
 
   // SXO
   if (/<form[\s>]/i.test(main)) fail('SXO', '<form> inside <main>');

@@ -89,6 +89,17 @@ if (process.env.CF_PAGES_BRANCH === "main" && treeHasFile(path.join(ROOT, "demo"
   fail("demo/ is staging-only and cannot be published from main");
 }
 
+// 0. AI-crawler files built by scripts/build-pages.js (card kOjuZfie): a Markdown twin for every
+// indexable page, and the plain-text/CSV example of each free tool. Allowed by rule, not by hand.
+{
+  const twins = require("./lib/twins");
+  for (const rel of twins.indexablePages()) {
+    const tw = twins.twinPath(rel);
+    if (!tw.includes("/")) ALLOW.add(tw);
+  }
+  for (const n of fs.readdirSync(ROOT)) if (/-example\.(txt|csv)$/.test(n)) ALLOW.add(n);
+}
+
 // 1. Check every top-level entry before copying anything.
 const top = fs.readdirSync(ROOT).sort();
 const unknown = top.filter((n) => !ALLOW.has(n) && !KNOWN_EXCLUDED.has(n));

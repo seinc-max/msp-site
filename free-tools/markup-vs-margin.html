@@ -5,7 +5,7 @@
 <script>window.__tlProd=/^(www\.)?truelineit\.com$/.test(location.hostname);</script>
 <!-- Cookie choice (Google Consent Mode v2): default set before Google Tag Manager loads. Banner: /assets/consent.js -->
 <script>(function(){var c=null;try{c=localStorage.getItem('tl_consent')}catch(e){}window.__tlConsent=c;window.dataLayer=window.dataLayer||[];if(typeof window.gtag!=='function')window.gtag=function(){window.dataLayer.push(arguments)};var v=c==='denied'?'denied':'granted';window.gtag('consent','default',{analytics_storage:v,ad_storage:v,ad_user_data:v,ad_personalization:v});if(c==='denied')(window._hsq=window._hsq||[]).push(['doNotTrack']);})();</script>
-<script src="/assets/consent.js?v=20261127c" defer></script>
+<script src="/assets/consent.js?v=20261202a" defer></script>
 <script>if(window.__tlProd)(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
 new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
 j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
@@ -15,11 +15,12 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <!-- SEO: Title -->
-<title>Markup vs Margin Calculator | Trueline IT</title>
+<title>Markup vs margin: what to charge per hour | Trueline IT</title>
 
 <!-- SEO: Canonical -->
 <link rel="canonical" href="https://truelineit.com/free-tools/markup-vs-margin" />
 
+<link rel="alternate" type="text/markdown" href="/free-tools/markup-vs-margin.md">
 <!-- SEO: Meta -->
 <meta name="description" content="Markup vs margin made clear. Work out your break-even hourly rate and a target rate, see the markup-to-margin table, and download a flat-rate price list as CSV." />
 <meta name="robots" content="index, follow" />
@@ -27,18 +28,20 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <!-- SEO: Open Graph -->
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://truelineit.com/free-tools/markup-vs-margin" />
-<meta property="og:title" content="Markup vs Margin Calculator | Trueline IT" />
+<meta property="og:title" content="Markup vs margin: what to charge per hour | Trueline IT" />
 <meta property="og:description" content="Markup vs margin made clear. Work out your break-even hourly rate and a target rate, see the markup-to-margin table, and download a flat-rate price list as CSV." />
-<meta property="og:image" content="https://truelineit.com/og-image-trades.jpg" />
-<meta property="og:image:width" content="2400" />
-<meta property="og:image:height" content="1260" />
+<meta property="og:image" content="https://truelineit.com/assets/og/free-tools-markup-vs-margin.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Trueline IT card: Markup vs margin calculator: what to charge per hour, and a price list to keep" />
 <meta property="og:site_name" content="Trueline IT" />
 
 <!-- SEO: Twitter Card -->
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Markup vs Margin Calculator | Trueline IT" />
+<meta name="twitter:title" content="Markup vs margin: what to charge per hour | Trueline IT" />
 <meta name="twitter:description" content="Markup vs margin made clear. Work out your break-even hourly rate and a target rate, see the markup-to-margin table, and download a flat-rate price list as CSV." />
-<meta name="twitter:image" content="https://truelineit.com/og-image-trades.jpg" />
+<meta name="twitter:image" content="https://truelineit.com/assets/og/free-tools-markup-vs-margin.jpg" />
+<meta name="twitter:image:alt" content="Trueline IT card: Markup vs margin calculator: what to charge per hour, and a price list to keep" />
 
 <script type="application/ld+json">{
  "@context": "https://schema.org",
@@ -82,6 +85,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
  },
  "publisher": {
   "@type": "Organization",
+  "@id": "https://truelineit.com/#organization",
   "name": "Trueline IT",
   "url": "https://truelineit.com/"
  }
@@ -179,7 +183,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <link rel="preload" href="/assets/fonts/fraunces-latin-v38.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/fraunces-italic-latin-v38.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/site.css?v=a581551eaa">
-<link rel="stylesheet" href="/assets/tools.css?v=ac2ebcf97c">
+<link rel="stylesheet" href="/assets/tools.css?v=8faa3d11ec">
 </head>
 
 <body class="tool-page audience-trades">
@@ -265,7 +269,13 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </section>
 <section class="tool-result tool-printable" aria-labelledby="result-h">
 <h2 id="result-h">Your rates and price list</h2>
-<div id="tool-out"></div>
+<div id="tool-out"><div class="tool-static-example" data-static-example><p class="tool-meta">Example result from made-up numbers. Change the boxes above to use yours.</p><div class="tool-summary"><p class="tool-big-label">Break-even rate</p><p class="tool-big">$95.00 / hour</p><p class="tool-big-label">Target rate at 30.0% margin</p><p class="tool-big">$135.71 / hour</p><p class="tool-math">The math: $114,000.00 a year in costs and pay, divided by 1,200 billable hours, is $95.00 an hour. Divide that by (1 minus 30.0%) to get $135.71.</p></div><div class="tool-block" data-block="0" id="ex-rates"><h3>Your hourly rates</h3><div class="tool-msg tool-block-body">Yearly cost (overhead plus pay): $114,000.00
+Billable hours per year: 1,200
+Break-even rate: $95.00 per hour
+Target rate at 30.0% margin: $135.71 per hour
+Margin means the share of the price left after costs and pay are covered.
+One item costing $80.00: sell at $114.29 for a 30.0% margin. A 30.0% markup only gives $104.00, which is a 23.1% margin.</div></div><div class="tool-block" data-block="1" id="ex-table"><h3>Markup and margin table</h3><div class="tool-block-body"><div class="tool-table-wrap"><table class="tool-table"><thead><tr><th>If you add this markup</th><th>You keep this margin</th></tr></thead><tbody><tr><td>10%</td><td>9.1%</td></tr><tr><td>15%</td><td>13.0%</td></tr><tr><td>20%</td><td>16.7%</td></tr><tr><td>25%</td><td>20.0%</td></tr><tr><td>30%</td><td>23.1%</td></tr><tr><td>40%</td><td>28.6%</td></tr><tr><td>50%</td><td>33.3%</td></tr><tr><td>75%</td><td>42.9%</td></tr><tr><td>100%</td><td>50.0%</td></tr></tbody></table></div><div class="tool-table-wrap"><table class="tool-table"><thead><tr><th>To keep this margin</th><th>You need this markup</th></tr></thead><tbody><tr><td>10%</td><td>11.1%</td></tr><tr><td>20%</td><td>25.0%</td></tr><tr><td>25%</td><td>33.3%</td></tr><tr><td>30%</td><td>42.9%</td></tr><tr><td>35%</td><td>53.8%</td></tr><tr><td>40%</td><td>66.7%</td></tr><tr><td>50%</td><td>100.0%</td></tr></tbody></table></div></div></div><div class="tool-block" data-block="2" id="ex-prices"><h3>Flat-rate price list</h3><p class="tool-meta">Labour at your target rate, materials with your markup. Margin is shown against your break-even cost.</p><div class="tool-block-body"><div class="tool-table-wrap"><table class="tool-table"><thead><tr><th>Job</th><th>Hours</th><th>Materials cost</th><th>Price</th><th>Margin</th></tr></thead><tbody><tr><td>Replace kitchen faucet</td><td>1.50</td><td>$85.00</td><td><strong>$310.00</strong></td><td>26.6%</td></tr><tr><td>Clear a blocked drain</td><td>1.00</td><td>$10.00</td><td><strong>$150.00</strong></td><td>30.0%</td></tr><tr><td>Install a water heater</td><td>4.00</td><td>$900.00</td><td><strong>$1,670.00</strong></td><td>23.4%</td></tr></tbody></table></div></div></div></div></div>
+<p class="tool-meta tool-noprint tool-example-dl"><a href="/free-tools/markup-vs-margin-example.txt" download>Download this example (txt)</a> &middot; <a href="/free-tools/markup-vs-margin-example.csv" download>Download this example (csv)</a>. Free, no sign-up.</p>
 </section>
 </div>
 <div class="tool-after">
@@ -335,8 +345,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </div>
 </footer>
 
-<script src="/assets/tools.js?v=f414dd84cc"></script>
-<script src="/assets/tool-shell.js?v=a67f0cb3d3" defer></script>
+<script src="/assets/tools.js?v=ce42959bcf"></script>
+<script src="/assets/tool-shell.js?v=eca0dc7339" defer></script>
 <script>
 
 var MARKUPS = [10, 15, 20, 25, 30, 40, 50, 75, 100], MARGINS = [10, 20, 25, 30, 35, 40, 50];
@@ -353,7 +363,7 @@ function parseJobs(text) {
 }
 TL.mount({
   form: '#tool-form', out: '#tool-out', filename: 'markup-margin-price-list', pageSize: 'letter',
-  exampleNote: 'Made-up example numbers',
+  exampleNote: 'Made-up example numbers', shareLink: true,
   fields: [
     { id: 'overhead', type: 'number', label: 'Monthly overhead ($)', value: 3500, min: 0, max: 10000000, hint: 'Vehicle, insurance, software, phone, tools, rent. Not pay.' },
     { id: 'pay', type: 'number', label: 'Monthly pay for the people doing billable work ($)', value: 6000, min: 0, max: 10000000 },
@@ -372,7 +382,7 @@ TL.mount({
     var be = annual / hrs, mg = (v.margin || 0) / 100, target = be / (1 - mg);
     var lines = ['Yearly cost (overhead plus pay): ' + m2(annual), 'Billable hours per year: ' + TL.fmt(hrs), 'Break-even rate: ' + m2(be) + ' per hour', 'Target rate at ' + pct(v.margin || 0) + ' margin: ' + m2(target) + ' per hour', 'Margin means the share of the price left after costs and pay are covered.'];
     if (!annual) warns.push('Overhead and pay are both 0, so the break-even rate is $0. Enter your costs.');
-    res.summary = '<p class="tool-big-label">Break-even rate</p><p class="tool-big">' + TL.esc(m2(be)) + ' / hour</p><p class="tool-big-label">Target rate at ' + TL.esc(pct(v.margin || 0)) + ' margin</p><p class="tool-big">' + TL.esc(m2(target)) + ' / hour</p>';
+    res.summary = '<p class="tool-big-label">Break-even rate</p><p class="tool-big">' + TL.esc(m2(be)) + ' / hour</p><p class="tool-big-label">Target rate at ' + TL.esc(pct(v.margin || 0)) + ' margin</p><p class="tool-big">' + TL.esc(m2(target)) + ' / hour</p><p class="tool-math">The math: ' + TL.esc(m2(annual)) + ' a year in costs and pay, divided by ' + TL.esc(TL.fmt(hrs)) + ' billable hours, is ' + TL.esc(m2(be)) + ' an hour. Divide that by (1 minus ' + TL.esc(pct(v.margin || 0)) + ') to get ' + TL.esc(m2(target)) + '.</p>';
     if (v.cost != null && v.cost > 0) {
       var atMargin = v.cost / (1 - mg), atMarkup = v.cost * (1 + mg), mFromMk = mg / (1 + mg) * 100;
       lines.push('One item costing ' + m2(v.cost) + ': sell at ' + m2(atMargin) + ' for a ' + pct(v.margin || 0) + ' margin. A ' + pct(v.margin || 0) + ' markup only gives ' + m2(atMarkup) + ', which is a ' + pct(mFromMk) + ' margin.');
@@ -383,11 +393,11 @@ TL.mount({
     var t2 = MARGINS.map(function (m) { return [m + '%', pct(m / (100 - m) * 100)]; });
     var th = '<div class="tool-table-wrap"><table class="tool-table"><thead><tr><th>If you add this markup</th><th>You keep this margin</th></tr></thead><tbody>' + t1.map(function (r) { return '<tr><td>' + r[0] + '</td><td>' + r[1] + '</td></tr>'; }).join('') + '</tbody></table></div>' +
       '<div class="tool-table-wrap"><table class="tool-table"><thead><tr><th>To keep this margin</th><th>You need this markup</th></tr></thead><tbody>' + t2.map(function (r) { return '<tr><td>' + r[0] + '</td><td>' + r[1] + '</td></tr>'; }).join('') + '</tbody></table></div>';
-    var rows = [['Markup', 'Margin']].concat(t1).concat([[], ['Margin', 'Markup needed']]).concat(t2);
+    var rows = [ ['Markup', 'Margin']].concat(t1).concat([ [], ['Margin', 'Markup needed']]).concat(t2);
     var tt = t1.map(function (r) { return 'Markup ' + r[0] + ' = margin ' + r[1]; }).concat(t2.map(function (r) { return 'Margin ' + r[0] + ' needs markup ' + r[1]; })).join('\n');
     res.blocks.push({ id: 'table', title: 'Markup and margin table', html: th, csv: TL.csv(rows), text: tt });
     // price list
-    var jobs = parseJobs(v.jobs), list = [['Job', 'Hours', 'Labour', 'Materials cost', 'Materials with markup', 'Price', 'Margin']], htm = '', txt = [];
+    var jobs = parseJobs(v.jobs), list = [ ['Job', 'Hours', 'Labour', 'Materials cost', 'Materials with markup', 'Price', 'Margin']], htm = '', txt = [];
     var step = parseInt(v.round, 10) || 0;
     jobs.forEach(function (j) {
       var labour = j.hours * target, matP = j.mat * (1 + (v.matup || 0) / 100), price = labour + matP;

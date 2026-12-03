@@ -21,8 +21,18 @@ AEO  A visible question H2 whose very next <p> is 40-60 words. A visible "Common
 GEO  URL listed in llms.txt. No province or city names in <main> (footer NAP is outside <main>). No USD, CAD, "Canadian dollars", "US dollars" words in <main>.
      No invented statistics: label worked examples "Made-up numbers"; cite a source for any real figure; do not cite sources you could not open.
 AIO  WebApplication + FAQPage + BreadcrumbList JSON-LD, all valid.
+     AI-crawler delivery (card kOjuZfie, blocking): the page head carries
+     <link rel="alternate" type="text/markdown" href="/free-tools/<slug>.md"> (keep the line below the canonical);
+     the Markdown twin is built by build-pages.js and listed in llms.txt (built list, nothing to add by hand);
+     the result box must show a real example in the raw HTML. A tool using TL.mount gets that at build time from its
+     own config and default inputs. Any other tool needs an entry in scripts/build-static-examples.py, then run it.
 SXO  No <form> in <main>. No consultation button or meeting link in <main>. Headings "How to use the result" and "Worked example".
      One soft text link to a service page. Alt text on every image.
+OG   Every tool page needs its own share image. Run python3 scripts/build-og-images.py (it finds new tool pages), then set
+     og:image and twitter:image to https://truelineit.com/assets/og/free-tools-<slug>.jpg, with og:image:width 1200,
+     og:image:height 630, og:image:alt and twitter:image:alt. check-site-consistency.js blocks a page without them.
+Entity The page may name Trueline IT only through the one organization node (@id https://truelineit.com/#organization).
+     Never add a second Organization block without that @id.
 Tool behaviour lives in assets/tools.js (TL.mount). Do not change how the tools calculate or render in a content pass.
 -->
 <html lang="en">
@@ -31,7 +41,7 @@ Tool behaviour lives in assets/tools.js (TL.mount). Do not change how the tools 
 <script>window.__tlProd=/^(www\.)?truelineit\.com$/.test(location.hostname);</script>
 <!-- Cookie choice (Google Consent Mode v2): default set before Google Tag Manager loads. Banner: /assets/consent.js -->
 <script>(function(){var c=null;try{c=localStorage.getItem('tl_consent')}catch(e){}window.__tlConsent=c;window.dataLayer=window.dataLayer||[];if(typeof window.gtag!=='function')window.gtag=function(){window.dataLayer.push(arguments)};var v=c==='denied'?'denied':'granted';window.gtag('consent','default',{analytics_storage:v,ad_storage:v,ad_user_data:v,ad_personalization:v});if(c==='denied')(window._hsq=window._hsq||[]).push(['doNotTrack']);})();</script>
-<script src="/assets/consent.js?v=20261127c" defer></script>
+<script src="/assets/consent.js?v=20261202a" defer></script>
 <script>if(window.__tlProd)(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
 new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
 j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
@@ -45,6 +55,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
 <!-- SEO: Canonical (absolute, self) -->
 <link rel="canonical" href="https://truelineit.com/free-tools/[[slug]]" />
+<link rel="alternate" type="text/markdown" href="/free-tools/[[slug]].md">
 
 <!-- SEO: Meta (<= 160 chars, has the primary keyword, says what the user gets to keep) -->
 <meta name="description" content="[[META DESCRIPTION]]" />
