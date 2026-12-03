@@ -1,0 +1,61 @@
+DAY 2: A CLEAR CHECK (TEXT)
+Hi [first name], it is [your first name] from [your business name]. I sent your quote for the bathroom update. If any line was unclear, reply here with one question and I will answer it.
+
+----------
+
+DAY 2: A CLEAR CHECK (EMAIL)
+Subject: Your bathroom update quote: any questions?
+
+Hi [first name],
+
+I sent your quote for the bathroom update a couple of days ago.
+
+If any line was unclear, reply with your question and I will answer it in plain words.
+
+Thanks,
+[your first name]
+[your business name]
+
+----------
+
+DAY 5 TO 7: SOMETHING NEW (TEXT)
+Hi [first name], [your first name] from [your business name] again. If the price is higher than you expected, tell me what matters most and I can price a smaller or different version of the job.
+
+----------
+
+DAY 5 TO 7: SOMETHING NEW (EMAIL)
+Subject: One more thing on your bathroom update quote
+
+Hi [first name],
+
+If the price is higher than you expected, tell me what matters most to you. I can price a smaller or different version of the job so you can compare.
+
+Thanks,
+[your first name]
+[your business name]
+
+----------
+
+FINAL: CLOSING THE FILE (TEXT)
+Hi [first name], [your first name] from [your business name]. I am closing the file on the bathroom update quote so I do not keep bothering you. If you want to go ahead later, reply to this message and I will reopen it. Thanks for considering us.
+
+----------
+
+FINAL: CLOSING THE FILE (EMAIL)
+Subject: Closing the file on your bathroom update quote
+
+Hi [first name],
+
+I am closing the file on your bathroom update quote so I do not keep filling your inbox.
+
+If the timing was not right, no problem. If you want to go ahead later, reply to this email and I will reopen the quote.
+
+Thanks for considering [your business name].
+[your first name]
+
+----------
+
+CALENDAR REMINDERS
+Day 2: 2026-12-03
+Day 5 to 7: 2026-12-07
+Final: 2026-12-11

@@ -1,0 +1,21 @@
+Example Plumbing Co.
+222-333-4444
+PROPOSAL
+No. INV-001
+Proposal date: Dec 1, 2026
+Valid until: Dec 31, 2026
+
+Prepared for
+Sample Customer
+123 Example Street, Exampleville
+
+Description	Qty	Price	Amount
+Replace kitchen faucet	1	$250.00	$250.00
+Subtotal	$250.00
+HST (13%)	$32.50
+Total	$282.50
+
+Terms
+Pricing is valid until the date shown. A deposit may be required to book the work. Changes to the scope are priced and agreed in writing before they start.
+
+Acceptance: ______________________ Date: ____________

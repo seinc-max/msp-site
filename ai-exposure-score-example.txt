@@ -1,0 +1,18 @@
+Score: 10 / 15 Moderate Risk
+
+6–10 (Moderate Risk): You have some controls, but major gaps remain.
+
+Your action checklist
+
+One action for each No, in a suggested order. Give each an owner and a date.
+
+Is client and firm data kept out of public AI tools, so it is not used to train those models?
+Decide which client data must never go into a public AI tool, and write it in the policy. For any tool you do allow, read its terms and settings to see whether your inputs are used to train its models.
+Do you watch what people type into public AI tools, so a privileged note does not leave the firm?
+Decide how you will know what goes into public AI tools: a written rule, a spot check, or tooling from your IT provider. State in the policy that privileged or confidential notes never go in.
+Have you turned off the setting that lets vendors such as Zoom, Slack, or Adobe train their AI on your firm's accounts?
+Check the privacy and AI settings in each vendor account you use, such as Zoom, Slack and Adobe. Turn off options that let the vendor use your content to train AI, where the setting exists. Write down the date you checked.
+Can your managers spot an AI-written draft before it goes to a client?
+Agree a review step: a person reads and checks any AI-assisted draft before it goes to a client, and one named person is responsible for what is sent.
+Does your cyber insurance cover a breach or a claim that starts with someone at the firm misusing AI?
+Ask your broker whether your cyber policy covers a breach or claim that starts with staff misusing AI tools. Keep the answer in writing.

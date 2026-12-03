@@ -19,6 +19,16 @@
 /docs/*
   X-Robots-Tag: noindex
 
+# Markdown twins (built by scripts/build-pages.js) are for AI tools, not for Google results.
+# Never list .md URLs in sitemap.xml.
+/*.md
+  X-Robots-Tag: noindex
+  Content-Type: text/markdown; charset=utf-8
+
+/*/*.md
+  X-Robots-Tag: noindex
+  Content-Type: text/markdown; charset=utf-8
+
 /assets/fonts/*
   Cache-Control: public, max-age=31536000, immutable
 

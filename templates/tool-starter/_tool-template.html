@@ -21,6 +21,11 @@ AEO  A visible question H2 whose very next <p> is 40-60 words. A visible "Common
 GEO  URL listed in llms.txt. No province or city names in <main> (footer NAP is outside <main>). No USD, CAD, "Canadian dollars", "US dollars" words in <main>.
      No invented statistics: label worked examples "Made-up numbers"; cite a source for any real figure; do not cite sources you could not open.
 AIO  WebApplication + FAQPage + BreadcrumbList JSON-LD, all valid.
+     AI-crawler delivery (card kOjuZfie, blocking): the page head carries
+     <link rel="alternate" type="text/markdown" href="/free-tools/<slug>.md"> (keep the line below the canonical);
+     the Markdown twin is built by build-pages.js and listed in llms.txt (built list, nothing to add by hand);
+     the result box must show a real example in the raw HTML. A tool using TL.mount gets that at build time from its
+     own config and default inputs. Any other tool needs an entry in scripts/build-static-examples.py, then run it.
 SXO  No <form> in <main>. No consultation button or meeting link in <main>. Headings "How to use the result" and "Worked example".
      One soft text link to a service page. Alt text on every image.
 Tool behaviour lives in assets/tools.js (TL.mount). Do not change how the tools calculate or render in a content pass.
@@ -45,6 +50,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
 <!-- SEO: Canonical (absolute, self) -->
 <link rel="canonical" href="https://truelineit.com/free-tools/[[slug]]" />
+<link rel="alternate" type="text/markdown" href="/free-tools/[[slug]].md">
 
 <!-- SEO: Meta (<= 160 chars, has the primary keyword, says what the user gets to keep) -->
 <meta name="description" content="[[META DESCRIPTION]]" />
