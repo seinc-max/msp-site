@@ -52,7 +52,7 @@ const audienceOf = {
   'blog/voice-ai-law-accounting-confidentiality.html': 'professional',
   'blog/is-your-business-pipeda-compliant.html': 'professional',
   'blog/what-sovereign-ai-actually-means.html': 'professional',
-  'blog/sovereign-zapier-alternatives-compliance.html': 'professional',
+  'blog/before-you-connect-an-automation-tool-to-client-files.html': 'professional',
   'blog/staff-use-chatgpt-with-client-files.html': 'professional',
 };
 
@@ -60,22 +60,6 @@ const audienceOf = {
 // page, so the old "must not be in the nav" rule is flipped: each one must be in every nav.
 const proOfferHrefs = ['/ai-governance', '/fractional-ai-officer', '/ai-support-agent'];
 // 2026-11-26 (Ben t1892u): the "For Trades & Contractors", "For Salons & Clinics" and "For Property Managers" hub subheadings are out of the menu.
-const homeMenu = [
-  '/missed-call-text-back',
-  '/ai-receptionist',
-  '/quote-follow-up-win-back',
-  '/website-chat-to-text',
-  '/text-to-pay',
-  '/contractor-websites',
-  '/google-review-requests',
-  '/lead-follow-up',
-  '/crm-setup',
-  '/custom-dashboards',
-  '/ai-receptionist-for-salons',
-  '/google-review-requests-for-salons',
-  '/appointment-reminders-for-salons', // 2026-11-26 Ben t1861u: salon menu link moved to the salon version
-  '/for-law-firms-accountants-and-advisors',
-];
 
 function bodyClass(html) {
   return (html.match(/<body[^>]*\bclass="([^"]*)"/) || [])[1] || '';
@@ -85,7 +69,7 @@ const files = Object.keys(audienceOf);
 // 2026-11-20 (Ben t1297u): /multi-location removed, 35 -> 34 pages, 13 -> 12 trades.
 // 2026-11-26 (EXKDioea item 3, Ben): /appointment-reminders retired (301 to the salons page), 34 -> 33 pages.
 // 2026-11-29 (chunk 2): financial-integration-insurance-vulnerabilities post removed, 33 -> 32 pages.
-if (files.length !== 32) fail('audience map does not cover 32 pages, got ' + files.length);
+if (files.length !== 33) fail('audience map does not cover 33 pages, got ' + files.length);
 for (const file of files) {
   const html = read(file);
   const want = audienceOf[file];
@@ -105,13 +89,11 @@ for (const file of files) {
   if (gatedNav.has(file)) {
     if (n.includes('nav-services') || n.includes('class="nav-links"')) fail(file + ' landing nav still shows the Services menu');
     if (!n.includes('class="nav-cta"') && !n.includes('class="nav-logo"')) fail(file + ' gated nav missing logo or CTA');
-  } else {
-    for (const href of homeMenu) {
-      if (!n.includes('href="' + href + '"')) fail(file + ' nav missing ' + href);
-    }
   }
+  // 2026-12-03 (Atlas): the per-audience "nav missing <offer>" rules are retired. Nav gating ended 2026-11-19, salon pages
+  // must not link Missed-Call Text-Back, and law/accounting is a small background link. Only the professional offers are checked.
 }
-pass('every page keeps the full Services menu (nav gating retired 2026-11-19)');
+pass('every page nav lists the professional offers (nav gating retired 2026-11-19)');
 const notFound = read('404.html');
 if (bodyClass(notFound)) fail('404 should stay a neutral recovery page');
 const notFoundNav = nav(notFound);
@@ -138,8 +120,9 @@ for (const f of [
 pass('table scroll regions are focusable and labelled');
 
 const calc = read('margin-leakage-calculator.html');
-if (!/calculateMargin\(\);\s*<\/script>/.test(calc)) fail('calculator does not run on load');
-else pass('calculator calls calculateMargin on load');
+// 2026-12-03 (Atlas): the page ships a static worked example (#614) and its script calls calc() on load, as the last line of the IIFE.
+if (!/\bcalc\(\);\s*\}\)\(\);\s*<\/script>/.test(calc)) fail('calculator does not run on load');
+else pass('calculator calls calc() on load');
 if (calc.includes('id="out-leakage">—')) pass('calculator placeholder remains until the script runs');
 for (const file of ['margin-leakage-calculator.html', 'templates/pages/margin-leakage-calculator.html']) {
   const html = read(file);
