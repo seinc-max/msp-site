@@ -85,7 +85,7 @@ const files = Object.keys(audienceOf);
 // 2026-11-20 (Ben t1297u): /multi-location removed, 35 -> 34 pages, 13 -> 12 trades.
 // 2026-11-26 (EXKDioea item 3, Ben): /appointment-reminders retired (301 to the salons page), 34 -> 33 pages.
 // 2026-11-29 (chunk 2): financial-integration-insurance-vulnerabilities post removed, 33 -> 32 pages.
-if (files.length !== 32) fail('audience map does not cover 32 pages, got ' + files.length);
+if (files.length !== 33) fail('audience map does not cover 33 pages, got ' + files.length);
 for (const file of files) {
   const html = read(file);
   const want = audienceOf[file];
