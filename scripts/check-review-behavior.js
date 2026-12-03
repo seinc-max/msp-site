@@ -169,6 +169,8 @@ async function main() {
     for (let i = 0; i < 40; i++) {
       const result = await cdp.send('Runtime.evaluate', {
         expression: `(() => {
+          // Wait for the page script: it runs before the load event, so only edit the input after load.
+          if (document.readyState !== 'complete') return null;
           const leak = document.getElementById('out-leakage');
           const risk = document.getElementById('out-risk-events');
           if (!leak || leak.innerText === '—') return null;
