@@ -5,7 +5,7 @@
 <script>window.__tlProd=/^(www\.)?truelineit\.com$/.test(location.hostname);</script>
 <!-- Cookie choice (Google Consent Mode v2): default set before Google Tag Manager loads. Banner: /assets/consent.js -->
 <script>(function(){var c=null;try{c=localStorage.getItem('tl_consent')}catch(e){}window.__tlConsent=c;window.dataLayer=window.dataLayer||[];if(typeof window.gtag!=='function')window.gtag=function(){window.dataLayer.push(arguments)};var v=c==='denied'?'denied':'granted';window.gtag('consent','default',{analytics_storage:v,ad_storage:v,ad_user_data:v,ad_personalization:v});if(c==='denied')(window._hsq=window._hsq||[]).push(['doNotTrack']);})();</script>
-<script src="/assets/consent.js?v=20261127c" defer></script>
+<script src="/assets/consent.js?v=20261202a" defer></script>
 <script>if(window.__tlProd)(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
 new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
 j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
@@ -253,7 +253,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <div class="tool-example-box">
 <p><strong>Made-up business.</strong> Rosewood Hair Salon books most visits 2 to 7 days ahead and clients call to change. The plan suggests a confirmation at booking and a reminder 24 to 48 hours before. The reminder text reads:</p>
 <p>&ldquo;Hi [First name], a reminder from Rosewood Hair Salon: your appointment is [Day] at [Time]. Need to change it? Call [phone number]. Reply STOP to opt out.&rdquo;</p>
-<p>That is 154 characters with the placeholders, so it fits in one text with 6 characters to spare. A real first name and date wording will use some of that room. If a curly apostrophe or an emoji slips in, the checker shows that the message has switched to Unicode, where one text holds 70 characters, and names the character that did it.</p>
+<p>The checker counts the placeholder version as 161 characters and 2 texts, because each square bracket counts as two characters. With real details (Hi Sarah, Tuesday at 2:30 pm, Call 222-333-4444) it is 147 characters and 1 text. If a curly apostrophe or an emoji slips in, the checker shows that the message has switched to Unicode, where one text holds 70 characters, and names the character that did it.</p>
 </div>
 </section>
 <section class="tool-section">
