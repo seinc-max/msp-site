@@ -111,6 +111,33 @@ function main() {
   }
   console.log('No built page contains "[[".');
 
+  // Free Tools hub counts must match the lists on the page (Atlas PR 613 review, 2 Dec 2026).
+  {
+    const hub = pages.find((page) => page.rel === 'free-tools.html');
+    const { hubCounts } = require('./build-pages');
+    const c = hubCounts(hub.html);
+    const problems = [];
+    const note = hub.html.match(/These (\d+) calculators/);
+    if (!note || Number(note[1]) !== c.calcs) problems.push('calculator sentence says ' + (note ? note[1] : 'nothing') + ', list has ' + c.calcs);
+    const any = hub.html.match(/\b[A-Z][a-z-]+ free tools for trades/g) || [];
+    if (any.some((m) => m.indexOf(c.word + ' ') !== 0)) problems.push('a tool-count word differs from ' + c.word + ' (' + c.tools + ' cards)');
+    const where = [
+      ['lede', /<p class="tool-lede">([^<]*)/],
+      ['meta description', /<meta name="description" content="([^"]*)/],
+      ['og:description', /<meta property="og:description" content="([^"]*)/],
+      ['twitter:description', /<meta name="twitter:description" content="([^"]*)/],
+    ];
+    for (const [label, re] of where) {
+      const m = hub.html.match(re);
+      if (!m || !m[1].startsWith(c.word + ' free tools')) problems.push(label + ' does not start "' + c.word + ' free tools"');
+    }
+    if (problems.length) {
+      problems.forEach((x) => console.error('FAIL\tfree-tools.html\t' + x));
+      process.exit(1);
+    }
+    console.log('Hub counts match: ' + c.word + ' tools (' + c.tools + ' cards), ' + c.calcs + ' calculators.');
+  }
+
   const byVariant = Object.fromEntries(Object.keys(HEADER_CTAS).map((name) => [name, []]));
   let ctaFailed = 0;
   console.log('Header CTA check (' + pages.length + ' pages)');

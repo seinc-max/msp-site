@@ -5,7 +5,7 @@
 <script>window.__tlProd=/^(www\.)?truelineit\.com$/.test(location.hostname);</script>
 <!-- Cookie choice (Google Consent Mode v2): default set before Google Tag Manager loads. Banner: /assets/consent.js -->
 <script>(function(){var c=null;try{c=localStorage.getItem('tl_consent')}catch(e){}window.__tlConsent=c;window.dataLayer=window.dataLayer||[];if(typeof window.gtag!=='function')window.gtag=function(){window.dataLayer.push(arguments)};var v=c==='denied'?'denied':'granted';window.gtag('consent','default',{analytics_storage:v,ad_storage:v,ad_user_data:v,ad_personalization:v});if(c==='denied')(window._hsq=window._hsq||[]).push(['doNotTrack']);})();</script>
-<script src="/assets/consent.js?v=20261127c" defer></script>
+<script src="/assets/consent.js?v=20261202a" defer></script>
 <script>if(window.__tlProd)(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
 new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
 j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
@@ -179,7 +179,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <link rel="preload" href="/assets/fonts/fraunces-latin-v38.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/fraunces-italic-latin-v38.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/site.css?v=a581551eaa">
-<link rel="stylesheet" href="/assets/tools.css?v=671d94f81d">
+<link rel="stylesheet" href="/assets/tools.css?v=8faa3d11ec">
 </head>
 
 <body class="tool-page audience-trades">
@@ -334,8 +334,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </div>
 </footer>
 
-<script src="/assets/tools.js?v=f414dd84cc"></script>
-<script src="/assets/tool-shell.js?v=a67f0cb3d3" defer></script>
+<script src="/assets/tools.js?v=758ea13f2e"></script>
+<script src="/assets/tool-shell.js?v=eca0dc7339" defer></script>
 <script>
 
 var TYPES = {
@@ -355,6 +355,7 @@ var BAN = [
 ];
 var BANTXT = { final: 'Give advice or work product to a client without a person checking it first.', free: 'Put confidential information into free or personal AI accounts.', facts: 'Treat AI answers, quotes or citations as true without checking them against a reliable source.', decide: 'Let AI alone make a decision about a person, such as hiring or credit.', record: 'Use AI note-takers or recorders on client calls without permission from everyone on the call.', third: 'Enter other people\'s confidential or copyrighted material unless we have the right to.' };
 TL.mount({
+  examples: [{ label: 'Small firm', values: { org: 'Example Firm', region: 'Ontario' } }, { label: 'Clinic', values: { org: 'Example Clinic', region: 'Ontario' } }],
   form: '#tool-form', out: '#tool-out', filename: 'ai-use-policy', pageSize: 'letter',
   fields: [
     { id: 'org', type: 'text', label: 'Business or firm name', maxlength: 60, placeholder: 'For example: Harbour Bookkeeping' },

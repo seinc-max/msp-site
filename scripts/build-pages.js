@@ -644,8 +644,27 @@ function legalModel(html, which) {
   };
 }
 
+const NUMBER_WORDS = ['Zero', 'One', 'Two', 'Three', 'Four', 'Five', 'Six', 'Seven', 'Eight', 'Nine', 'Ten', 'Eleven', 'Twelve', 'Thirteen', 'Fourteen', 'Fifteen', 'Sixteen', 'Seventeen', 'Eighteen', 'Nineteen', 'Twenty', 'Twenty-one', 'Twenty-two', 'Twenty-three', 'Twenty-four', 'Twenty-five'];
+
+// Free Tools hub: the counts in the lede, meta, og/twitter text and the calculators note
+// come from the lists on the page itself. {{tool-count-word}} = own-page cards (a <li class="tool-card">),
+// {{calc-count}} = links under "More calculators, on service pages".
+function hubCounts(source) {
+  const tools = (source.match(/<li class="tool-card">/g) || []).length;
+  const compact = source.slice(source.indexOf('<section class="tool-section tool-compact">'));
+  const calcs = (compact.slice(0, compact.indexOf('</section>')).match(/<li><a href=/g) || []).length;
+  if (!NUMBER_WORDS[tools]) throw new Error('No number word for ' + tools + ' tools');
+  return { tools, calcs, word: NUMBER_WORDS[tools] };
+}
+
+function fillHubCounts(source) {
+  const c = hubCounts(source);
+  return source.replace(/\{\{tool-count-word\}\}/g, c.word).replace(/\{\{calc-count\}\}/g, String(c.calcs));
+}
+
 function buildOne(rel) {
-  const source = read(path.join(PAGE_ROOT, rel));
+  let source = read(path.join(PAGE_ROOT, rel));
+  if (rel === 'free-tools.html') source = fillHubCounts(source);
   const template = templateFor(rel);
   const parts = splitPage(source, TOOLS.has(rel) || NO_STICKY.has(rel));
   let beforeSticky = parts.beforeSticky;
@@ -743,4 +762,4 @@ function main() {
 
 if (require.main === module) main();
 
-module.exports = { buildAll, headOf, templateFor, HEADER_CTAS, CSS_VERSIONS };
+module.exports = { hubCounts, buildAll, headOf, templateFor, HEADER_CTAS, CSS_VERSIONS };
