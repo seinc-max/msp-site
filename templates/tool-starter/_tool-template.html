@@ -28,6 +28,11 @@ AIO  WebApplication + FAQPage + BreadcrumbList JSON-LD, all valid.
      own config and default inputs. Any other tool needs an entry in scripts/build-static-examples.py, then run it.
 SXO  No <form> in <main>. No consultation button or meeting link in <main>. Headings "How to use the result" and "Worked example".
      One soft text link to a service page. Alt text on every image.
+OG   Every tool page needs its own share image. Run python3 scripts/build-og-images.py (it finds new tool pages), then set
+     og:image and twitter:image to https://truelineit.com/assets/og/free-tools-<slug>.jpg, with og:image:width 1200,
+     og:image:height 630, og:image:alt and twitter:image:alt. check-site-consistency.js blocks a page without them.
+Entity The page may name Trueline IT only through the one organization node (@id https://truelineit.com/#organization).
+     Never add a second Organization block without that @id.
 Tool behaviour lives in assets/tools.js (TL.mount). Do not change how the tools calculate or render in a content pass.
 -->
 <html lang="en">

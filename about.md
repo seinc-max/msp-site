@@ -5,6 +5,14 @@ canonical: https://truelineit.com/about
 
 ## At a glance
 
+Who we are
+
+We set up and run the tools that answer your customers for you. We work with trades and contractors, salons and clinics, professional firms, and property managers in Canada and the US.
+
+Where we serve
+
+Canada and the US
+
 What we do
 
 Our tools answer calls, follow up and ask customers for reviews. We set them up and run them for you.
