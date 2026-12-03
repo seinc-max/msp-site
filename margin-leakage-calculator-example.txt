@@ -1,0 +1,18 @@
+Unbilled time a year (based on salary cost): $59,766
+
+Prompts a month that could put confidential client work on a public tool: 135
+
+What if the share changed?
+Share using unapproved AI	Unbilled time a year
+10%	$13,281
+25%	$33,203
+45% (your setting)	$59,766
+70%	$92,969
+90%	$119,531
+What to change
+Ask the team which AI tools they use for client work, and write the list.
+Approve one or two tools for firm use and say which client data may go into them.
+Write a one-page AI use policy and have each person sign it.
+Time-track a sample week so you know how much of this time is billable or can be.
+Check your client agreements and engagement letters for what they say about AI.
+Review again in three months and update the numbers above.

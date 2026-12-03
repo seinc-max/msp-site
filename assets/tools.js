@@ -263,10 +263,42 @@
   }
 
   var mountCount = 0;
+  TL.blockHtml = function (b, i, uid, st) {
+      var leadCopy = b.text && !st.leadDone; if (leadCopy) st.leadDone = true;
+      var h = '<div class="tool-block' + (b.className ? ' ' + b.className : '') + '" data-block="' + i + '"' + (b.id ? ' id="' + uid + '-' + b.id + '"' : '') + '>';
+      h += '<h3>' + TL.esc(b.title) + '</h3>';
+      if (b.note) h += '<p class="tool-meta">' + TL.esc(b.note) + '</p>';
+      if (b.timer) h += '<p class="tool-meta tool-noprint tl-timer-row" data-timer="' + i + '"><span class="tl-est">' + b.timer.words + ' words: about ' + b.timer.seconds + ' seconds read aloud.</span> <span class="tl-flag ' + (b.timer.seconds > b.timer.target ? 'is-long' : 'is-ok') + '">' + (b.timer.seconds > b.timer.target ? 'Over ' + b.timer.target + ' seconds. Trim it.' : 'Under ' + b.timer.target + ' seconds.') + '</span></p>';
+      h += b.html ? '<div class="tool-block-body">' + b.html + '</div>' : '<div class="tool-msg tool-block-body">' + TL.esc(b.text || '') + '</div>';
+      h += '<div class="tool-actions tool-noprint">';
+      if (b.text) h += '<button type="button" class="tool-btn' + (leadCopy ? '' : ' tool-btn-ghost') + '" data-act="copy" data-i="' + i + '">Copy</button><button type="button" class="tool-btn tool-btn-ghost" data-act="txt" data-i="' + i + '">Download text</button>';
+      if (b.text && TL.canShare) h += '<button type="button" class="tool-btn tool-btn-ghost" data-act="share" data-i="' + i + '">Share</button>';
+      if (b.csv) h += '<button type="button" class="tool-btn tool-btn-ghost" data-act="copytable" data-i="' + i + '">Copy for email or Word</button>';
+      if (b.csv) h += '<button type="button" class="tool-btn tool-btn-ghost" data-act="csv" data-i="' + i + '">Download CSV</button>';
+      if (b.ics) h += '<button type="button" class="tool-btn tool-btn-ghost" data-act="ics" data-i="' + i + '">Download calendar file</button>';
+      if (b.htmlFile) h += '<button type="button" class="tool-btn tool-btn-ghost" data-act="htmlfile" data-i="' + i + '">Download as web page</button>';
+      if (b.qr) h += '<button type="button" class="tool-btn tool-btn-ghost" data-act="qrsvg" data-i="' + i + '">Download QR (SVG)</button><button type="button" class="tool-btn tool-btn-ghost" data-act="qrpng" data-i="' + i + '">Download QR (PNG)</button>';
+      if (b.timer) h += '<button type="button" class="tool-btn tool-btn-ghost" data-act="timer" data-i="' + i + '">Start read-aloud timer</button>';
+      if (b.print !== false) h += '<button type="button" class="tool-btn tool-btn-ghost" data-act="print" data-i="' + i + '">Print or save as PDF</button>';
+      return h + '</div></div>';
+    };
+
+  /* Result markup, shared by the browser (TL.mount) and the build (static example). */
+  TL.resultHtml = function (res, uid, st) {
+    var blocks = res.blocks || [];
+      var h = '';
+      if (res.summary) h += '<div class="tool-summary">' + res.summary + '</div>';
+      if (res.warnings && res.warnings.length) h += '<ul class="tool-warn">' + res.warnings.map(function (w) { return '<li>' + TL.esc(w) + '</li>'; }).join('') + '</ul>';
+      h += blocks.map(function (b, i) { return TL.blockHtml(b, i, uid, st); }).join('');
+      if (!blocks.length && !res.summary) h += '<div class="tool-empty"><p>Nothing to show yet. <a href="#" data-focus="first">Start with the first empty box</a> and your result will appear here.</p></div>';
+      if (blocks.length) h += '<div class="tool-actions tool-noprint tool-all"><button type="button" class="tool-btn tool-btn-ghost" data-act="copyall">Copy everything</button><button type="button" class="tool-btn tool-btn-text" data-act="txtall">Download everything (.txt)</button><button type="button" class="tool-btn tool-btn-text" data-act="printall">Print or save as PDF</button></div>';
+    return h;
+  };
+
   TL.mount = function (cfg) {
     var formEl = document.querySelector(cfg.form), outEl = document.querySelector(cfg.out);
     if (!formEl || !outEl) return null;
-    var uid = 'tl' + (++mountCount), blocks = [], timerId = null, edited = false, leadDone = false;
+    var uid = 'tl' + (++mountCount), blocks = [], timerId = null, edited = false, st = { leadDone: false };
 
     /* Input card header: step badge + heading on the left, Reset on the right, the example pill on its own line below.
        If the page has no panel heading, Reset and the pill stay under the fields as before. */
@@ -314,25 +346,7 @@
       return v;
     }
 
-    function blockHtml(b, i) {
-      var leadCopy = b.text && !leadDone; if (leadCopy) leadDone = true;
-      var h = '<div class="tool-block' + (b.className ? ' ' + b.className : '') + '" data-block="' + i + '"' + (b.id ? ' id="' + uid + '-' + b.id + '"' : '') + '>';
-      h += '<h3>' + TL.esc(b.title) + '</h3>';
-      if (b.note) h += '<p class="tool-meta">' + TL.esc(b.note) + '</p>';
-      if (b.timer) h += '<p class="tool-meta tool-noprint tl-timer-row" data-timer="' + i + '"><span class="tl-est">' + b.timer.words + ' words: about ' + b.timer.seconds + ' seconds read aloud.</span> <span class="tl-flag ' + (b.timer.seconds > b.timer.target ? 'is-long' : 'is-ok') + '">' + (b.timer.seconds > b.timer.target ? 'Over ' + b.timer.target + ' seconds. Trim it.' : 'Under ' + b.timer.target + ' seconds.') + '</span></p>';
-      h += b.html ? '<div class="tool-block-body">' + b.html + '</div>' : '<div class="tool-msg tool-block-body">' + TL.esc(b.text || '') + '</div>';
-      h += '<div class="tool-actions tool-noprint">';
-      if (b.text) h += '<button type="button" class="tool-btn' + (leadCopy ? '' : ' tool-btn-ghost') + '" data-act="copy" data-i="' + i + '">Copy</button><button type="button" class="tool-btn tool-btn-ghost" data-act="txt" data-i="' + i + '">Download text</button>';
-      if (b.text && TL.canShare) h += '<button type="button" class="tool-btn tool-btn-ghost" data-act="share" data-i="' + i + '">Share</button>';
-      if (b.csv) h += '<button type="button" class="tool-btn tool-btn-ghost" data-act="copytable" data-i="' + i + '">Copy for email or Word</button>';
-      if (b.csv) h += '<button type="button" class="tool-btn tool-btn-ghost" data-act="csv" data-i="' + i + '">Download CSV</button>';
-      if (b.ics) h += '<button type="button" class="tool-btn tool-btn-ghost" data-act="ics" data-i="' + i + '">Download calendar file</button>';
-      if (b.htmlFile) h += '<button type="button" class="tool-btn tool-btn-ghost" data-act="htmlfile" data-i="' + i + '">Download as web page</button>';
-      if (b.qr) h += '<button type="button" class="tool-btn tool-btn-ghost" data-act="qrsvg" data-i="' + i + '">Download QR (SVG)</button><button type="button" class="tool-btn tool-btn-ghost" data-act="qrpng" data-i="' + i + '">Download QR (PNG)</button>';
-      if (b.timer) h += '<button type="button" class="tool-btn tool-btn-ghost" data-act="timer" data-i="' + i + '">Start read-aloud timer</button>';
-      if (b.print !== false) h += '<button type="button" class="tool-btn tool-btn-ghost" data-act="print" data-i="' + i + '">Print or save as PDF</button>';
-      return h + '</div></div>';
-    }
+    function blockHtml(b, i) { return TL.blockHtml(b, i, uid, st); }
 
     function allText() {
       return blocks.filter(function (b) { return b.text; }).map(function (b) { return b.title.toUpperCase() + '\n' + b.text; }).join('\n\n----------\n\n') + '\n';
@@ -340,14 +354,9 @@
 
     function render() {
       stopTimer();
-      var v = read(), res = cfg.build(v, { fill: TL.fill, TL: TL }) || {}; leadDone = false;
+      var v = read(), res = cfg.build(v, { fill: TL.fill, TL: TL }) || {}; st.leadDone = false;
       blocks = res.blocks || [];
-      var h = '';
-      if (res.summary) h += '<div class="tool-summary">' + res.summary + '</div>';
-      if (res.warnings && res.warnings.length) h += '<ul class="tool-warn">' + res.warnings.map(function (w) { return '<li>' + TL.esc(w) + '</li>'; }).join('') + '</ul>';
-      h += blocks.map(blockHtml).join('');
-      if (!blocks.length && !res.summary) h += '<div class="tool-empty"><p>Nothing to show yet. <a href="#" data-focus="first">Start with the first empty box</a> and your result will appear here.</p></div>';
-      if (blocks.length) h += '<div class="tool-actions tool-noprint tool-all"><button type="button" class="tool-btn tool-btn-ghost" data-act="copyall">Copy everything</button><button type="button" class="tool-btn tool-btn-text" data-act="txtall">Download everything (.txt)</button><button type="button" class="tool-btn tool-btn-text" data-act="printall">Print or save as PDF</button></div>';
+      var h = TL.resultHtml(res, uid, st);
       var ae = document.activeElement, keep = ae && outEl.contains(ae) && ae.getAttribute ? [ae.getAttribute('data-act'), ae.getAttribute('data-i')] : null;
       outEl.innerHTML = h;
       if (keep && keep[0]) { var again = outEl.querySelector('[data-act="' + keep[0] + '"]' + (keep[1] != null ? '[data-i="' + keep[1] + '"]' : '')); if (again) again.focus(); }

@@ -724,11 +724,85 @@ function headOf(html) {
   return html.slice(start, end + 7);
 }
 
+/* AI-crawler delivery (card kOjuZfie). Two build-made additions, both from the page's own code:
+   1. a static "Example result" inside the empty result box, plus a plain .txt/.csv of it;
+   2. a Markdown twin (/path.md) for every indexable page. */
+const staticExample = require('./lib/static-example');
+const twins = require('./lib/twins');
+
+function addStaticExample(page) {
+  const marker = '<div id="tool-out"></div>';
+  if (!page.html.includes(marker)) return;
+  const ex = staticExample.render(page.html);
+  if (!ex || !ex.blocks) throw new Error('No static example could be built for ' + page.rel);
+  const base = page.rel.replace(/\.html$/, '') + '-example';
+  const files = [{ rel: base + '.txt', content: ex.text }];
+  if (ex.csv) files.push({ rel: base + '.csv', content: ex.csv });
+  const links = files.map((f) => '<a href="/' + f.rel + '" download>Download this example (' + path.extname(f.rel).slice(1) + ')</a>').join(' &middot; ');
+  page.html = page.html.replace(marker,
+    '<div id="tool-out"><div class="tool-static-example" data-static-example><p class="tool-meta">Example result from made-up numbers. Change the boxes above to use yours.</p>' + ex.html + '</div></div>\n' +
+    '<p class="tool-meta tool-noprint tool-example-dl">' + links + '. Free, no sign-up.</p>');
+  page.extras.push(...files);
+}
+
+/* Tools whose results need a browser: the fragment is made by scripts/build-static-examples.py
+   and saved in templates/static-examples/. The build only injects it, and refuses a stale one. */
+const EX_DIR = path.join(ROOT, 'templates', 'static-examples');
+const EX_ENGINE = ['assets/tools.js', 'assets/doc-builder.js', 'assets/tool-shell.js'];
+function addSavedExample(page) {
+  const slug = page.rel.replace(/\.html$/, '');
+  const file = path.join(EX_DIR, slug.replace(/\//g, '__') + '.json');
+  if (!fs.existsSync(file) || page.html.includes('data-static-example')) return;
+  const rec = JSON.parse(read(file));
+  const h = crypto.createHash('sha256');
+  h.update(fs.readFileSync(path.join(PAGE_ROOT, page.rel)));
+  EX_ENGINE.forEach((e) => h.update(fs.readFileSync(path.join(ROOT, e))));
+  if (h.digest('hex').slice(0, 16) !== rec.hash) throw new Error('Static example for ' + page.rel + ' is stale. Run: python3 scripts/build-static-examples.py');
+  let first = true;
+  const mark = () => { const m = first ? ' data-static-example' : ''; first = false; return m; };
+  const note = '<p class="tool-meta">Example result from made-up numbers. Change the boxes above to use yours.</p>';
+  for (const id of Object.keys(rec.containers)) {
+    const re = new RegExp('<div id="' + id + '"></div>');
+    if (!re.test(page.html)) throw new Error(page.rel + ': result box #' + id + ' not found');
+    const body = rec.containers[id];
+    page.html = page.html.replace(re, () => '<div id="' + id + '"' + mark() + '>' + (first === false && id === Object.keys(rec.containers)[0] ? note : '') + body + '</div>');
+  }
+  for (const id of Object.keys(rec.fills)) {
+    const re = new RegExp('(<(\\w+)\\b[^>]*\\bid="' + id + '")([^>]*>)[\\s\\S]*?(</\\2>)');
+    if (!re.test(page.html)) throw new Error(page.rel + ': result element #' + id + ' not found');
+    page.html = page.html.replace(re, (m, a, tag, b, c) => a + mark() + b + rec.fills[id] + c);
+  }
+  const base = slug + '-example';
+  page.html = page.html.replace(/(<[^>]*data-static-example[^>]*>[\s\S]*?<\/(?:div|p)>)/, (m) => m);
+  page.extras.push({ rel: base + '.txt', content: rec.text });
+  const dl = '<p class="tool-meta tool-noprint tool-example-dl"><a href="/' + base + '.txt" download>Download this example (txt)</a>. Free, no sign-up.</p>';
+  const firstId = Object.keys(rec.containers)[0];
+  if (firstId) page.html = page.html.replace(new RegExp('(<div id="' + firstId + '"[\\s\\S]*?</div>)(?=\\s*</)'), '$1\n' + dl);
+  else page.html = page.html.replace(/(<div id="out-detail"[^>]*>[\s\S]*?<\/div>)/, '$1\n' + dl);
+}
+
 function buildAll() {
-  return walkPages(PAGE_ROOT)
+  const pages = walkPages(PAGE_ROOT)
     .map((file) => path.relative(PAGE_ROOT, file).split(path.sep).join('/'))
     .sort()
     .map(buildOne);
+  pages.forEach((page) => { page.extras = []; addStaticExample(page); addSavedExample(page); });
+  const indexable = new Set(twins.indexablePages());
+  pages.forEach((page) => {
+    if (indexable.has(page.rel)) page.extras.push({ rel: twins.twinPath(page.rel), content: twins.twin(page.html) });
+  });
+  /* llms.txt: the hand-written part stays; the Markdown-copies list below the marker is built. */
+  const MARK = '<!-- md-twins:start (built by scripts/build-pages.js, do not edit below) -->';
+  const llmsPath = path.join(ROOT, 'llms.txt');
+  const llms = read(llmsPath);
+  const head = llms.includes(MARK) ? llms.slice(0, llms.indexOf(MARK)).replace(/\s+$/, '') : llms.replace(/\s+$/, '');
+  const lines = pages.filter((pg) => indexable.has(pg.rel)).map((pg) => {
+    const title = (pg.html.match(/<title>([\s\S]*?)<\/title>/i) || [, pg.rel])[1].replace(/\s*\|\s*Trueline IT\s*$/i, '').trim();
+    return '- ' + twins.decode(title) + ': https://truelineit.com/' + twins.twinPath(pg.rel);
+  });
+  const block = head + '\n\n' + MARK + '\n## Markdown copies of every page (plain text, for AI tools)\nSame content as the pages. Not for search results: these files are marked noindex.\n' + lines.join('\n') + '\n';
+  pages[0].extras.push({ rel: 'llms.txt', content: block });
+  return pages;
 }
 
 function main() {
@@ -736,17 +810,20 @@ function main() {
   const pages = buildAll();
   const stale = [];
   for (const page of pages) {
-    const outPath = path.join(ROOT, page.rel);
     const nextHead = headOf(page.html);
     if (nextHead !== page.sourceHead) {
       throw new Error('Head changed while building ' + page.rel);
     }
-    if (check) {
-      const current = fs.existsSync(outPath) ? read(outPath) : '';
-      if (current !== page.html) stale.push(page.rel);
-    } else {
-      fs.mkdirSync(path.dirname(outPath), { recursive: true });
-      fs.writeFileSync(outPath, page.html);
+    const outputs = [{ rel: page.rel, content: page.html }].concat(page.extras || []);
+    for (const o of outputs) {
+      const target = path.join(ROOT, o.rel);
+      if (check) {
+        const current = fs.existsSync(target) ? read(target) : '';
+        if (current !== o.content) stale.push(o.rel);
+      } else {
+        fs.mkdirSync(path.dirname(target), { recursive: true });
+        fs.writeFileSync(target, o.content);
+      }
     }
   }
   if (check) {
