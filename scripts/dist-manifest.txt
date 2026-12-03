@@ -265,3 +265,6 @@ terms.md
 text-to-pay.md
 website-chat-for-salons.md
 website-chat-to-text.md
+blog/missed-call-cost-by-trade.csv
+blog/missed-call-cost-by-trade.html
+blog/missed-call-cost-by-trade.md

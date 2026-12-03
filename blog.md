@@ -39,6 +39,8 @@ Plain-English guides for trades, home services and professional firms
 
 - ### [Marketing for Contractors: A Practical Guide](/blog/marketing-for-contractors) Marketing for contractors in plain English: how to be found, get reviews, follow up on leads and quotes, and cover missed calls, with a basics checklist.[Read the post →](/blog/marketing-for-contractors)
 
+- ### [What a Missed Call Costs, by Trade (Canada and US)](/blog/missed-call-cost-by-trade) What a missed call costs a trade business each month, by trade, in Canada and the US. A table with method and sources, and a CSV to download.[Read the post →](/blog/missed-call-cost-by-trade)
+
 ## For salons and clinics
 
 - ### [AI Receptionist for Salons: What It Does](/blog/ai-receptionist-for-salons) What an AI receptionist does for a salon or clinic: how it takes booking calls while you are with a client, and a checklist of what to look for.[Read the post →](/blog/ai-receptionist-for-salons)
