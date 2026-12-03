@@ -1,5 +1,5 @@
 <!-- Markdown copy of https://truelineit.com/free-tools/quote-follow-up-messages. Built from the page HTML. Do not edit; do not index. -->
-title: Quote Follow Up Email Builder | Trueline IT
+title: Write your quote follow-up messages in minutes | Trueline IT
 description: Build a quote follow up email and text sequence: day 2, day 5 to 7 and a closing-the-file note. Each message adds something new. Copy, print or add reminders.
 canonical: https://truelineit.com/free-tools/quote-follow-up-messages
 

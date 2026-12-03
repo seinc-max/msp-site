@@ -1,11 +1,11 @@
 <!-- Markdown copy of https://truelineit.com/inbox-management. Built from the page HTML. Do not edit; do not index. -->
-title: Inbox Management for Professional Offices | Trueline IT
+title: Your inbox, sorted and answered — without you living in it | Trueline IT
 description: Inbox Management for Professional Offices: inbox sorted, urgent mail flagged, replies drafted in your voice. $499/mo + $499 setup. Book My AI Consultation.
 canonical: https://truelineit.com/inbox-management
 
 # Your inbox sorted, with replies drafted in your voice.
 
-For law firms, accountants, financial advisors, insurance agencies, consulting firms, and architecture and engineering firms. Inbox Management for Professional Offices flags urgent mail so nothing important waits.
+Trueline IT sorts your customer emails, drafts replies in your voice, and flags the ones that need you. Chasing documents, confirming bookings and answering repeat questions happen without you opening every thread. You approve what goes out; nothing sends without you.
 
 Book My AI Consultation
 

@@ -1,5 +1,5 @@
 <!-- Markdown copy of https://truelineit.com/free-tools/markup-vs-margin. Built from the page HTML. Do not edit; do not index. -->
-title: Markup vs Margin Calculator | Trueline IT
+title: Markup vs margin: what to charge per hour | Trueline IT
 description: Markup vs margin made clear. Work out your break-even hourly rate and a target rate, see the markup-to-margin table, and download a flat-rate price list as CSV.
 canonical: https://truelineit.com/free-tools/markup-vs-margin
 

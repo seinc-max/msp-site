@@ -1,5 +1,5 @@
 <!-- Markdown copy of https://truelineit.com/lead-follow-up. Built from the page HTML. Do not edit; do not index. -->
-title: Lead Follow-Up for Trades | Trueline IT
+title: Lead follow-up that never lets a quote go cold | Trueline IT
 description: Lead Follow-Up: website, Google or Facebook leads get a text and an email in minutes, then follow-ups for 7 days. $199/mo + $299 setup. Call (647) 360-5774.
 canonical: https://truelineit.com/lead-follow-up
 
