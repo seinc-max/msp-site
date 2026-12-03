@@ -1,11 +1,13 @@
 <!-- Markdown copy of https://truelineit.com/text-to-pay. Built from the page HTML. Do not edit; do not index. -->
-title: Text-to-Pay for Home Services | Trueline IT
+title: Get paid by text — the customer pays from the message | Trueline IT
 description: Text-to-pay for trades and contractors: text the invoice link, get paid by card on site. $49/mo + $49 setup. Card fees extra. Call (647) 360-5774.
 canonical: https://truelineit.com/text-to-pay
 
 # Text your customer a link. They pay on their phone.
 
 No app, no login.
+
+Send the invoice by text and your customer pays straight from the message, with a card, without an app or a login. It cuts the chasing: the payment link is right where they already read you. You see the payment land and the invoice closes itself.
 
 Texts come from a dedicated number for your business, with your name at the start, so they know it's you.
 

@@ -1,5 +1,5 @@
 <!-- Markdown copy of https://truelineit.com/ai-estimate-drafts. Built from the page HTML. Do not edit; do not index. -->
-title: AI Estimate Drafts for Trades | Trueline IT
+title: Estimates drafted in minutes, not evenings | Trueline IT
 description: AI Estimate Drafts: a proposal draft from your call transcript, with missing items flagged, so quotes go out sooner. $199/mo + $199 setup. Call (647) 360-5774.
 canonical: https://truelineit.com/ai-estimate-drafts
 

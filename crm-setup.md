@@ -1,5 +1,5 @@
 <!-- Markdown copy of https://truelineit.com/crm-setup. Built from the page HTML. Do not edit; do not index. -->
-title: CRM Setup for Trades | Trueline IT
+title: A CRM set up for your business, not a system you have to learn | Trueline IT
 description: Every lead, quote and job in one place. We set up your CRM, move your contacts in and keep it running. $199/mo + $799 setup. Call (647) 360-5774.
 canonical: https://truelineit.com/crm-setup
 

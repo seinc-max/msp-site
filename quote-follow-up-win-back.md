@@ -1,5 +1,5 @@
 <!-- Markdown copy of https://truelineit.com/quote-follow-up-win-back. Built from the page HTML. Do not edit; do not index. -->
-title: Quote Follow-Up & Win-Back for Trades | Trueline IT
+title: Quotes that don't get answered get followed up — automatically | Trueline IT
 description: Quote follow-up and past-customer win-back texts for plumbers, HVAC, roofers and the rest of the trades. $199/mo + $199 setup. Call (647) 360-5774.
 canonical: https://truelineit.com/quote-follow-up-win-back
 
