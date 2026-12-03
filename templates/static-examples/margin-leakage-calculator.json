@@ -1,0 +1,10 @@
+{
+ "hash": "e12f5b8ff6e47a2a",
+ "containers": {},
+ "fills": {
+  "out-leakage": "$59,766",
+  "out-risk-events": "135",
+  "out-detail": "<h3>What if the share changed?</h3><div class=\"tool-table-wrap\"><table class=\"tool-table\"><thead><tr><th>Share using unapproved AI</th><th>Unbilled time a year</th></tr></thead><tbody><tr><td>10%</td><td>$13,281</td></tr><tr><td>25%</td><td>$33,203</td></tr><tr><td>45% (your setting)</td><td>$59,766</td></tr><tr><td>70%</td><td>$92,969</td></tr><tr><td>90%</td><td>$119,531</td></tr></tbody></table></div><h3>What to change</h3><ul><li>Ask the team which AI tools they use for client work, and write the list.</li><li>Approve one or two tools for firm use and say which client data may go into them.</li><li>Write a one-page AI use policy and have each person sign it.</li><li>Time-track a sample week so you know how much of this time is billable or can be.</li><li>Check your client agreements and engagement letters for what they say about AI.</li><li>Review again in three months and update the numbers above.</li></ul>"
+ },
+ "text": "Unbilled time a year (based on salary cost): $59,766\n\nPrompts a month that could put confidential client work on a public tool: 135\n\nWhat if the share changed?\nShare using unapproved AI\tUnbilled time a year\n10%\t$13,281\n25%\t$33,203\n45% (your setting)\t$59,766\n70%\t$92,969\n90%\t$119,531\nWhat to change\nAsk the team which AI tools they use for client work, and write the list.\nApprove one or two tools for firm use and say which client data may go into them.\nWrite a one-page AI use policy and have each person sign it.\nTime-track a sample week so you know how much of this time is billable or can be.\nCheck your client agreements and engagement letters for what they say about AI.\nReview again in three months and update the numbers above.\n"
+}

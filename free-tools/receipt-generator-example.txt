@@ -1,0 +1,18 @@
+Example Plumbing Co.
+222-333-4444
+RECEIPT
+No. INV-001
+Date paid: Dec 1, 2026
+
+Received from
+Sample Customer
+123 Example Street, Exampleville
+
+Description	Qty	Price	Amount
+Replace kitchen faucet	1	$250.00	$250.00
+Subtotal	$250.00
+HST (13%)	$32.50
+Total	$282.50
+
+Notes
+Paid in full. Thank you.

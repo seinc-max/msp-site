@@ -1,0 +1,22 @@
+Example Plumbing Co.
+222-333-4444
+INVOICE
+No. INV-001
+Invoice date: Dec 1, 2026
+Due date: Dec 31, 2026
+
+Bill to
+Sample Customer
+123 Example Street, Exampleville
+
+Description	Qty	Price	Amount
+Replace kitchen faucet	1	$250.00	$250.00
+Subtotal	$250.00
+HST (13%)	$32.50
+Total	$282.50
+
+Notes or payment instructions
+Thank you for your business. Payment is due by the date shown above.
+
+Terms
+Payment is due by the due date. Late balances may be charged interest as agreed in writing.

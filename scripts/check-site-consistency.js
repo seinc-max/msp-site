@@ -375,6 +375,8 @@ let calcCount = 0;
   }
 }
 
+const aiChecked = require("./lib/check-ai-delivery")(DIR, (f, m) => err(f, m));
+
 if (errors.length) {
   console.error("check-site-consistency: FAIL (" + errors.length + ")\n- " + errors.join("\n- "));
   process.exit(1);

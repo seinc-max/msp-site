@@ -1,0 +1,8 @@
+{
+ "hash": "23eaf141d34be001",
+ "containers": {
+  "leadpath-result-body": "<p class=\"tool-big\">1 channel to fix</p><h3>Your map</h3><div class=\"tool-table-wrap\"><table class=\"tool-table\"><thead><tr><th>Channel</th><th>Who sees it</th><th>Same-day reply</th></tr></thead><tbody><tr><td>Phone calls</td><td>Me</td><td>Yes</td></tr><tr><td>Text messages</td><td>Me</td><td>Yes</td></tr><tr><td>Website contact form</td><td>Me</td><td>No</td></tr><tr><td>Email</td><td>Me</td><td>Yes</td></tr></tbody></table></div><h3>What to fix</h3><ul><li><strong>Website contact form</strong> (no same-day reply)<span class=\"tool-line\">Set a rule that every form enquiry gets a reply the same day. A short human note that says when you will call is enough to start.</span></li></ul><h3>Working: has an owner and a same-day reply</h3><ul><li>Phone calls (Me)</li><li>Text messages (Me)</li><li>Email (Me)</li></ul><p>After you fix these, send yourself a test enquiry through each channel and time how long it takes to reach a person.</p>"
+ },
+ "fills": {},
+ "text": "1 channel to fix\n\nYour map\nChannel\tWho sees it\tSame-day reply\nPhone calls\tMe\tYes\nText messages\tMe\tYes\nWebsite contact form\tMe\tNo\nEmail\tMe\tYes\nWhat to fix\nWebsite contact form (no same-day reply)\nSet a rule that every form enquiry gets a reply the same day. A short human note that says when you will call is enough to start.\nWorking: has an owner and a same-day reply\nPhone calls (Me)\nText messages (Me)\nEmail (Me)\n\nAfter you fix these, send yourself a test enquiry through each channel and time how long it takes to reach a person.\n"
+}
