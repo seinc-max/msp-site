@@ -52,7 +52,7 @@ const audienceOf = {
   'blog/voice-ai-law-accounting-confidentiality.html': 'professional',
   'blog/is-your-business-pipeda-compliant.html': 'professional',
   'blog/what-sovereign-ai-actually-means.html': 'professional',
-  'blog/sovereign-zapier-alternatives-compliance.html': 'professional',
+  'blog/before-you-connect-an-automation-tool-to-client-files.html': 'professional',
   'blog/staff-use-chatgpt-with-client-files.html': 'professional',
 };
 
