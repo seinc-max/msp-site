@@ -1,11 +1,13 @@
 <!-- Markdown copy of https://truelineit.com/ai-receptionist. Built from the page HTML. Do not edit; do not index. -->
-title: AI Receptionist for Trades and Contractors | Trueline IT
+title: An AI receptionist that answers every call and books the job | Trueline IT
 description: Your AI receptionist answers the calls you miss, takes the job details and texts them to you. $299/mo + $299 setup. Call (647) 360-5774.
 canonical: https://truelineit.com/ai-receptionist
 
 # An AI receptionist answers. You get a text.
 
 An AI voice answers in your name and texts you the job.
+
+Trueline IT's AI Receptionist answers your phone when you're on a job, takes the caller's details and texts you the job. Urgent calls ring straight to you; if you can't pick up, you get a flagged text with the caller's details. No per-minute charges, no overage bills. One flat price per month.
 
 Texts come from a dedicated number for your business, with your name at the start, so they know it's you.
 

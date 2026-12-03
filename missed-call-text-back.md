@@ -1,5 +1,5 @@
 <!-- Markdown copy of https://truelineit.com/missed-call-text-back. Built from the page HTML. Do not edit; do not index. -->
-title: Missed-Call Text-Back for Trades | Trueline IT
+title: Missed a call? Your customer gets a text back in minutes | Trueline IT
 description: Missed-Call Text-Back texts your caller when you miss a call on the job, then alerts you. Fully managed for trades. $149/mo + $199 setup.
 canonical: https://truelineit.com/missed-call-text-back
 

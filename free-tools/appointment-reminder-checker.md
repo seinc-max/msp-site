@@ -1,5 +1,5 @@
 <!-- Markdown copy of https://truelineit.com/free-tools/appointment-reminder-checker. Built from the page HTML. Do not edit; do not index. -->
-title: Appointment Reminder Text Checker | Trueline IT
+title: Check your appointment reminder before sending | Trueline IT
 description: Appointment reminder text checker. Get a reminder schedule and copy-paste texts with character counts, then check your own. Your text stays in your browser.
 canonical: https://truelineit.com/free-tools/appointment-reminder-checker
 

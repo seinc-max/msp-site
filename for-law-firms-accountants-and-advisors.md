@@ -1,11 +1,11 @@
 <!-- Markdown copy of https://truelineit.com/for-law-firms-accountants-and-advisors. Built from the page HTML. Do not edit; do not index. -->
-title: For Professional Firms | Trueline IT
+title: AI help for law firms, accountants and advisors — without the risk | Trueline IT
 description: For Professional Firms: your staff use AI, and we help you set the rules that protect client files. AI governance, done for you.
 canonical: https://truelineit.com/for-law-firms-accountants-and-advisors
 
 # Your staff use AI. We set the rules.
 
-For law firms, accountants, financial advisors, insurance agencies, consulting firms, and architecture and engineering firms. We write rules, train staff and monitor AI use for professional firms.
+Trueline IT helps professional firms use AI without the risk: AI governance, an AI support agent that answers routine client questions from material you approve, and inbox and document help — with client files handled under your firm's own rules. Every tool is set up so nothing a client tells you leaves your control.
 
 Book My AI Consultation
 
