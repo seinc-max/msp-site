@@ -278,7 +278,7 @@ $149/mo + $199 one-time setup. We build it and switch it on — you run nothing.
 | Who runs it | You sign up and run the tool yourself | We build it and run it for you |
 | Price | Depends on the tool you pick | $149/mo + $199 setup |
 | Who follows up | You write and manage the reply texts, then call the caller back | We build the texts and you approve the wording. You call the caller back. |
-| Cost of doing nothing | Callers get voicemail until the tool is set up and switched on | Callers get voicemail until it is switched on. We build it and switch it on. Try the calculator above to see what your missed calls are worth. |
+| Cost of doing nothing | A caller who gets voicemail often calls the next name on Google. That keeps happening until you set up the tool and switch it on. | The same, until we switch it on for you. Try the calculator above to see what your missed calls are worth. |
 | How you are told when a caller replies | Depends on the tool you pick | A text alert to you, so you know who called |
 
 ## How much does it cost per month for a plumber?
