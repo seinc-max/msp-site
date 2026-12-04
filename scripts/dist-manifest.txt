@@ -359,3 +359,9 @@ assets/og/terms.jpg
 assets/og/text-to-pay.jpg
 assets/og/website-chat-for-salons.jpg
 assets/og/website-chat-to-text.jpg
+blog/what-is-text-to-pay.html
+blog/what-is-text-to-pay.md
+assets/og/blog-what-is-text-to-pay.jpg
+blog/can-i-text-my-customers.html
+blog/can-i-text-my-customers.md
+assets/og/blog-can-i-text-my-customers.jpg

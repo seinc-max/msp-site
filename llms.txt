@@ -83,6 +83,8 @@ Plain-English guides. Each links to the matching service page.
 - What Is an AI Quote Generator for Trades?: https://truelineit.com/blog/what-is-an-ai-quote-generator
 - What Is a Lead Follow-Up System? A Guide for Trades: https://truelineit.com/blog/what-is-a-lead-follow-up-system
 - Marketing for Contractors: A Practical Guide: https://truelineit.com/blog/marketing-for-contractors
+- What Is Text to Pay? How It Works for Trades: https://truelineit.com/blog/what-is-text-to-pay
+- Can I Text My Customers? Texting Rules for Trades: https://truelineit.com/blog/can-i-text-my-customers
 
 ## Guides for property managers
 - What Is Accounts Payable Automation? A Property Manager Guide: https://truelineit.com/blog/what-is-accounts-payable-automation
@@ -143,6 +145,7 @@ Same content as the pages. Not for search results: these files are marked noinde
 - AI Receptionist for Salons: What It Does: https://truelineit.com/blog/ai-receptionist-for-salons.md
 - Appointment Reminder Text Message Templates: https://truelineit.com/blog/appointment-reminder-text-message-templates.md
 - Before You Connect an Automation Tool to Client Files: https://truelineit.com/blog/before-you-connect-an-automation-tool-to-client-files.md
+- Can I Text My Customers? Rules for Trades: https://truelineit.com/blog/can-i-text-my-customers.md
 - Google Review Rules: A Plain-English Checklist: https://truelineit.com/blog/google-review-rules.md
 - How to Ask for a Google Review: Scripts That Work: https://truelineit.com/blog/how-to-ask-for-a-google-review.md
 - How to Follow Up on a Quote: Scripts and Timing: https://truelineit.com/blog/how-to-follow-up-on-a-quote.md
@@ -165,6 +168,7 @@ Same content as the pages. Not for search results: these files are marked noinde
 - What Is an AI Receptionist? A Guide for Trades: https://truelineit.com/blog/what-is-an-ai-receptionist.md
 - Missed Call Text Back: What It Is and How It Works: https://truelineit.com/blog/what-is-missed-call-text-back.md
 - What Is Speed to Lead? A Guide for Home Services: https://truelineit.com/blog/what-is-speed-to-lead.md
+- What Is Text to Pay? How It Works for Trades: https://truelineit.com/blog/what-is-text-to-pay.md
 - What Sovereign AI Means for Your Firm's Client Data: https://truelineit.com/blog/what-sovereign-ai-actually-means.md
 - Cold Email Outreach Not Available Right Now: https://truelineit.com/cold-outreach.md
 - Done-for-You Contractor Websites: https://truelineit.com/contractor-websites.md
