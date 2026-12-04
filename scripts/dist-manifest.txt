@@ -310,7 +310,6 @@ assets/og/blog-what-is-missed-call-text-back.jpg
 assets/og/blog-what-is-speed-to-lead.jpg
 assets/og/blog-what-sovereign-ai-actually-means.jpg
 assets/og/blog.jpg
-assets/og/cold-outreach.jpg
 assets/og/contractor-websites.jpg
 assets/og/crm-setup.jpg
 assets/og/custom-dashboards.jpg
