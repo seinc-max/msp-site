@@ -216,6 +216,14 @@ body{margin:0;font-family:'DM Sans',sans-serif;color:#1a2744;background:#fafaf8;
 (function(){
   var form=document.getElementById('discovery-form'); if(!form) return;
   var LABEL='Book My AI Consultation';
+  /* Failure path: log it, tell GTM, and show a visible message with phone and email. Never fail silently. */
+  function tlFail(code,err){
+    try{ console.error('Lead form submit failed',code,err||''); }catch(_){ }
+    window.dataLayer=window.dataLayer||[]; window.dataLayer.push({'event':'form_submission_error','form_error_status':String(code)});
+    var m=document.getElementById('form-error');
+    if(!m){ m=document.createElement('p'); m.id='form-error'; m.setAttribute('role','alert'); m.style.cssText='color:#b91c1c;font-weight:700;margin-top:10px;text-align:center;'; form.appendChild(m); }
+    m.innerHTML='We could not send that. Please call <a href="tel:+16473605774">(647) 360-5774</a> or email <a href="mailto:hello@truelineit.com">hello@truelineit.com</a>.';
+  }
   form.addEventListener('submit', async function(e){
     e.preventDefault();
     var btn=form.querySelector('.btn-submit');
@@ -245,8 +253,8 @@ body{margin:0;font-family:'DM Sans',sans-serif;color:#1a2744;background:#fafaf8;
         window.dataLayer.push({'event':'form_submission_success','conversion_type':'discovery_audit_lead'});
         try{sessionStorage.setItem('tl_lead_submitted','1');}catch(_){ }
         window.location.assign('/thank-you');
-      } else { if(btn){btn.textContent=LABEL;btn.disabled=false;} alert('Something went wrong. Please try again in a moment, or email hello@truelineit.com.'); }
-    }catch(err){ if(btn){btn.textContent=LABEL;btn.disabled=false;} alert('Something went wrong. Please try again in a moment, or email hello@truelineit.com.'); }
+      } else { if(btn){btn.textContent=LABEL;btn.disabled=false;} tlFail(res.status); }
+    }catch(err){ if(btn){btn.textContent=LABEL;btn.disabled=false;} tlFail('exception',err); }
   });
 })();
 </script>

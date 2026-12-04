@@ -8,6 +8,7 @@
     "check:html": "node scripts/check-pages.js && node scripts/check-five-pillars.js",
     "check:five-pillars": "node scripts/check-five-pillars.js",
     "test:tools": "node scripts/test-tools.js",
+    "check:lead-form": "node scripts/check-lead-form.js",
     "check:consistency": "node scripts/check-site-consistency.js",
     "build:css": "tailwindcss -c tailwind.config.js -i ./src/tailwind-input.css -o ./assets/tailwind.css --minify",
     "dev": "npx serve . -l 8000"
