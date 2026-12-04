@@ -3,6 +3,7 @@
    1200x630 image from scripts/build-og-images.py, with alt text, and twitter:image set to the same file. */
 const fs = require('fs'), path = require('path');
 const HUBS = ['free-tools.html', 'for-home-services.html', 'for-appointment-businesses.html', 'for-law-firms-accountants-and-advisors.html', 'for-property-managers.html'];
+const EXTRA = ['index.html', 'about.html', 'ai-governance.html', 'fractional-ai-officer.html', 'privacy.html', 'terms.html'];
 const meta = (h, attr, key) => { const m = h.match(new RegExp('<meta ' + attr + '="' + key + '" content="([^"]*)"')); return m ? m[1] : ''; };
 function jpegSize(buf) {
   if (buf[0] !== 0xff || buf[1] !== 0xd8) return null;
@@ -18,7 +19,7 @@ module.exports = function checkOg(DIR, err, pages) {
   let n = 0;
   pages.forEach((rel) => {
     const html = fs.readFileSync(path.join(DIR, rel), 'utf8');
-    const kind = rel.startsWith('free-tools/') || rel === 'ai-exposure-score.html' || rel === 'margin-leakage-calculator.html' || HUBS.includes(rel) || /class="tl-calc-section"/.test(html);
+    const kind = rel.startsWith('free-tools/') || rel === 'ai-exposure-score.html' || rel === 'margin-leakage-calculator.html' || HUBS.includes(rel) || /class="tl-calc-section"/.test(html) || rel.startsWith('blog/') || rel === 'blog.html' || EXTRA.includes(rel);
     if (!kind) return;
     n++;
     const slug = rel.replace(/\.html$/, '').replace(/\//g, '-'), want = 'https://truelineit.com/assets/og/' + slug + '.jpg';
