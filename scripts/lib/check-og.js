@@ -3,7 +3,7 @@
    1200x630 image from scripts/build-og-images.py, with alt text, and twitter:image set to the same file. */
 const fs = require('fs'), path = require('path');
 const HUBS = ['free-tools.html', 'for-home-services.html', 'for-appointment-businesses.html', 'for-law-firms-accountants-and-advisors.html', 'for-property-managers.html'];
-const EXTRA = ['index.html', 'about.html', 'ai-governance.html', 'fractional-ai-officer.html', 'cold-outreach.html', 'privacy.html', 'terms.html'];
+const EXTRA = ['index.html', 'about.html', 'ai-governance.html', 'fractional-ai-officer.html', 'privacy.html', 'terms.html'];
 const meta = (h, attr, key) => { const m = h.match(new RegExp('<meta ' + attr + '="' + key + '" content="([^"]*)"')); return m ? m[1] : ''; };
 function jpegSize(buf) {
   if (buf[0] !== 0xff || buf[1] !== 0xd8) return null;

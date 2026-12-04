@@ -2,7 +2,7 @@
 """Per-page Open Graph images (card sh02KfF4). One shared template, 1200x630, brand colours,
 the page's real H1, no photos. Writes assets/og/<slug>.jpg. Pages covered: every free tool,
 the five hubs, every service page with a calculator, home, About, legal, ai-governance,
-fractional-ai-officer, cold-outreach, the blog index and every blog post. A new page of those kinds is picked
+fractional-ai-officer, the blog index and every blog post. A new page of those kinds is picked
 up automatically; run this script, then scripts/set-og-meta.py is not needed (the page template
 only needs the og tags, see scripts/lib/check-og.js).
 
@@ -17,7 +17,7 @@ OUT = os.path.join(ROOT, 'assets', 'og')
 HUBS = ['free-tools.html', 'for-home-services.html', 'for-appointment-businesses.html',
         'for-law-firms-accountants-and-advisors.html', 'for-property-managers.html']
 
-EXTRA_ROOT = ['index.html', 'about.html', 'ai-governance.html', 'fractional-ai-officer.html', 'cold-outreach.html', 'privacy.html', 'terms.html']
+EXTRA_ROOT = ['index.html', 'about.html', 'ai-governance.html', 'fractional-ai-officer.html', 'privacy.html', 'terms.html']
 
 def pages():
     tools = sorted(glob.glob(os.path.join(ROOT, 'free-tools', '*.html')))
@@ -29,7 +29,7 @@ def pages():
             continue
         if 'class="tl-calc-section"' in open(f, encoding='utf-8').read():
             svc.append(rel)
-    # Card sh02KfF4 follow-up: home, About, legal, the two professional service pages, cold outreach, the blog index and every blog post.
+    # Card sh02KfF4 follow-up: home, About, legal, the two professional service pages, the blog index and every blog post.
     rest = [(r, 'Trueline IT') for r in EXTRA_ROOT]
     rest += [('blog.html', 'Blog')] + [(os.path.relpath(f, ROOT), 'Blog') for f in sorted(glob.glob(os.path.join(ROOT, 'blog', '*.html')))]
     return rest + [(r, 'Free tool') for r in tools] + [(r, 'Free tools' if r == 'free-tools.html' else 'For your business') for r in HUBS] + [(r, 'Service') for r in svc]
