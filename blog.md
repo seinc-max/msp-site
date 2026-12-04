@@ -41,6 +41,10 @@ Plain-English guides for trades, home services and professional firms
 
 - ### [What a Missed Call Costs, by Trade (Canada and US)](/blog/missed-call-cost-by-trade) What a missed call costs a trade business each month, by trade, in Canada and the US. A table with method and sources, and a CSV to download.[Read the post →](/blog/missed-call-cost-by-trade)
 
+- ### [What Is Text to Pay? How It Works for Trades](/blog/what-is-text-to-pay) What is text to pay? A plain-English guide for trades: how a payment link by text works, what your customer sees, the rules, and a checklist.[Read the post →](/blog/what-is-text-to-pay)
+
+- ### [Can I Text My Customers? Texting Rules for Trades](/blog/can-i-text-my-customers) Can you text your customers? Canada’s anti-spam rules in plain English for trades: consent, missed-call replies, quotes, invoices and opt-outs.[Read the post →](/blog/can-i-text-my-customers)
+
 ## For salons and clinics
 
 - ### [AI Receptionist for Salons: What It Does](/blog/ai-receptionist-for-salons) What an AI receptionist does for a salon or clinic: how it takes booking calls while you are with a client, and a checklist of what to look for.[Read the post →](/blog/ai-receptionist-for-salons)

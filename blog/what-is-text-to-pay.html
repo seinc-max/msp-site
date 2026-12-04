@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google Tag Manager (production hostnames only) -->
+<script>window.__tlProd=/^(www\.)?truelineit\.com$/.test(location.hostname);</script>
+<!-- Cookie choice (Google Consent Mode v2): default set before Google Tag Manager loads. Banner: /assets/consent.js -->
+<script>(function(){var c=null;try{c=localStorage.getItem('tl_consent')}catch(e){}window.__tlConsent=c;window.dataLayer=window.dataLayer||[];if(typeof window.gtag!=='function')window.gtag=function(){window.dataLayer.push(arguments)};var v=c==='denied'?'denied':'granted';window.gtag('consent','default',{analytics_storage:v,ad_storage:v,ad_user_data:v,ad_personalization:v});if(c==='denied')(window._hsq=window._hsq||[]).push(['doNotTrack']);})();</script>
+<script src="/assets/consent.js?v=20261202a" defer></script>
+<script>if(window.__tlProd)(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-W663FFHP');</script>
+<!-- End Google Tag Manager -->
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>What Is Text to Pay? How It Works for Trades | Trueline IT</title>
+<meta name="description" content="What is text to pay? A plain-English guide for trades: how a payment link by text works, what your customer sees, the rules, and a checklist.">
+<meta name="keywords" content="what is text to pay, how does text to pay work, text message payment, pay by text, text to pay for contractors">
+<meta property="og:type" content="article">
+<meta property="og:title" content="What Is Text to Pay? How It Works for Trades | Trueline IT">
+<meta property="og:description" content="What is text to pay? A plain-English guide for trades: how a payment link by text works, what your customer sees, the rules, and a checklist.">
+<meta property="og:url" content="https://truelineit.com/blog/what-is-text-to-pay">
+<link rel="canonical" href="https://truelineit.com/blog/what-is-text-to-pay">
+<link rel="alternate" type="text/markdown" href="/blog/what-is-text-to-pay.md">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png">
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<style>
+:root{
+  --navy: #1a2744;
+  --sky: #e8f2ff;
+  --blue: #2563eb;
+  --orange: #f97316;
+  --warm-white: #fafaf8;
+  --text: #1a2744;
+  --text-muted: #5a6a8a;
+  --border: #dde6f5;
+}
+*, *::before, *::after{ box-sizing: border-box; margin: 0; padding: 0; }
+html{ scroll-behavior: smooth; }
+body{
+  font-family: 'DM Sans', sans-serif;
+  color: var(--text);
+  background: var(--warm-white);
+  line-height: 1.6;
+}
+.blog-hero{
+  background: var(--navy);
+  padding: 60px 5%;
+  text-align: center;
+}
+.blog-hero h1{
+  font-family: 'Fraunces', serif;
+  font-size: clamp(2rem, 4vw, 2.8rem);
+  font-weight: 700;
+  color: #fff;
+  line-height: 1.2;
+  margin-bottom: 16px;
+  letter-spacing: -0.02em;
+}
+.blog-meta{
+  color: rgba(255,255,255,0.6);
+  font-size: 0.9rem;
+  margin-bottom: 20px;
+}
+.blog-container{
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 60px 5%;
+}
+.blog-post h2{
+  font-family: 'Fraunces', serif;
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: var(--navy);
+  margin: 40px 0 18px;
+  line-height: 1.25;
+}
+.blog-post h3{
+  font-family: 'Fraunces', serif;
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--navy);
+  margin: 28px 0 12px;
+}
+.blog-post p{
+  color: var(--text-muted);
+  margin-bottom: 16px;
+  line-height: 1.75;
+}
+.blog-post ul, .blog-post ol{
+  margin: 18px 0 24px 24px;
+  color: var(--text-muted);
+}
+.blog-post li{
+  margin-bottom: 10px;
+  line-height: 1.65;
+}
+.blog-post strong{
+  color: var(--navy);
+  font-weight: 600;
+}
+.cta-section{
+  background: var(--sky);
+  border-left: 4px solid var(--blue);
+  padding: 24px;
+  border-radius: 8px;
+  margin: 40px 0;
+}
+.btn-primary{
+  background: var(--orange);
+  color: #fff;
+  font-weight: 700;
+  padding: 14px 28px;
+  border-radius: 8px;
+  text-decoration: none;
+  display: inline-block;
+  transition: background 0.2s;
+}
+.btn-primary:hover{ background: #c2410c; }
+
+.blog-post .answer{ color: var(--navy); font-size: 1.05rem; line-height: 1.7; }
+.blog-post .asset{ background: #fff; border: 1px solid var(--border); border-radius: 8px; padding: 20px 24px; margin: 24px 0; }
+.blog-post .asset h3{ margin-top: 0; }
+.blog-post .asset ol, .blog-post .asset ul{ margin-bottom: 0; }
+.blog-post .sample{ background: var(--sky); border-left: 4px solid var(--blue); border-radius: 8px; padding: 14px 18px; margin: 16px 0; color: var(--navy); }
+.blog-post .sample p{ margin-bottom: 6px; color: var(--navy); }
+.blog-post .sample .label{ font-size: 0.85rem; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; color: var(--text-muted); }
+.blog-post .inline-cta{ background: var(--sky); border-left: 4px solid var(--blue); border-radius: 8px; padding: 18px 22px; margin: 28px 0; }
+.blog-post .inline-cta p{ margin-bottom: 12px; color: var(--navy); }
+.blog-post .inline-cta .btn-primary{ color:#fff; }
+.blog-post .byline{ font-size: .9rem; }
+.blog-post .table-scroll{ overflow-x:auto; }
+.blog-post table{ width:100%; border-collapse:collapse; font-size:.92rem; }
+.blog-post th{ background:var(--navy); color:#fff; text-align:left; padding:10px 14px; }
+.blog-post td{ padding:10px 14px; border-bottom:1px solid var(--border); vertical-align:top; color:var(--text-muted); }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "What is text to pay? How it works for trades businesses",
+  "description": "What is text to pay? A plain-English guide for trades: how a payment link by text works, what your customer sees, the rules, and a checklist.",
+  "url": "https://truelineit.com/blog/what-is-text-to-pay",
+  "mainEntityOfPage": "https://truelineit.com/blog/what-is-text-to-pay",
+  "image": "https://truelineit.com/og-image-trades.jpg",
+  "author": {
+    "@type": "ProfessionalService",
+    "@id": "https://truelineit.com/#organization",
+    "name": "Trueline IT",
+    "logo": "https://truelineit.com/logo-512.png"
+  },
+  "publisher": {
+    "@id": "https://truelineit.com/#organization"
+  },
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03"
+}
+</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://truelineit.com"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://truelineit.com/blog"}, {"@type": "ListItem", "position": 3, "name": "What Is Text to Pay?", "item": "https://truelineit.com/blog/what-is-text-to-pay"}]}</script>
+
+<meta property="og:image" content="https://truelineit.com/assets/og/blog-what-is-text-to-pay.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Trueline IT card: What is text to pay? How it works for trades businesses" />
+<meta property="og:site_name" content="Trueline IT" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="What Is Text to Pay? How It Works for Trades | Trueline IT" />
+<meta name="twitter:description" content="What is text to pay? A plain-English guide for trades: how a payment link by text works, what your customer sees, the rules, and a checklist." />
+<meta name="twitter:image" content="https://truelineit.com/assets/og/blog-what-is-text-to-pay.jpg" />
+<meta name="twitter:image:alt" content="Trueline IT card: What is text to pay? How it works for trades businesses" />
+<meta name="robots" content="index, follow" />
+    <script>
+      // Capture GCLID from the URL parameters for Server-Side Offline Conversions
+      const urlParamsAuth = new URLSearchParams(window.location.search);
+      const gclid = urlParamsAuth.get('gclid');
+      if (gclid) {
+          sessionStorage.setItem('google_ads_gclid', gclid);
+      }
+    </script>
+
+
+<script type="text/javascript">if(window.__tlProd&&window.__tlConsent!=='denied')(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window, document, "clarity", "script", "ywo318ii9u");</script>
+<link rel="preload" href="/assets/fonts/tl-dm-sans-latin-v17.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/fraunces-latin-v38.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/fraunces-italic-latin-v38.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css?v=a581551eaa">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is text to pay?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Text to pay means you send the invoice as a text message with a payment link. Your customer taps the link, sees the amount and pays by card on their phone. There is no app to download and no account to create. For a trades business, it means the bill can go out before you leave the driveway."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How does text to pay work?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "You finish the job and send a text with a link to a secure payment page. The customer opens it, checks the invoice and enters a card. The card processor takes the payment and the money is paid out to your account. If the invoice stays unpaid, one polite reminder goes out."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What does the customer see?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The customer sees a short text from your business with a link. The link opens a payment page with your business name, what the job was and the amount. They type their card details on that page and get a receipt. They never have to read a card number out loud or mail a cheque."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why do trades businesses use text to pay?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Because chasing payment costs time you don’t bill for. A paper invoice waits in a truck, an emailed one sits in an inbox, and a cheque arrives when the customer remembers. A text is where your customer already reads you, so the bill gets seen while the job is still fresh in their mind."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is text to pay safe for your customers?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It can be, if the link opens a secure payment page run by a card processor. The customer types the card number on that page, not in a text, and your business never needs to see it. Name your business at the start of every text so customers know it is you and not a scam."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do you need permission to text an invoice?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "In Canada, a text that only completes or confirms a job the customer already agreed to is one of the cases where the anti-spam law does not require consent. It must still say who it is from and give a way to unsubscribe. Add a sales pitch and different rules can apply. This is general information, not legal advice."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How does text to pay compare with other ways to get paid?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Text to pay sits between a card reader on site and an emailed invoice. A card reader needs the customer there with a card in hand. An email can be missed. A text reaches the customer’s phone, and they can pay later the same day if they are not home when you finish."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What if the customer doesn’t pay right away?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Send one short reminder a few days later, with the same link. Keep it friendly and factual: who you are, which job, and the link. Often the first text just got buried. If it is still unpaid after that, switch to your normal overdue invoice process and call them."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "When is text to pay not the right fit?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "If your field-service software already sends card payment links, you may not need a second system. Text to pay is also not financing or collections. It is for jobs where the customer owes a set amount and is happy to pay by card once the work is done."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What should you check before you start?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Check who writes and approves the text, which number it comes from, how card fees work and how payments reach your account. Then send a test invoice to your own phone and pay it, so you see exactly what your customer will see."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does my customer need an app to pay by text?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. The link opens a payment page in the phone’s web browser. The customer enters a card and pays. There is nothing to download and no login."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Who pays the card processing fees?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Card processing fees are charged by the card processor and are separate from any monthly fee. Ask for the rate before you start, so you know what each payment costs you."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I send the payment link while I am still on site?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. That is when it works best. The customer is home, the work is in front of them, and they can pay before you pull away."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Will customers think the link is a scam?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Not if the text names your business first, arrives right after the job and links to a page with your name and the invoice amount. Never ask for card details by text."
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body class="audience-trades">
+<a class="skip-link" href="#main">Skip to content</a>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-W663FFHP"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+<nav class="tl-nav" aria-label="Primary">
+  <a href="/" class="nav-logo" aria-label="Trueline IT home">Trueline<span>.</span>IT</a>
+  <div class="nav-links">
+    <details class="nav-services">
+      <summary>Services</summary>
+      <div class="nav-services-menu">
+        <div class="nav-services-group" data-audience="trades" role="group" aria-labelledby="nav-group-trades">
+          <p class="nav-services-label" id="nav-group-trades">Trades & Contractors</p>
+          <a class="nav-services-sub" href="/missed-call-text-back">Missed-Call Text-Back</a>
+          <a class="nav-services-sub" href="/ai-receptionist">AI Receptionist</a>
+          <a class="nav-services-sub" href="/quote-follow-up-win-back">Quote Follow-Up</a>
+          <a class="nav-services-sub" href="/website-chat-to-text">Website Chat</a>
+          <a class="nav-services-sub" href="/text-to-pay">Text-to-Pay</a>
+          <a class="nav-services-sub" href="/contractor-websites">Contractor Websites</a>
+          <a class="nav-services-sub" href="/google-review-requests">Google Review Requests</a>
+          <a class="nav-services-sub" href="/lead-follow-up">Lead Follow-Up</a>
+          <a class="nav-services-sub" href="/speed-to-lead">Speed-to-Lead</a>
+          <a class="nav-services-sub" href="/crm-setup">CRM Setup</a>
+          <a class="nav-services-sub" href="/custom-dashboards">Custom Dashboards</a>
+          <a class="nav-services-sub" href="/overdue-invoice-reminders">Overdue Invoice Reminders</a>
+          <a class="nav-services-sub" href="/ai-estimate-drafts">AI Estimate Drafts</a>
+          <a class="nav-services-sub" href="/job-scheduling-dispatch">Job Scheduling &amp; Dispatch</a>
+          <a class="nav-services-sub" href="/google-business-profile-optimization">Google Business Profile</a>
+        </div>
+        <div class="nav-services-group" data-audience="salons" role="group" aria-labelledby="nav-group-salons">
+          <p class="nav-services-label" id="nav-group-salons">Salons & Clinics</p>
+          <a class="nav-services-sub" href="/ai-receptionist-for-salons">AI Receptionist</a>
+          <a class="nav-services-sub" href="/google-review-requests-for-salons">Google Review Requests</a>
+          <a class="nav-services-sub" href="/appointment-reminders-for-salons">Appointment Reminders</a>
+          <a class="nav-services-sub" href="/speed-to-lead-for-salons">Speed-to-Lead</a>
+          <a class="nav-services-sub" href="/website-chat-for-salons">Website Chat</a>
+          <a class="nav-services-sub" href="/google-business-profile-for-salons">Google Business Profile</a>
+          <a class="nav-services-sub" href="/lead-follow-up-for-salons">Lead Follow-Up</a>
+        </div>
+        <div class="nav-services-group" data-audience="professional" role="group" aria-labelledby="nav-group-professional">
+          <p class="nav-services-label" id="nav-group-professional">Professional Services</p>
+          <a class="nav-services-sub" href="/ai-governance">AI Governance</a>
+          <a class="nav-services-sub" href="/fractional-ai-officer">Fractional Chief AI Officer</a>
+          <a class="nav-services-sub" href="/ai-support-agent">AI Support Agent</a>
+          <a class="nav-services-sub" href="/document-automation">Document Automation</a>
+          <a class="nav-services-sub" href="/inbox-management">Inbox Management</a>
+          <a class="nav-services-sub" href="/google-business-profile-for-professionals">Google Business Profile</a>
+        </div>
+        <div class="nav-services-group" data-audience="property-managers" role="group" aria-labelledby="nav-group-property-managers">
+          <p class="nav-services-label" id="nav-group-property-managers">Property Managers</p>
+          <a class="nav-services-sub" href="/ai-contract-review-for-property-managers">AI Contract Review</a>
+          <a class="nav-services-sub" href="/accounts-payable-automation-for-property-managers">Accounts Payable Automation</a>
+          <a class="nav-services-sub" href="/job-scheduling-dispatch-for-property-managers">Job Scheduling &amp; Dispatch</a>
+          <a class="nav-services-sub" href="/ai-concierge-for-property-managers">AI Concierge</a>
+          <a class="nav-services-sub" href="/google-business-profile-for-property-managers">Google Business Profile</a>
+          <a class="nav-services-sub" href="/speed-to-lead-for-property-managers">Speed-to-Lead</a>
+          <a class="nav-services-sub" href="/appointment-reminders-for-property-managers">Appointment Reminders</a>
+        </div>
+      </div>
+    </details>
+    <a href="/free-tools" class="nav-blog">Free Tools</a>
+  </div>
+  <a href="tel:+16473605774" class="nav-cta" aria-label="Call (647) 360-5774" onclick="window.dataLayer=window.dataLayer||[];window.dataLayer.push({event:'click_to_call'});">Call (647) 360-5774</a>
+</nav>
+<main id="main" tabindex="-1">
+<nav aria-label="Breadcrumb" style="max-width:1100px;margin:0 auto;padding:14px 5%;font-size:.9rem;color:#5a6a8a;"><a href="/" style="color:#2563eb;">Home</a> &rsaquo; <a href="/blog" style="color:#2563eb;">Blog</a> &rsaquo; <span aria-current="page">What Is Text to Pay?</span></nav>
+
+<section class="blog-hero">
+  <h1>What is text to pay? How it works for trades businesses</h1>
+  <div class="blog-meta">Published December 3, 2026 | By Trueline IT | 6-minute read</div>
+</section>
+
+<section class="blog-container">
+  <article class="blog-post">
+<p><strong>Quotable definition:</strong> Text to pay is a way to get paid by sending your customer a text with a secure payment link. They tap the link and pay the invoice by card on their phone, with no app and no login.</p>
+<h2>What is text to pay?</h2>
+<p class="answer">Text to pay means you send the invoice as a text message with a payment link. Your customer taps the link, sees the amount and pays by card on their phone. There is no app to download and no account to create. For a trades business, it means the bill can go out before you leave the driveway.</p>
+<h2>How does text to pay work?</h2>
+<p class="answer">You finish the job and send a text with a link to a secure payment page. The customer opens it, checks the invoice and enters a card. The card processor takes the payment and the money is paid out to your account. If the invoice stays unpaid, one polite reminder goes out.</p>
+<div class="asset"><h3>The four steps</h3><ol><li><strong>Job done.</strong> You finish the work on site.</li><li><strong>Link texted.</strong> The customer gets a text that names your business and links to the invoice.</li><li><strong>Customer pays.</strong> They tap the link and pay by card on their phone.</li><li><strong>You get paid.</strong> The processor pays out to your account. Unpaid invoices get one reminder.</li></ol></div>
+<h2>What does the customer see?</h2>
+<p class="answer">The customer sees a short text from your business with a link. The link opens a payment page with your business name, what the job was and the amount. They type their card details on that page and get a receipt. They never have to read a card number out loud or mail a cheque.</p>
+<div class="sample"><p class="label">Sample text, made-up business</p><p>Ridgeview Electric: Hi Dana, thanks for having us out today. Your invoice for the panel repair is ready: Pay invoice › Reply STOP to opt out.</p></div>
+<p>The text names the business first, says what the invoice is for and gives one link. It does not ask for card details by text. The opt-out line is there because texting rules expect a way to stop messages.</p>
+<h2>Why do trades businesses use text to pay?</h2>
+<p class="answer">Because chasing payment costs time you don’t bill for. A paper invoice waits in a truck, an emailed one sits in an inbox, and a cheque arrives when the customer remembers. A text is where your customer already reads you, so the bill gets seen while the job is still fresh in their mind.</p>
+<p>Late payment is common. In an Intuit QuickBooks survey of 2,487 US small businesses in January 2025, more than half (56%) said they were owed money on unpaid invoices. Source: <a href="https://quickbooks.intuit.com/r/small-business-data/small-business-late-payments-report-2025/" rel="noopener" target="_blank">Intuit QuickBooks, 2025 Small Business Late Payments Report</a>.</p>
+<h2>Is text to pay safe for your customers?</h2>
+<p class="answer">It can be, if the link opens a secure payment page run by a card processor. The customer types the card number on that page, not in a text, and your business never needs to see it. Name your business at the start of every text so customers know it is you and not a scam.</p>
+<div class="asset"><h3>Safety checklist</h3><ul><li><strong>Secure page.</strong> The link opens an https payment page from a known card processor.</li><li><strong>Your name first.</strong> Every text starts with your business name.</li><li><strong>No card numbers by text.</strong> Never ask a customer to text or say their card number.</li><li><strong>Expected timing.</strong> Send the link right after the job, when the customer is expecting it.</li><li><strong>A receipt.</strong> The customer gets a receipt after paying.</li></ul></div>
+<h2>Do you need permission to text an invoice?</h2>
+<p class="answer">In Canada, a text that only completes or confirms a job the customer already agreed to is one of the cases where the anti-spam law does not require consent. It must still say who it is from and give a way to unsubscribe. Add a sales pitch and different rules can apply. This is general information, not legal advice.</p>
+<p>The exception is in section 6(6) of <a href="https://laws-lois.justice.gc.ca/eng/acts/E-1.6/FullText.html" rel="noopener" target="_blank">Canada’s Anti-Spam Legislation</a>. In the US, the Telephone Consumer Protection Act covers texts sent with automated systems, and carriers have their own rules, so check with your provider. For more on texting customers, read <a href="/blog/can-i-text-my-customers">can I text my customers?</a></p>
+<h2>How does text to pay compare with other ways to get paid?</h2>
+<p class="answer">Text to pay sits between a card reader on site and an emailed invoice. A card reader needs the customer there with a card in hand. An email can be missed. A text reaches the customer’s phone, and they can pay later the same day if they are not home when you finish.</p>
+<div class="table-scroll" tabindex="0" role="region" aria-label="Ways to get paid compared"><table><thead><tr><th>Way to get paid</th><th>What the customer does</th><th>Watch for</th></tr></thead><tbody><tr><td><strong>Cheque or cash</strong></td><td>Pays on site or mails a cheque.</td><td>Waiting, trips to the bank, no record unless you write one.</td></tr><tr><td><strong>Card reader on site</strong></td><td>Taps or inserts a card while you are there.</td><td>The customer has to be home with a card.</td></tr><tr><td><strong>Emailed invoice</strong></td><td>Opens the email and pays online.</td><td>It can sit unread or land in spam.</td></tr><tr><td><strong>Text to pay</strong></td><td>Taps the link in a text and pays by card.</td><td>The text must name your business so it is trusted.</td></tr></tbody></table></div>
+<h2>What if the customer doesn’t pay right away?</h2>
+<p class="answer">Send one short reminder a few days later, with the same link. Keep it friendly and factual: who you are, which job, and the link. Often the first text just got buried. If it is still unpaid after that, switch to your normal overdue invoice process and call them.</p>
+<div class="sample"><p class="label">Sample reminder, made-up business</p><p>Ridgeview Electric: Hi Dana, a quick reminder that your invoice for the panel repair is still open: Pay invoice › Reply STOP to opt out.</p></div>
+<p>For what to say after that, see <a href="/blog/how-to-send-an-overdue-invoice-reminder">how to send an overdue invoice reminder</a>.</p>
+<h2>When is text to pay not the right fit?</h2>
+<p class="answer">If your field-service software already sends card payment links, you may not need a second system. Text to pay is also not financing or collections. It is for jobs where the customer owes a set amount and is happy to pay by card once the work is done.</p>
+<h2>What should you check before you start?</h2>
+<p class="answer">Check who writes and approves the text, which number it comes from, how card fees work and how payments reach your account. Then send a test invoice to your own phone and pay it, so you see exactly what your customer will see.</p>
+<div class="asset"><h3>Setup checklist</h3><ul><li><strong>Wording you approve.</strong> Your business name first, the job, one link, an opt-out line.</li><li><strong>The sending number.</strong> A separate number for your business, so your main line stays open.</li><li><strong>Card fees.</strong> Card processing fees are separate. Ask the processor for the rate.</li><li><strong>Payouts.</strong> How and when money reaches your bank account.</li><li><strong>One reminder.</strong> When it goes out, and that it stops once the invoice is paid.</li><li><strong>A test.</strong> Send an invoice to yourself and pay it.</li></ul></div>
+<h2>Frequently asked questions</h2>
+<h3>Does my customer need an app to pay by text?</h3>
+<p class="answer">No. The link opens a payment page in the phone’s web browser. The customer enters a card and pays. There is nothing to download and no login.</p>
+<h3>Who pays the card processing fees?</h3>
+<p class="answer">Card processing fees are charged by the card processor and are separate from any monthly fee. Ask for the rate before you start, so you know what each payment costs you.</p>
+<h3>Can I send the payment link while I am still on site?</h3>
+<p class="answer">Yes. That is when it works best. The customer is home, the work is in front of them, and they can pay before you pull away.</p>
+<h3>Will customers think the link is a scam?</h3>
+<p class="answer">Not if the text names your business first, arrives right after the job and links to a page with your name and the invoice amount. Never ask for card details by text.</p>
+<div class="inline-cta">
+<p>Get paid on site instead of chasing invoices. Text the link before you leave the driveway.</p>
+<a class="btn-primary" href="/text-to-pay">See how Text-to-Pay works</a>
+</div>
+<div class="related-links" style="margin-top:2rem;padding:1.5rem;background:#f0f4ff;border-radius:8px;"><p style="font-weight:600;color:#1a2744;margin-bottom:0.75rem;">Keep reading:</p><ul style="color:#2563eb;line-height:2;margin-left:1.2rem;"><li><a href="/blog/how-to-send-an-overdue-invoice-reminder">How to send an overdue invoice reminder</a></li><li><a href="/blog/can-i-text-my-customers">Can I text my customers? Texting rules for trades</a></li></ul></div>
+<h2 id="sources" style="font-size:1.25rem">Sources</h2>
+<ul>
+<li><a href="https://quickbooks.intuit.com/r/small-business-data/small-business-late-payments-report-2025/" rel="noopener" target="_blank">Intuit QuickBooks, 2025 Small Business Late Payments Report</a></li>
+<li><a href="https://laws-lois.justice.gc.ca/eng/acts/E-1.6/FullText.html" rel="noopener" target="_blank">Government of Canada, Canada’s Anti-Spam Legislation (S.C. 2010, c. 23), section 6</a></li>
+<li><a href="https://www.law.cornell.edu/uscode/text/47/227" rel="noopener" target="_blank">47 U.S. Code § 227, Telephone Consumer Protection Act (Legal Information Institute)</a></li>
+</ul>
+</article>
+</section>
+
+</main>
+
+<aside class="sticky-mobile-cta" aria-label="Call Trueline IT">
+  <a href="tel:+16473605774" onclick="window.dataLayer=window.dataLayer||[];window.dataLayer.push({event:'click_to_call'});">Call (647) 360-5774</a>
+  <span>Cancel anytime. No contracts, no cancellation fees.</span>
+</aside>
+
+<footer class="site-footer">
+  <div class="footer-brand">
+    <a href="/" class="footer-logo" aria-label="Trueline IT home">Trueline<span>.</span>IT</a>
+    <p class="footer-tagline">Phone and AI help for trades and contractors, salons and clinics, professional firms and property managers.</p>
+  </div>
+  <div class="footer-primary">
+    <p class="footer-contact"><a href="tel:+16473605774" onclick="window.dataLayer=window.dataLayer||[];window.dataLayer.push({event:'click_to_call'});">(647) 360-5774</a><!--email_off--><a href="mailto:hello@truelineit.com">hello@truelineit.com</a><!--/email_off--></p>
+    <p class="footer-contact footer-links"><a href="/about">About</a><a href="/blog">Blog</a><a href="/free-tools">Free Tools</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a></p>
+  </div>
+  <div class="footer-meta">
+    <p class="footer-address">1250 Brant Street, Suite 400, Burlington, ON L7P 1X8</p>
+    <p class="footer-copy">© 2026 Trueline IT. All rights reserved.</p>
+  </div>
+</footer>
+
+</body>
+</html>
