@@ -43,6 +43,12 @@ You're on a job or driving between jobs when the phone rings. A caller who gets 
 
 One job kept covers the $149/mo, if that job is worth more than $149 to you.
 
+### Text-back or receptionist?
+
+**Pick text-back** if you want to call callers back yourself. Missed callers get a text, and you get an alert when they reply.
+
+**Pick a receptionist** if you want someone to answer the call. [See the AI Receptionist →](/ai-receptionist)
+
 ## What are your missed calls worth?
 
 Move the sliders or type your own numbers. The starting numbers are example inputs you can change.
@@ -271,6 +277,9 @@ $149/mo + $199 one-time setup. We build it and switch it on — you run nothing.
 | --- | --- | --- |
 | Who runs it | You sign up and run the tool yourself | We build it and run it for you |
 | Price | Depends on the tool you pick | $149/mo + $199 setup |
+| Who follows up | You write and manage the reply texts, then call the caller back | We build the texts and you approve the wording. You call the caller back. |
+| Cost of doing nothing | A caller who gets voicemail often calls the next name on Google. That keeps happening until you set up the tool and switch it on. | The same, until we switch it on for you. Try the calculator above to see what your missed calls are worth. |
+| How you are told when a caller replies | Depends on the tool you pick | A text alert to you, so you know who called |
 
 ## How much does it cost per month for a plumber?
 
