@@ -45,6 +45,8 @@ Plain-English guides for trades, home services and professional firms
 
 - ### [Can I Text My Customers? Texting Rules for Trades](/blog/can-i-text-my-customers) Can you text your customers? Canada’s anti-spam rules in plain English for trades: consent, missed-call replies, quotes, invoices and opt-outs.[Read the post →](/blog/can-i-text-my-customers)
 
+- ### [Job Scheduling and Dispatch Software: A Practical Guide](/blog/job-scheduling-dispatch-software) What job scheduling and dispatch software does: how it cuts phone tag, what to look for, and how trades and property managers use it.[Read the post →](/blog/job-scheduling-dispatch-software)
+
 ## For salons and clinics
 
 - ### [AI Receptionist for Salons: What It Does](/blog/ai-receptionist-for-salons) What an AI receptionist does for a salon or clinic: how it takes booking calls while you are with a client, and a checklist of what to look for.[Read the post →](/blog/ai-receptionist-for-salons)
@@ -58,6 +60,10 @@ Plain-English guides for trades, home services and professional firms
 - ### [What Is Accounts Payable Automation? A Property Manager Guide](/blog/what-is-accounts-payable-automation) What accounts payable automation is for property managers: how a vendor invoice moves to payment, what to check before you start, and the risks to avoid.[Read the post →](/blog/what-is-accounts-payable-automation)
 
 - ### [What Is AI Contract Review? A Property Manager Guide](/blog/what-is-ai-contract-review) What AI contract review is for property managers: how it flags clauses in leases and vendor contracts in plain English, what to check first, and its limits.[Read the post →](/blog/what-is-ai-contract-review)
+
+- ### [AI Concierge vs AI Receptionist: What's the Difference?](/blog/ai-concierge-vs-ai-receptionist) AI concierge vs AI receptionist: what each one does, who it is for, and how to choose. A plain-English comparison for property managers and trades.[Read the post →](/blog/ai-concierge-vs-ai-receptionist)
+
+- ### [Job Scheduling and Dispatch Software: A Practical Guide](/blog/job-scheduling-dispatch-software) What job scheduling and dispatch software does: how it cuts phone tag, what to look for, and how trades and property managers use it.[Read the post →](/blog/job-scheduling-dispatch-software)
 
 ## AI policy, privacy and client data
 

@@ -365,3 +365,9 @@ assets/og/blog-what-is-text-to-pay.jpg
 blog/can-i-text-my-customers.html
 blog/can-i-text-my-customers.md
 assets/og/blog-can-i-text-my-customers.jpg
+blog/ai-concierge-vs-ai-receptionist.html
+blog/ai-concierge-vs-ai-receptionist.md
+assets/og/blog-ai-concierge-vs-ai-receptionist.jpg
+blog/job-scheduling-dispatch-software.html
+blog/job-scheduling-dispatch-software.md
+assets/og/blog-job-scheduling-dispatch-software.jpg
