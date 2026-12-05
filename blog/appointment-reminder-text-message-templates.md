@@ -133,7 +133,7 @@ Hi Priya, a spot has opened at North Nail Salon tomorrow at 2:00. Reply YES to t
 
 After a no-show
 
-Hi Dan, we missed you today at Lakeside Heating. Would you like to rebook? Reply with a day that works. Reply STOP to opt out.
+Hi Dan, we missed you today at ACME Heating Co. Would you like to rebook? Reply with a day that works. Reply STOP to opt out.
 
 ## How do you set reminder texts up step by step?
 

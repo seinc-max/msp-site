@@ -290,7 +290,7 @@ Plumbers, HVAC, electricians, roofers, cleaners and landscapers, salons and clin
 
 ### What does my caller see?
 
-For example, a text from a separate text-back number within minutes: "Hi, this is Mike from Lakeside Heating. Sorry I missed your call. Reply here and I'll call you back the minute I'm free. Reply STOP to opt out." You approve the wording first.
+For example, a text from a separate text-back number within minutes: "Hi, this is Mike from ACME Heating Co. Sorry I missed your call. Reply here and I'll call you back the minute I'm free. Reply STOP to opt out." You approve the wording first.
 
 [Call (647) 360-5774](tel:+16473605774)
 

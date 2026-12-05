@@ -76,7 +76,7 @@ Glad that’s all sorted. If you’re happy with the work, a quick Google review
 
 Text, same day
 
-Hi Priya, it’s Lakeside Heating. Thanks again for today. If you have a minute, here is the link to leave a Google review: [link]. Reply STOP to opt out.
+Hi Priya, it’s ACME Heating Co. Thanks again for today. If you have a minute, here is the link to leave a Google review: [link]. Reply STOP to opt out.
 
 At checkout, salon or clinic
 

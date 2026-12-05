@@ -25,7 +25,7 @@ A good missed-call text is short and sounds like you. It names your business, sa
 
 Sample wording, made-up business
 
-Hi, this is Mike from Lakeside Heating. Sorry I missed your call. Reply here and I’ll call you back the minute I’m free. Reply STOP to opt out.
+Hi, this is Mike from ACME Heating Co. Sorry I missed your call. Reply here and I’ll call you back the minute I’m free. Reply STOP to opt out.
 
 ### Checklist: what a good missed-call text includes
 
@@ -70,11 +70,11 @@ Change the business name and wording to sound like you. Keep each one short.
 
 On a job
 
-Hi, this is Mike from Lakeside Heating. Sorry I missed your call, I’m on a job. Reply with what you need and I’ll call you back as soon as I’m out. Reply STOP to opt out.
+Hi, this is Mike from ACME Heating Co. Sorry I missed your call, I’m on a job. Reply with what you need and I’ll call you back as soon as I’m out. Reply STOP to opt out.
 
 After hours
 
-Hi, you’ve reached Lakeside Heating. We’re closed right now. Reply with your name and what you need, and we’ll get back to you first thing in the morning. If it is an emergency, call 911 or your local emergency number. Reply STOP to opt out.
+Hi, you’ve reached ACME Heating Co. We’re closed right now. Reply with your name and what you need, and we’ll get back to you first thing in the morning. If it is an emergency, call 911 or your local emergency number. Reply STOP to opt out.
 
 Salon or clinic
 
@@ -92,7 +92,7 @@ If you cannot call back for a few hours, send one line that says so: “Got your
 
 ## Worked example: one missed call, start to finish
 
-**Made-up business.** Lakeside Heating, a two-person crew.
+**Made-up business.** ACME Heating Co., a two-person crew.
 
 - 10:12 am: A homeowner calls while Mike is under a furnace. He cannot answer.
 
