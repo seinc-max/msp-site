@@ -81,7 +81,7 @@ If you run a salon or clinic, read [AI receptionist for salons](/blog/ai-recepti
 
 After-hours greeting, made-up business
 
-Thanks for calling Lakeside Heating. We’re closed right now. If this is a gas smell or carbon monoxide alarm, call 911 or your local emergency number instead. For a no-heat call or a leak, please give your name, address and number, and tell us what is happening. We’ll call you back as soon as we can.
+Thanks for calling ACME Heating Co. We’re closed right now. If this is a gas smell or carbon monoxide alarm, call 911 or your local emergency number instead. For a no-heat call or a leak, please give your name, address and number, and tell us what is happening. We’ll call you back as soon as we can.
 
 The greeting names the dangerous cases first and sends them to the right place. Then it takes details for the rest. Decide what you will call back overnight, and what waits for the morning.
 

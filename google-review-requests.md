@@ -21,17 +21,17 @@ Cancel anytime. No contracts, no cancellation fees.
 
 L
 
-Lakeside Plumbing
+ACME Heating Co.
 
 555-0100
 
 **Customer replied** · after the job
 
-Lakeside Plumbing: Thanks for choosing Lakeside Plumbing today, Sarah. How did we do today? Would you leave us a quick Google review? Leave a Google review › Reply STOP to opt out.4:31 PM
+ACME Heating Co.: Thanks for choosing ACME Heating Co. today, Sarah. How did we do today? Would you leave us a quick Google review? Leave a Google review › Reply STOP to opt out.4:31 PM
 
 Customer: Done! Thanks for coming out so fast.5:02 PM
 
-Lakeside Plumbing: Thank you, we really appreciate it.5:03 PM
+ACME Heating Co.: Thank you, we really appreciate it.5:03 PM
 
 *Just a sample. You approve the wording.*
 
@@ -83,7 +83,7 @@ A made-up plumbing business and customer. You approve the wording.
 
 Example new review
 
-Sarah · Lakeside Plumbing
+Sarah · ACME Heating Co.
 
 Fast and friendly. Thanks for coming out.
 
@@ -115,13 +115,13 @@ The best time to ask is right after the job, while the customer is happy.
 
 ### After a furnace repair
 
-You're the HVAC tech. The heat is back on. The text goes out: Hi Priya, it's Lakeside Heating. How did we do today? Would you leave us a quick Google review? [link] Reply STOP to opt out.
+You're the HVAC tech. The heat is back on. The text goes out: Hi Priya, it's ACME Heating Co. How did we do today? Would you leave us a quick Google review? [link] Reply STOP to opt out.
 
 The same ask goes out after a plumber's drain call, an electrician's panel job, a roofer's leak repair, or a cleaner's visit.
 
 ### After a drain call
 
-You're the plumber. The drain runs clear. The text goes out: Hi Dan, it's Lakeside Plumbing. How did we do today? Would you leave us a quick Google review? [link] Reply STOP to opt out.
+You're the plumber. The drain runs clear. The text goes out: Hi Dan, it's ACME Heating Co. How did we do today? Would you leave us a quick Google review? [link] Reply STOP to opt out.
 
 You mark each finished job done in the shared list agreed at setup, and the request goes out from that.
 

@@ -63,9 +63,9 @@ If you run a salon or clinic, read [AI receptionist for salons](/blog/ai-recepti
 
 The caller hears a voice that answers in your business name, says it is an AI assistant, and asks a few short questions. It then tells the caller what happens next. Here is a made-up call so you can judge the tone.
 
-**Made-up call, Lakeside Heating.**
+**Made-up call, ACME Heating Co.**
 
-**AI:** Thanks for calling Lakeside Heating. I’m an AI assistant. The team is out on jobs right now. Can I get your name?
+**AI:** Thanks for calling ACME Heating Co. I’m an AI assistant. The team is out on jobs right now. Can I get your name?
 
 **Caller:** Sam.
 

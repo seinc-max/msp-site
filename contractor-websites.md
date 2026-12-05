@@ -19,9 +19,9 @@ Cancel anytime. No contracts, no cancellation fees.
 
 Sample build Roofing homepage
 
-lakesideroofing.example
+acmeheating.example
 
-LR Lakeside Roofing
+LR ACME Heating Co.
 Services Reviews Areas
 Call 222-333-4444
 
@@ -34,7 +34,7 @@ Call 222-333-4444
 **New roofs**Shingle and metal.
 **Gutters**Cleaned and fixed.
 
-LR Lakeside Roofing
+LR ACME Heating Co.
 
 Roof leaking? We'll fix it right.
 
