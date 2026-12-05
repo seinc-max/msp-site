@@ -63,7 +63,7 @@ Count the hours you spent last week only on lining up jobs and confirming times.
 
 Just a sample. The business and the jobs are made up.
 
-**A made-up morning.** Cedar Home Services has three jobs: an 8 AM furnace repair for Crew A, an 11 AM drain clearing for Crew B, and a 2 PM estimate for Crew A. Each crew can already see the address for their next job in the schedule, so the owner is not calling them between stops.
+**A made-up morning.** ACME Home Services has three jobs: an 8 AM furnace repair for Crew A, an 11 AM drain clearing for Crew B, and a 2 PM estimate for Crew A. Each crew can already see the address for their next job in the schedule, so the owner is not calling them between stops.
 
 ## Frequently asked questions
 

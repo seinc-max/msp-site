@@ -36,7 +36,7 @@ First check-in, made-up business
 
 **Subject:** Your furnace replacement quote
 
-Hi Mark, it’s Tony from Cedar Ridge Heating. Just checking in on the furnace replacement quote I sent on Tuesday. Any questions I can answer? You can reply here or call me on [your phone number].
+Hi Mark, it’s Tony from ACME Heating Co. Just checking in on the furnace replacement quote I sent on Tuesday. Any questions I can answer? You can reply here or call me on [your phone number].
 
 Second check-in
 
@@ -58,7 +58,7 @@ Canada’s anti-spam law covers commercial texts and emails. Each message should
 
 Sample text, made-up business
 
-Hi Mark, it’s Tony from Cedar Ridge Heating. Just checking in on the furnace replacement quote I sent last week. Any questions I can answer? Reply STOP to opt out.
+Hi Mark, it’s Tony from ACME Heating Co. Just checking in on the furnace replacement quote I sent last week. Any questions I can answer? Reply STOP to opt out.
 
 ## What if the customer still does not reply?
 

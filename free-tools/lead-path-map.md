@@ -136,7 +136,7 @@ The map has no score on purpose. It is a list of what to check, not a grade.
 
 ## Worked example
 
-**Made-up business.** Maple Ridge Plumbing ticks five channels and answers like this:
+**Made-up business.** ACME Plumbing ticks five channels and answers like this:
 
 | Channel | Who sees it | Same-day reply |
 | --- | --- | --- |

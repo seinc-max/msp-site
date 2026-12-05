@@ -29,7 +29,7 @@ Canada’s anti-spam law covers commercial texts and emails. Each message should
 
 Reminder text, made-up salon
 
-Hi Maya, it’s North Nail Salon. Reminder: gel set tomorrow at 2 PM. Reply C to confirm or R to pick a new time. Reply STOP to opt out.
+Hi Maya, it’s ACME Nail Salon. Reminder: gel set tomorrow at 2 PM. Reply C to confirm or R to pick a new time. Reply STOP to opt out.
 
 If the client replies R
 
@@ -37,7 +37,7 @@ No problem, Maya. What day works better? Reply with a day and a time, and we wil
 
 Clinic version, made-up clinic
 
-Hi Sam, it’s Lakeview Physio. Reminder: your visit tomorrow at 9:30 AM. Reply C to confirm or R to pick a new time. Reply STOP to opt out.
+Hi Sam, it’s ACME Physio. Reminder: your visit tomorrow at 9:30 AM. Reply C to confirm or R to pick a new time. Reply STOP to opt out.
 
 ### Checklist: cutting no-shows
 
@@ -96,11 +96,11 @@ No problem, Maya. What day works better? Reply with a day and a time, and we wil
 
 Offering a freed slot to the waitlist
 
-Hi Sam, a spot has opened up tomorrow at 10:30 at Lakeview Physio. Reply YES if you would like it, and we’ll hold it for you for the next hour.
+Hi Sam, a spot has opened up tomorrow at 10:30 at ACME Physio. Reply YES if you would like it, and we’ll hold it for you for the next hour.
 
 After a no-show
 
-Hi Maya, we missed you today at North Nail Salon. Would you like to rebook? Reply with a day that works. Reply STOP to opt out.
+Hi Maya, we missed you today at ACME Nail Salon. Would you like to rebook? Reply with a day that works. Reply STOP to opt out.
 
 ## Should you charge a deposit or a late-cancel fee?
 

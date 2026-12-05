@@ -17,9 +17,9 @@ Fill your week and send your crews without phone tag.
 
 Cancel anytime. No contracts, no cancellation fees.
 
-C
+A
 
-Cedar Home Services
+ACME Home Services
 
 Sample schedule for today
 
@@ -73,7 +73,7 @@ Here is how a day can look on one schedule. It is an example with made-up jobs.
 
 Example
 
-### Sample Home Services · today
+### ACME Home Services · today
 
 #### Crew A
 

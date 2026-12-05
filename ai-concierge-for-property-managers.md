@@ -19,9 +19,9 @@ Give your residents quick answers and your team a quieter day.
 
 Cancel anytime. No contracts, no cancellation fees.
 
-M
+A
 
-Maple Row Apartments
+ACME Apartments
 
 Sample concierge log
 
@@ -75,13 +75,13 @@ Example
 
 Made-up property and made-up residents. The concierge answers questions and takes maintenance requests.
 
-Maple Row Apartments
+ACME Apartments
 
 Sample AI concierge chat
 
 What are the gym hours?Resident
 
-Here are the gym hours for Maple Row Apartments.AI concierge · question answered
+Here are the gym hours for ACME Apartments.AI concierge · question answered
 
 My faucet in 3B is dripping.Resident
 

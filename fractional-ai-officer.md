@@ -99,7 +99,7 @@ A made-up firm. It shows the kind of written check a fractional AI officer can h
 
 Example
 
-Sample Accounting Co. · sample month-end check
+ACME Accounting · sample month-end check
 
 **Where staff used AI this month:** drafting client emails and summarizing meetings.
 

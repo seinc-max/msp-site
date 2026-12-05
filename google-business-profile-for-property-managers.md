@@ -17,9 +17,9 @@ Show up on Google Maps with details your callers can trust.
 
 Cancel anytime. No contracts, no cancellation fees.
 
-M
+A
 
-Maple Row Property Management
+ACME Property Management
 
 Sample Google Business Profile
 
@@ -77,7 +77,7 @@ Made-up business. Old details on the left, current details on the right.
 
 ### Before: out of date
 
-Maple Row Property Management
+ACME Property Management
 
 Hours
 
@@ -93,7 +93,7 @@ Last year's details
 
 ### After: current
 
-Maple Row Property Management
+ACME Property Management
 
 Hours
 

@@ -19,19 +19,19 @@ Turn great visits into reviews that bring you new clients.
 
 Cancel anytime. No contracts, no cancellation fees.
 
-N
+A
 
-North Nail Salon
+ACME Nail Salon
 
 555-0100
 
 **Client replied** · after the visit
 
-North Nail Salon: Thanks for coming in today, Maya. How was your visit today? Would you leave us a quick Google review? Leave a Google review › Reply STOP to opt out.4:31 PM
+ACME Nail Salon: Thanks for coming in today, Maya. How was your visit today? Would you leave us a quick Google review? Leave a Google review › Reply STOP to opt out.4:31 PM
 
 Client: Done! I love them.5:02 PM
 
-North Nail Salon: Thank you, Maya. See you next time. – Jess5:03 PM
+ACME Nail Salon: Thank you, Maya. See you next time. – Jess5:03 PM
 
 *Just a sample. You approve the wording.*
 
@@ -99,11 +99,11 @@ Example timeline. Made-up business.
 
 ### After a nail appointment
 
-You finish the set. The text goes out: Hi Maya, it's North Nail Salon. How was your visit today? Would you leave us a quick Google review? [link] Reply STOP to opt out.
+You finish the set. The text goes out: Hi Maya, it's ACME Nail Salon. How was your visit today? Would you leave us a quick Google review? [link] Reply STOP to opt out.
 
 ### After a haircut or a fade
 
-You finish the cut. The text goes out: Hi Leah, it's Main Street Hair. How was your visit today? Would you leave us a quick Google review? [link] Reply STOP to opt out.
+You finish the cut. The text goes out: Hi Leah, it's ACME Hair Salon. How was your visit today? Would you leave us a quick Google review? [link] Reply STOP to opt out.
 
 ### After a clinic visit or a class
 
@@ -170,7 +170,7 @@ Example
 
 ### A new Google review
 
-Maya, North Nail Salon Loved my gel set. Thank you, Jess!
+Maya, ACME Nail Salon Loved my gel set. Thank you, Jess!
 
 Example
 

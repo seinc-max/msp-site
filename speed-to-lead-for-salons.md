@@ -19,9 +19,9 @@ Win the new client because you answered first.
 
 Cancel anytime. No contracts, no cancellation fees.
 
-N
+A
 
-North Nail Salon
+ACME Nail Salon
 
 Sample first reply
 
@@ -31,7 +31,7 @@ To: Dana · sent 2:06 PM
 
 Your appointment request
 
-Hi Dana, this is North Nail Salon. We got your request. What day works for you to come in?
+Hi Dana, this is ACME Nail Salon. We got your request. What day works for you to come in?
 
 *Just a sample first reply. The business and the person are made up.*
 
@@ -99,7 +99,7 @@ Example
 
 New web request · Dana · 2:04 PM I'd like to book a visit.
 
-First reply · 2:06 PM Hi Dana, this is North Nail Salon. We got your request. What day works for you to come in?
+First reply · 2:06 PM Hi Dana, this is ACME Nail Salon. We got your request. What day works for you to come in?
 
 Dana Saturday morning, please.
 

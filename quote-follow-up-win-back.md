@@ -19,19 +19,19 @@ Win the jobs you've already done the work to quote.
 
 Cancel anytime. No contracts, no cancellation fees.
 
-C
+A
 
-Cedar Ridge Heating
+ACME Heating Co.
 
 555-0100
 
 **Customer replied** · 7 days later
 
-Tony, Cedar Ridge Heating: Hi Mark, it's Tony from Cedar Ridge Heating. Just checking in on the furnace replacement quote I sent last week. Any questions I can answer? Reply STOP to opt out.Sent automatically · Tue 10:02 AM
+Tony, ACME Heating Co.: Hi Mark, it's Tony from ACME Heating Co. Just checking in on the furnace replacement quote I sent last week. Any questions I can answer? Reply STOP to opt out.Sent automatically · Tue 10:02 AM
 
 Customer: Yes, can you do it before the cold hits?10:40 AM
 
-Tony, Cedar Ridge Heating: I can. I'll call you today to pick a date. TonyYou sent this · 10:42 AM
+Tony, ACME Heating Co.: I can. I'll call you today to pick a date. TonyYou sent this · 10:42 AM
 
 *Just a sample. You approve the wording.*
 
@@ -93,13 +93,13 @@ Draft, waiting for your OK
 
 Open quote. Wording and timing you approve before anything goes out.
 
-Hi Mark, it's Tony from Cedar Ridge Heating. Just checking in on the furnace replacement quote I sent last week. Any questions I can answer? Reply STOP to opt out.
+Hi Mark, it's Tony from ACME Heating Co. Just checking in on the furnace replacement quote I sent last week. Any questions I can answer? Reply STOP to opt out.
 
 Example past-customer check-in
 
 Win-back text to someone you've worked for before.
 
-Hi Dana, it's Tony from Cedar Ridge Heating. Just checking in. Is there anything we can help with? Reply STOP to opt out.
+Hi Dana, it's Tony from ACME Heating Co. Just checking in. Is there anything we can help with? Reply STOP to opt out.
 
 Example business and customers. Only people who asked for a quote, or past customers, get a text.
 
