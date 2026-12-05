@@ -252,7 +252,7 @@ Plus a one-time $99 setup. Review requests plus a reply in your voice to every n
 
 **Cancel anytime.** No contracts, no cancellation fees.
 
-30-day money-back guarantee. If it's not right, tell us within 30 days of your first payment. We refund what you've paid us in your first 30 days, in full. No questions asked.
+30-day money-back guarantee. If it's not right, tell us within 30 days of your first payment. We refund what you've paid us in your first 30 days, in full.
 
 - Review request text after each finished job
 - One reminder to customers who don't respond
@@ -314,7 +314,7 @@ Cancel anytime. No contracts, no cancellation fees.
 
 ### Is there a money-back guarantee?
 
-30-day money-back guarantee. If it's not right, tell us within 30 days of your first payment. We refund what you've paid us in your first 30 days, in full. No questions asked.
+30-day money-back guarantee. If it's not right, tell us within 30 days of your first payment. We refund what you've paid us in your first 30 days, in full.
 
 [Call (647) 360-5774](tel:+16473605774)
 

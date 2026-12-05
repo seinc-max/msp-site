@@ -303,7 +303,7 @@ Done for you — we build it, train it on your business, and run it. Not softwar
 
 **Cancel anytime.** No contracts, no cancellation fees. Cancel by phone or email.
 
-30-day money-back guarantee. If it's not right, tell us within 30 days of your first payment. We refund what you've paid us in your first 30 days, in full. No questions asked.
+30-day money-back guarantee. If it's not right, tell us within 30 days of your first payment. We refund what you've paid us in your first 30 days, in full.
 
 - Answers after hours and on weekends on your current number
 
@@ -369,7 +369,7 @@ Cancel anytime. No contracts, no cancellation fees. You can cancel by phone or b
 
 ### Is there a money-back guarantee?
 
-30-day money-back guarantee. If it's not right, tell us within 30 days of your first payment. We refund what you've paid us in your first 30 days, in full. No questions asked.
+30-day money-back guarantee. If it's not right, tell us within 30 days of your first payment. We refund what you've paid us in your first 30 days, in full.
 
 ## Give callers an answer while you're with a client.
 

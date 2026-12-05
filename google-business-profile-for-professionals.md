@@ -189,7 +189,7 @@ You do. A person on your team reviews anything client-facing.
 
 ### Is there a money-back guarantee?
 
-Every monthly service has a 30-day money-back guarantee. If you are not happy, tell us within 30 days of your first payment. We refund what you've paid us in your first 30 days, in full. No questions asked.
+Every monthly service has a 30-day money-back guarantee. If you are not happy, tell us within 30 days of your first payment. We refund what you've paid us in your first 30 days, in full.
 
 ### Which details do you fix?
 
