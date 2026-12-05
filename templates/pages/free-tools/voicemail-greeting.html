@@ -226,7 +226,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <section class="tool-section">
 <h2>Worked example</h2>
 <div class="tool-example-box">
-<p><strong>Made-up business.</strong> Lakeside Heating and Cooling picks &ldquo;Trades and home services&rdquo;, hours &ldquo;Monday to Friday, 8 am to 5 pm&rdquo;, an emergency line, and a callback &ldquo;within 2 business hours&rdquo;.</p>
+<p><strong>Made-up business.</strong> ACME Heating Co. picks &ldquo;Trades and home services&rdquo;, hours &ldquo;Monday to Friday, 8 am to 5 pm&rdquo;, an emergency line, and a callback &ldquo;within 2 business hours&rdquo;.</p>
 <ul>
 <li>The main greeting names the business, says the team is on a job, asks for name, number and a short message, and gives the callback time.</li>
 <li>The after-hours greeting gives the hours and the emergency line.</li>
@@ -269,7 +269,7 @@ TL.mount({
   examples: [{ label: 'Small shop', values: { biz: 'Example Shop', hours: 'Monday to Friday, 9 am to 5 pm' } }, { label: 'Two-person crew', values: { biz: 'Example Crew', hours: 'Monday to Saturday, 7 am to 4 pm' } }],
   form: '#tool-form', out: '#tool-out', filename: 'voicemail-greetings', pageSize: 'letter',
   fields: [
-    { id: 'biz', type: 'text', label: 'Business name', maxlength: 60, placeholder: 'For example: Lakeside Heating and Cooling' },
+    { id: 'biz', type: 'text', label: 'Business name', maxlength: 60, placeholder: 'For example: ACME Heating Co.' },
     { id: 'kind', type: 'select', label: 'Type of business', value: 'trades', options: [{ v: 'trades', l: 'Trades and home services' }, { v: 'salon', l: 'Salon, spa or esthetics' }, { v: 'clinic', l: 'Clinic or practice' }, { v: 'pro', l: 'Professional firm (law, accounting, advice)' }, { v: 'other', l: 'Other' }] },
     { id: 'hours', type: 'text', label: 'Your hours', maxlength: 80, value: 'Monday to Friday, 8 am to 5 pm', hint: 'Written the way you would say it out loud.' },
     { id: 'reopen', type: 'text', label: 'When you next open (optional)', maxlength: 40, placeholder: 'For example: Monday at 8 am' },

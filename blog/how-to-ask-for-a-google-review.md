@@ -25,7 +25,7 @@ Glad that’s sorted. If you have a minute, a quick Google review would really h
 
 **By text**
 
-Hi Priya, it’s Lakeside Heating. How did we do today? Would you leave us a quick Google review? [link] Reply STOP to opt out.
+Hi Priya, it’s ACME Heating Co. How did we do today? Would you leave us a quick Google review? [link] Reply STOP to opt out.
 
 **By email**
 

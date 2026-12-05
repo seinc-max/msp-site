@@ -303,8 +303,7 @@ function businessName(text) {
   const names = [
     'Northside Heating & Cooling',
     'Northside Heating',
-    'Lakeside Plumbing',
-    'Lakeside Heating',
+    'ACME Heating Co.',
     'North Nail Salon',
     'Trueline IT text-back',
   ];
@@ -350,7 +349,7 @@ function replaceMockPhones(html) {
 }
 
 function listMessage(htmlInner) {
-  // "Mike, Lakeside Heating:" marks the outgoing side. The name stays in a
+  // "Mike, ACME Heating Co.:" marks the outgoing side. The name stays in a
   // screen-reader span so the visible SMS is the text itself.
   const owner = htmlInner.match(/^([^:\n]{1,40}, [^:\n]{1,80}):\s*([\s\S]*)$/);
   if (owner) return { side: 'us', html: owner[2].trim(), kind: 'owner', label: owner[1].trim() };

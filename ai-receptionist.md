@@ -23,7 +23,7 @@ Cancel anytime. No contracts, no cancellation fees.
 
 L
 
-Lakeside Heating
+ACME Heating Co.
 
 Text from your AI receptionist
 
@@ -93,13 +93,13 @@ Press play. The business and caller are made up.
 
 L
 
-Lakeside Heating · 11:48 PM
+ACME Heating Co. · 11:48 PM
 
 Sample call progress
 
-0:00 / 0:44
+0:00 / 0:45
 
-- Receptionist: Lakeside Heating, you've got Mike's AI assistant. What's going on?
+- Receptionist: ACME Heating Company, you've got Mike's AI assistant. What's going on?
 
 - Caller: Hi, yeah, sorry, I know it's late. Our furnace just died and it's already freezing in here.
 

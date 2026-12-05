@@ -103,7 +103,7 @@ Hi [Name], invoice [number] for [job] is now [number] days overdue. I’d like t
 
 Phone script, made-up
 
-Hi Dan, it’s Mike from Lakeside Heating. I’m calling about invoice 1042 for the furnace repair, which was due on the 5th. I wanted to check it reached you and whether anything is holding it up.
+Hi Dan, it’s Mike from ACME Heating Co. I’m calling about invoice 1042 for the furnace repair, which was due on the 5th. I wanted to check it reached you and whether anything is holding it up.
 
 ## What if a customer says they will pay but does not?
 
