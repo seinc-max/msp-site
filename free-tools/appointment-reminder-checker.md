@@ -46,7 +46,7 @@ Example result from made-up numbers. Change the boxes above to use yours.
 
 Right after booking
 
-Hi [First name], you're booked with Example Salon on [Day, Date] at [Time]. To change it, call [phone number]. Reply STOP to opt out.
+Hi [First name], you're booked with ACME Salon on [Day, Date] at [Time]. To change it, call [phone number]. Reply STOP to opt out.
 
 133 characters, 1 text
 
@@ -54,7 +54,7 @@ Hi [First name], you're booked with Example Salon on [Day, Date] at [Time]. To c
 
 24 to 48 hours before
 
-Hi [First name], a reminder from Example Salon: your appointment is [Day] at [Time]. Need to change it? Call [phone number]. Reply STOP to opt out.
+Hi [First name], a reminder from ACME Salon: your appointment is [Day] at [Time]. Need to change it? Call [phone number]. Reply STOP to opt out.
 
 147 characters, 1 text
 
@@ -62,7 +62,7 @@ Hi [First name], a reminder from Example Salon: your appointment is [Day] at [Ti
 
 Morning of the appointment (optional)
 
-Hi [First name], see you today at [Time] at Example Salon. Running late? Call [phone number]. Reply STOP to opt out.
+Hi [First name], see you today at [Time] at ACME Salon. Running late? Call [phone number]. Reply STOP to opt out.
 
 116 characters, 1 text
 
@@ -70,7 +70,7 @@ Hi [First name], see you today at [Time] at Example Salon. Running late? Call [p
 
 After a missed appointment, the same day
 
-Hi [First name], we missed you today at Example Salon. Call [phone number] and we will rebook you. Reply STOP to opt out.
+Hi [First name], we missed you today at ACME Salon. Call [phone number] and we will rebook you. Reply STOP to opt out.
 
 121 characters, 1 text
 
@@ -128,9 +128,9 @@ The counts use the placeholders as written. A longer name, date or business name
 
 ## Worked example
 
-**Made-up business.** Rosewood Hair Salon books most visits 2 to 7 days ahead and clients call to change. The plan suggests a confirmation at booking and a reminder 24 to 48 hours before. The reminder text reads:
+**Made-up business.** ACME Hair Salon books most visits 2 to 7 days ahead and clients call to change. The plan suggests a confirmation at booking and a reminder 24 to 48 hours before. The reminder text reads:
 
-“Hi [First name], a reminder from Rosewood Hair Salon: your appointment is [Day] at [Time]. Need to change it? Call [phone number]. Reply STOP to opt out.”
+“Hi [First name], a reminder from ACME Hair Salon: your appointment is [Day] at [Time]. Need to change it? Call [phone number]. Reply STOP to opt out.”
 
 The checker counts the placeholder version as 161 characters and 2 texts, because each square bracket counts as two characters. With real details (Hi Sarah, Tuesday at 2:30 pm, Call 222-333-4444) it is 147 characters and 1 text. If a curly apostrophe or an emoji slips in, the checker shows that the message has switched to Unicode, where one text holds 70 characters, and names the character that did it.
 

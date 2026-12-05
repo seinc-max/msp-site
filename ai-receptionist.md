@@ -21,7 +21,7 @@ Sound like a full front office while you're on the job.
 
 Cancel anytime. No contracts, no cancellation fees.
 
-L
+A
 
 ACME Heating Co.
 
@@ -91,7 +91,7 @@ Example call
 
 Press play. The business and caller are made up.
 
-L
+A
 
 ACME Heating Co. · 11:48 PM
 

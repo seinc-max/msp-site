@@ -19,19 +19,19 @@ Turn the leads you already pay for into booked jobs.
 
 Cancel anytime. No contracts, no cancellation fees.
 
-N
+A
 
-Westbrook Roofing
+ACME Roofing
 
 555-0100
 
 **Lead replied** · 2:11 PM
 
-Westbrook Roofing: Hi Dana, it's Westbrook Roofing. Thanks for asking about a roof leak. What time works for a quick call today? Reply STOP to opt out.Sent automatically · 2:04 PM
+ACME Roofing: Hi Dana, it's ACME Roofing. Thanks for asking about a roof leak. What time works for a quick call today? Reply STOP to opt out.Sent automatically · 2:04 PM
 
 Lead: After 5 works. Thanks for the fast reply!2:11 PM
 
-Westbrook Roofing: Great. I'll call you at 5. MikeYou sent this · 2:12 PM
+ACME Roofing: Great. I'll call you at 5. MikeYou sent this · 2:12 PM
 
 *Just a sample text exchange. You approve the wording.*
 
@@ -92,9 +92,9 @@ Example
 
 ### A follow-up after no reply
 
-Sample Plumbing Co. · 222-333-4444
+ACME Plumbing · 222-333-4444
 
-Hi Sam, it's Sample Plumbing Co. We wanted to check in on your water heater request. Is there a good time to talk? Reply STOP to opt out.
+Hi Sam, it's ACME Plumbing. We wanted to check in on your water heater request. Is there a good time to talk? Reply STOP to opt out.
 
 Sent automatically · follow-up
 

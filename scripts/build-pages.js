@@ -301,10 +301,8 @@ function renderConvo({ name, sub, avatar, wide, messages }) {
 
 function businessName(text) {
   const names = [
-    'Northside Heating & Cooling',
-    'Northside Heating',
     'ACME Heating Co.',
-    'North Nail Salon',
+    'ACME Nail Salon',
     'Trueline IT text-back',
   ];
   return names.find((name) => text.includes(name)) || '';

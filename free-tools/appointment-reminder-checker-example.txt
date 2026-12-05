@@ -9,7 +9,7 @@ Confirmation
 
 Right after booking
 
-Hi [First name], you're booked with Example Salon on [Day, Date] at [Time]. To change it, call [phone number]. Reply STOP to opt out.
+Hi [First name], you're booked with ACME Salon on [Day, Date] at [Time]. To change it, call [phone number]. Reply STOP to opt out.
 
 133 characters, 1 text
 
@@ -17,7 +17,7 @@ Reminder
 
 24 to 48 hours before
 
-Hi [First name], a reminder from Example Salon: your appointment is [Day] at [Time]. Need to change it? Call [phone number]. Reply STOP to opt out.
+Hi [First name], a reminder from ACME Salon: your appointment is [Day] at [Time]. Need to change it? Call [phone number]. Reply STOP to opt out.
 
 147 characters, 1 text
 
@@ -25,7 +25,7 @@ Same-day reminder
 
 Morning of the appointment (optional)
 
-Hi [First name], see you today at [Time] at Example Salon. Running late? Call [phone number]. Reply STOP to opt out.
+Hi [First name], see you today at [Time] at ACME Salon. Running late? Call [phone number]. Reply STOP to opt out.
 
 116 characters, 1 text
 
@@ -33,7 +33,7 @@ After a missed appointment
 
 After a missed appointment, the same day
 
-Hi [First name], we missed you today at Example Salon. Call [phone number] and we will rebook you. Reply STOP to opt out.
+Hi [First name], we missed you today at ACME Salon. Call [phone number] and we will rebook you. Reply STOP to opt out.
 
 121 characters, 1 text
 

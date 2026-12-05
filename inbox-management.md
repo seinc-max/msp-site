@@ -13,7 +13,7 @@ $499/mo plus a $499 setup.
 
 Every monthly service has a 30-day money-back guarantee. Cancel anytime. No contracts, no cancellation fees.
 
-Sample morning inbox, Sample law office
+Sample morning inbox, ACME Law Group
 
 **Flagged urgent:** A client asks to move Friday's meeting.
 
@@ -77,7 +77,7 @@ A made-up inbox for a made-up office. It shows what is waiting for you after the
 
 Example
 
-Sample Law Office · Monday morning
+ACME Law Group · Monday morning
 
 - Flagged urgent **A client asks to move Friday’s meeting** Draft reply: Yes, we can move it. Which times work for you on Monday?
 

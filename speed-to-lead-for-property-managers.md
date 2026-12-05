@@ -19,9 +19,9 @@ Have every inquiry answered before you've left the showing.
 
 Cancel anytime. No contracts, no cancellation fees.
 
-M
+A
 
-Maple Row Property Management
+ACME Property Management
 
 Sample first reply
 
@@ -31,7 +31,7 @@ To: Sam · sent 2:06 PM
 
 Your question about the 2-bedroom
 
-Hi Sam, this is Maple Row Property Management. We got your question about the 2-bedroom on Elm Street. Which day works for a showing?
+Hi Sam, this is ACME Property Management. We got your question about the 2-bedroom on Elm Street. Which day works for a showing?
 
 *Just a sample first reply. The business and the person are made up.*
 
@@ -81,13 +81,13 @@ Example
 
 Made-up business and made-up person.
 
-Maple Row Property Management
+ACME Property Management
 
 Sample first reply
 
 Hi, I have a question about the 2-bedroom on Elm Street.Sam · rental inquiry · 2:04 PM
 
-Hi Sam, this is Maple Row Property Management. We got your question about the 2-bedroom on Elm Street. Which day works for a showing?First reply · 2:06 PM
+Hi Sam, this is ACME Property Management. We got your question about the 2-bedroom on Elm Street. Which day works for a showing?First reply · 2:06 PM
 
 Example
 

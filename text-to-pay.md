@@ -23,17 +23,17 @@ Cancel anytime. No contracts, no cancellation fees.
 
 A
 
-Ashcroft Heating
+ACME Heating Co.
 
 555-0100
 
 **Customer replied** · 3:44 PM
 
-Ashcroft Heating: Hi Mark, thanks for choosing Ashcroft Heating. Your invoice for today's furnace repair is ready: Pay invoice › Reply STOP to opt out.3:40 PM
+ACME Heating Co.: Hi Mark, thanks for choosing ACME Heating Co. Your invoice for today's furnace repair is ready: Pay invoice › Reply STOP to opt out.3:40 PM
 
 Customer: Paid, thanks!3:44 PM
 
-Ashcroft Heating: Got it, thank you. Your receipt is on the way.3:45 PM
+ACME Heating Co.: Got it, thank you. Your receipt is on the way.3:45 PM
 
 *Just a sample. You approve the wording.*
 
@@ -87,7 +87,7 @@ They tap the link in the text and pay by card on their phone. No app, no login.
 
 Example pay screen
 
-Ashcroft Heating · 222-333-4444
+ACME Heating Co. · 222-333-4444
 
 Invoice for today's furnace repair
 

@@ -19,9 +19,9 @@ Sound like a full front desk while you're with a client.
 
 Cancel anytime. No contracts, no cancellation fees.
 
-N
+A
 
-North Nail Salon
+ACME Nail Salon
 
 Text from your AI receptionist
 

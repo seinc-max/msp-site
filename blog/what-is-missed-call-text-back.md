@@ -78,7 +78,7 @@ Hi, you’ve reached ACME Heating Co. We’re closed right now. Reply with your 
 
 Salon or clinic
 
-Hi, this is Rosewood Hair Studio. Sorry we missed your call. Reply with the service you want and a day that suits you, and we’ll get back to you. Reply STOP to opt out.
+Hi, this is ACME Hair Salon. Sorry we missed your call. Reply with the service you want and a day that suits you, and we’ll get back to you. Reply STOP to opt out.
 
 ## What should you do when the caller replies?
 

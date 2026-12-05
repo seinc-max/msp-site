@@ -19,19 +19,19 @@ Arrive at your showings to find people waiting.
 
 Cancel anytime. No contracts, no cancellation fees.
 
-M
+A
 
-Maple Row Property Management
+ACME Property Management
 
 555-0100
 
 **Showing confirmed** · 10:06 AM
 
-Maple Row Property Management: Hi Priya, it's Maple Row Property Management. Reminder: showing of Unit 4B tomorrow at 2 PM. Reply C to confirm or R to pick a new time. Reply STOP to opt out.10:00 AM
+ACME Property Management: Hi Priya, it's ACME Property Management. Reminder: showing of Unit 4B tomorrow at 2 PM. Reply C to confirm or R to pick a new time. Reply STOP to opt out.10:00 AM
 
 Priya: C10:06 AM
 
-Maple Row Property Management: You're confirmed. See you tomorrow, Priya!10:06 AM
+ACME Property Management: You're confirmed. See you tomorrow, Priya!10:06 AM
 
 *Just a sample. The business and the person are made up.*
 
@@ -81,7 +81,7 @@ Example
 
 Made-up business and made-up person.
 
-Maple Row Property Management
+ACME Property Management
 
 Sample showing of Unit 4B
 

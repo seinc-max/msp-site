@@ -13,7 +13,7 @@ $499/mo + $299 setup.
 
 Every monthly service has a 30-day money-back guarantee. Cancel anytime. No contracts, no cancellation fees.
 
-Sample profile check, Sample law office
+Sample profile check, ACME Law Group
 
 **Before:** Old hours and an old phone number.
 
@@ -107,7 +107,7 @@ After
 
 Example
 
-### Sample Law Office
+### ACME Law Group
 
 - Hours: old hours
 - Phone: old number
@@ -115,7 +115,7 @@ Example
 
 Example
 
-### Sample Law Office
+### ACME Law Group
 
 - Hours: match your office today
 - Phone: 222-333-4444

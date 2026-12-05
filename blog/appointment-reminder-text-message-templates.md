@@ -25,11 +25,11 @@ These work for nail salons, hair salons, spas and similar bookings. The [Appoint
 
 1. Booking confirmation (send when the client books)
 
-Hi Maya, it’s North Nail Salon. You’re booked: gel set on Friday at 2 PM. Reply R if you need to change it. Reply STOP to opt out.
+Hi Maya, it’s ACME Nail Salon. You’re booked: gel set on Friday at 2 PM. Reply R if you need to change it. Reply STOP to opt out.
 
 2. Day-before reminder (spa)
 
-Hi Priya, it’s Willow Spa. Reminder: massage tomorrow at 11 AM. Reply C to confirm or R to pick a new time. Reply STOP to opt out.
+Hi Priya, it’s ACME Spa. Reminder: massage tomorrow at 11 AM. Reply C to confirm or R to pick a new time. Reply STOP to opt out.
 
 3. Morning-of note
 
@@ -51,7 +51,7 @@ These are for property managers and for trades who book visits. The [Appointment
 
 6. Showing reminder, day before
 
-Hi Sam, it’s Maple Row Property Management. Reminder: showing of Unit 4B tomorrow at 5:30 PM. Reply C to confirm or R to pick a new time. Reply STOP to opt out.
+Hi Sam, it’s ACME Property Management. Reminder: showing of Unit 4B tomorrow at 5:30 PM. Reply C to confirm or R to pick a new time. Reply STOP to opt out.
 
 7. Showing, morning of
 
@@ -59,7 +59,7 @@ Good morning Sam. Jordan will meet you at the front entrance at 5:30 PM today. R
 
 8. Service visit, day before
 
-Hi Lee, it’s Ridgeline Plumbing. Reminder: we are booked to look at your water heater tomorrow at 9 AM. Reply C to confirm someone will be home or R to pick a new time. Reply STOP to opt out.
+Hi Lee, it’s ACME Plumbing. Reminder: we are booked to look at your water heater tomorrow at 9 AM. Reply C to confirm someone will be home or R to pick a new time. Reply STOP to opt out.
 
 ## When should I send an appointment reminder text message?
 
@@ -125,11 +125,11 @@ No problem, Maya. What day works better? Reply with a day and a time, and we wil
 
 You need to move their appointment
 
-Hi Sam, it’s Lakeview Physio. We need to move your visit on Thursday at 9:30. Sorry for the trouble. Can we offer Friday at 9:30 or 11, or another day? Reply with what suits you. Reply STOP to opt out.
+Hi Sam, it’s ACME Physio. We need to move your visit on Thursday at 9:30. Sorry for the trouble. Can we offer Friday at 9:30 or 11, or another day? Reply with what suits you. Reply STOP to opt out.
 
 Slot opened up, waitlist
 
-Hi Priya, a spot has opened at North Nail Salon tomorrow at 2:00. Reply YES to take it. We’ll hold it for the next hour.
+Hi Priya, a spot has opened at ACME Nail Salon tomorrow at 2:00. Reply YES to take it. We’ll hold it for the next hour.
 
 After a no-show
 

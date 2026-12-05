@@ -17,9 +17,9 @@ Get your quotes out while the customer still remembers you.
 
 Cancel anytime. No contracts, no cancellation fees.
 
-W
+A
 
-Westbrook Roofing
+ACME Roofing
 
 Sample estimate draft
 
@@ -83,7 +83,7 @@ Example
 
 ### Estimate draft: roof leak repair
 
-Sample Roofing Co. · built from your call
+ACME Roofing · built from your call
 
 Tear-off**$1,600**
 
