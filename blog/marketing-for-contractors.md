@@ -96,7 +96,7 @@ I’m glad it worked out. Most of our work comes from people like you telling a 
 
 By text, a week later
 
-Hi Priya, it’s ACME Heating Co. Thanks again for having us in. If a neighbour or friend needs plumbing work, you’re welcome to pass on our number. We’re grateful for the referral.
+Hi Priya, it’s ACME Heating Co. Thanks again for having us in. If a neighbour or friend needs heating or cooling work, you’re welcome to pass on our number. We’re grateful for the referral.
 
 ## How do you track where customers come from?
 

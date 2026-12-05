@@ -121,7 +121,7 @@ The same ask goes out after a plumber's drain call, an electrician's panel job, 
 
 ### After a drain call
 
-You're the plumber. The drain runs clear. The text goes out: Hi Dan, it's ACME Heating Co. How did we do today? Would you leave us a quick Google review? [link] Reply STOP to opt out.
+You're the heating tech. The furnace is running again. The text goes out: Hi Dan, it's ACME Heating Co. How did we do today? Would you leave us a quick Google review? [link] Reply STOP to opt out.
 
 You mark each finished job done in the shared list agreed at setup, and the request goes out from that.
 

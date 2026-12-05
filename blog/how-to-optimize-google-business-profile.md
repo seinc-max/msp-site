@@ -91,7 +91,7 @@ A short, plain paragraph about what you do, where, and how long you have done it
 
 Description, made-up
 
-ACME Heating Co. repairs and replaces water heaters, fixes leaks and clears drains for homes in Burlington, Oakville and Milton. Family-run since 2012. Call us and we will tell you when we can be there.
+ACME Heating Co. repairs and replaces furnaces, air conditioners and water heaters for homes in Burlington, Oakville and Milton. Family-run since 2012. Call us and we will tell you when we can be there.
 
 ## How do you choose the right main category?
 
