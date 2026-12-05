@@ -136,7 +136,7 @@ Sample call progress
 
 0:00 / 0:45
 
-- Receptionist: ACME Heating Co., you've got Mike's AI assistant. What's going on?
+- Receptionist: ACME Heating Company, you've got Mike's AI assistant. What's going on?
 
 - Caller: Hi, yeah, sorry, I know it's late. Our furnace just died and it's already freezing in here.
 
