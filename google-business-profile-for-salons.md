@@ -111,7 +111,7 @@ Hours: not listed
 ACME Nail Salon
 Current hours · services listed · 222-333-4444 Your business
 
-Sample Nail Bar B
+ACME Nail Bar B
 Phone: not listed
 
 Example only. Made-up salons. Not a promise of where you show up.

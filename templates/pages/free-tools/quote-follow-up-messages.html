@@ -281,7 +281,7 @@ function addDays(iso, n) {
   return d.getFullYear() + '-' + z(d.getMonth() + 1) + '-' + z(d.getDate());
 }
 TL.mount({
-  remember: false, examples: [{ label: 'Small shop', values: { job: 'kitchen faucet replacement', biz: 'ACME Plumbing', me: 'Sam' } }, { label: 'Two-person crew', values: { job: 'bathroom update', amount: '4500', biz: 'Example Renovations', me: 'Alex' } }],
+  remember: false, examples: [{ label: 'Small shop', values: { job: 'kitchen faucet replacement', biz: 'ACME Plumbing', me: 'Sam' } }, { label: 'Two-person crew', values: { job: 'bathroom update', amount: '4500', biz: 'ACME Renovations', me: 'Alex' } }],
   form: '#tool-form', out: '#tool-out', filename: 'quote-follow-ups', pageSize: 'letter',
   fields: [
     { id: 'job', type: 'text', label: 'Job type', maxlength: 60, value: 'bathroom update', hint: 'For example: water heater replacement, roof repair, deep clean.' },

@@ -304,7 +304,7 @@ var OPTIN = {
 };
 function list(a) { return a.length < 2 ? (a[0] || '') : a.slice(0, -1).join(', ') + ' and ' + a[a.length - 1]; }
 TL.mount({
-  examples: [{ label: 'Small shop', values: { biz: 'Example Shop', contact: '222-333-4444', addr: '123 Example Street, Toronto, ON' } }, { label: 'Clinic', values: { biz: 'ACME Clinic', contact: '222-333-4444', addr: '45 Example Avenue, Toronto, ON' } }],
+  examples: [{ label: 'Small shop', values: { biz: 'ACME Shop', contact: '222-333-4444', addr: '123 Example Street, Toronto, ON' } }, { label: 'Clinic', values: { biz: 'ACME Clinic', contact: '222-333-4444', addr: '45 Example Avenue, Toronto, ON' } }],
   form: '#tool-form', out: '#tool-out', filename: 'texting-rules-kit',
   fields: [
     { id: 'country', type: 'radio', label: 'Where are your customers?', value: 'both', options: [{ v: 'CA', l: 'Canada' }, { v: 'US', l: 'United States' }, { v: 'both', l: 'Both' }] },

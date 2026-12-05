@@ -89,7 +89,7 @@ Example
 
 ### Proposal
 
-Sample Accounting Co.
+ACME Accounting
 
 **You enter:** The new client’s details.
 
@@ -99,7 +99,7 @@ Example
 
 ### NDA
 
-Sample Advisory Co.
+ACME Advisory
 
 **You enter:** The partner’s details.
 
