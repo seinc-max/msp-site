@@ -17,29 +17,29 @@ Be the business they call when they search for your work.
 
 Cancel anytime. No contracts, no cancellation fees.
 
-Sample build Roofing homepage
+Sample build Heating homepage
 
-lakesideroofing.example
+acmeheating.example
 
-LR Lakeside Roofing
+AH ACME Heating Co.
 Services Reviews Areas
 Call 222-333-4444
 
-Roof repair · New roofs
-Roof leaking? We'll fix it right.
-Call and talk to a roofer, not a call center.
+Furnace repair · Air conditioning
+Furnace not working? We'll fix it right.
+Call and talk to a heating tech, not a call center.
 Call 222-333-4444
 
-**Leak repair**Found and sealed.
-**New roofs**Shingle and metal.
-**Gutters**Cleaned and fixed.
+**Furnace repair**Found and fixed.
+**Air conditioning**Installed and serviced.
+**Water heaters**Repaired or replaced.
 
-LR Lakeside Roofing
+AH ACME Heating Co.
 
-Roof leaking? We'll fix it right.
+Furnace not working? We'll fix it right.
 
 Call 222-333-4444
-Leak repair New roofs Gutters
+Furnace repair Air conditioning Water heaters
 Sample review
 
 *Just a sample site.*

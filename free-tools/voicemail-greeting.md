@@ -77,7 +77,7 @@ A business voicemail greeting should say who you are, why you cannot answer, and
 
 ## Worked example
 
-**Made-up business.** Lakeside Heating and Cooling picks “Trades and home services”, hours “Monday to Friday, 8 am to 5 pm”, an emergency line, and a callback “within 2 business hours”.
+**Made-up business.** ACME Heating Co. picks “Trades and home services”, hours “Monday to Friday, 8 am to 5 pm”, an emergency line, and a callback “within 2 business hours”.
 
 - The main greeting names the business, says the team is on a job, asks for name, number and a short message, and gives the callback time.
 

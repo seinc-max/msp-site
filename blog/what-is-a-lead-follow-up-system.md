@@ -102,11 +102,11 @@ Two made-up rows show the format. Use the statuses new, replied, quoted, won and
 
 Lead who asked for a quote
 
-Hi Priya, it’s Lakeside Plumbing. Thanks for asking about the water heater. Can I come by Thursday to take a look, or is another day better?
+Hi Priya, it’s ACME Heating Co. Thanks for asking about the water heater. Can I come by Thursday to take a look, or is another day better?
 
 Lead who went quiet after the first reply
 
-Hi Priya, it’s Lakeside Plumbing. Still looking at the water heater? Happy to answer any questions. Reply here whenever suits.
+Hi Priya, it’s ACME Heating Co. Still looking at the water heater? Happy to answer any questions. Reply here whenever suits.
 
 Lead who says not now
 
