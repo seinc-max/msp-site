@@ -21,7 +21,7 @@ Cancel anytime. No contracts, no cancellation fees.
 
 L
 
-Lakeside Plumbing
+ACME Heating Co.
 
 555-0100
 
@@ -29,11 +29,11 @@ Lakeside Plumbing
 
 Visitor: Do you fix leaking water heaters? Mine is dripping.From your website box · 9:04 PM
 
-Dave, Lakeside Plumbing: Hi, it's Dave at Lakeside Plumbing. Yes I do. Is it leaking from the top or the bottom of the tank? Reply STOP to opt out.You sent this · 9:06 PM
+Dave, ACME Heating Co.: Hi, it's Dave at ACME Heating Co. Yes I do. Is it leaking from the top or the bottom of the tank? Reply STOP to opt out.You sent this · 9:06 PM
 
 Visitor: Bottom. Can someone come tomorrow?9:07 PM
 
-Dave, Lakeside Plumbing: I'll call you first thing to book a time. DaveYou sent this · 9:08 PM
+Dave, ACME Heating Co.: I'll call you first thing to book a time. DaveYou sent this · 9:08 PM
 
 *Just a sample. You approve the wording.*
 
@@ -81,9 +81,9 @@ Example
 
 We add the chat button to your site. The question arrives as a text.
 
-lakesideplumbing.example
+acmeheating.example
 
-**Lakeside Plumbing**
+**ACME Heating Co.**
 Sample websiteAsk a question
 
 →

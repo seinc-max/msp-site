@@ -49,7 +49,7 @@ Generally, yes. A person who calls about a job has made an inquiry, which gives 
 
 Sample missed-call text, made-up business
 
-Lakeside Plumbing: Hi, sorry we missed your call. What do you need help with, and where? Reply here and we’ll get back to you. Reply STOP to opt out.
+ACME Heating Co.: Hi, sorry we missed your call. What do you need help with, and where? Reply here and we’ll get back to you. Reply STOP to opt out.
 
 The caller already called, so the text does not ask them to call again. It asks one question they can answer by reply. For how this works day to day, see [what missed call text back is](/blog/what-is-missed-call-text-back) or the [Missed-Call Text-Back](/missed-call-text-back) service.
 
@@ -85,7 +85,7 @@ Ask at the moments customers already talk to you: on the quote, at booking and w
 
 Sample wording for a quote or booking form
 
-☐ Yes, Lakeside Plumbing can text me about my job and occasional seasonal offers. I can reply STOP at any time.
+☐ Yes, ACME Heating Co. can text me about my job and occasional seasonal offers. I can reply STOP at any time.
 
 Leave the box unticked. A pre-ticked box is not a clear yes.
 

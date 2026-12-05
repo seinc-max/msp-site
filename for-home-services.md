@@ -17,17 +17,17 @@ Cancel anytime. No contracts, no cancellation fees.
 
 L
 
-Lakeside Heating
+ACME Heating Co.
 
 555-0100
 
 **Caller replied** · missed call 2:14 PM
 
-Mike, Lakeside Heating: Hi, this is Mike from Lakeside Heating. Sorry I missed your call. Reply here and I'll call you back the minute I'm free. Reply STOP to opt out.2:15 PM
+Mike, ACME Heating Co.: Hi, this is Mike from ACME Heating Co. Sorry I missed your call. Reply here and I'll call you back the minute I'm free. Reply STOP to opt out.2:15 PM
 
 Caller: 64 Maple Ave. My furnace isn't heating.2:16 PM
 
-Mike, Lakeside Heating: Thanks. I'm finishing a job nearby. I'll call you in 10 minutes. Mike2:19 PM
+Mike, ACME Heating Co.: Thanks. I'm finishing a job nearby. I'll call you in 10 minutes. Mike2:19 PM
 
 *Just a sample. You approve the wording.*
 
@@ -130,13 +130,13 @@ Hear a no-heat call. The receptionist takes the details and texts you.
 
 L
 
-Lakeside Heating · 11:48 PM
+ACME Heating Co. · 11:48 PM
 
 Sample call progress
 
-0:00 / 0:44
+0:00 / 0:45
 
-- Receptionist: Lakeside Heating, you've got Mike's AI assistant. What's going on?
+- Receptionist: ACME Heating Company, you've got Mike's AI assistant. What's going on?
 
 - Caller: Hi, yeah, sorry, I know it's late. Our furnace just died and it's already freezing in here.
 
