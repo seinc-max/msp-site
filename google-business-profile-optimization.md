@@ -17,7 +17,7 @@ Give people searching Google Maps a reason to call you.
 
 Cancel anytime. No contracts, no cancellation fees.
 
-L
+A
 
 ACME Heating Co.
 
@@ -79,7 +79,7 @@ We fix what's wrong or missing and keep it fresh. This is an example with a made
 
 Example · before
 
-### Sample Plumbing Co.
+### ACME Plumbing
 
 Hours**Old hours**
 
@@ -89,7 +89,7 @@ Services**A service is missing**
 
 Example · after
 
-### Sample Plumbing Co.
+### ACME Plumbing
 
 Hours**Fixed**
 

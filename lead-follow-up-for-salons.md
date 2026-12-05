@@ -19,19 +19,19 @@ Turn the new-client requests you get into booked appointments.
 
 Cancel anytime. No contracts, no cancellation fees.
 
-H
+A
 
-Harbor Hair Salon
+ACME Hair Salon
 
 555-0100
 
 **Request answered** · 2:11 PM
 
-Harbor Hair Salon: Hi Jess, it’s Harbor Hair Salon. Thanks for asking about a haircut. What day works for you? Reply STOP to opt out.Sent automatically · 2:04 PM
+ACME Hair Salon: Hi Jess, it’s ACME Hair Salon. Thanks for asking about a haircut. What day works for you? Reply STOP to opt out.Sent automatically · 2:04 PM
 
 New client: Saturday morning works. Thanks for the fast reply!2:11 PM
 
-Harbor Hair Salon: Great, we have 10 AM on Saturday. Does that work, Jess? MiaYou sent this · 2:12 PM
+ACME Hair Salon: Great, we have 10 AM on Saturday. Does that work, Jess? MiaYou sent this · 2:12 PM
 
 *Just a sample text exchange. You approve the wording.*
 
@@ -105,11 +105,11 @@ Example
 
 Example text
 
-Harbor Hair Salon · 222-333-4444 Hi Jess, it's Harbor Hair Salon. Thanks for asking about a haircut. What day works for you? Reply STOP to opt out.
+ACME Hair Salon · 222-333-4444 Hi Jess, it's ACME Hair Salon. Thanks for asking about a haircut. What day works for you? Reply STOP to opt out.
 
 Example email
 
-Harbor Hair Salon Hi Jess, it's Harbor Hair Salon. Thanks for asking about a haircut. What day works for you?
+ACME Hair Salon Hi Jess, it's ACME Hair Salon. Thanks for asking about a haircut. What day works for you?
 Unsubscribe
 
 Examples. Made-up business and client. You approve the wording.

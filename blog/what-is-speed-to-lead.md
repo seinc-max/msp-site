@@ -42,7 +42,7 @@ A first reply should name your business, use the lead’s name, confirm you got 
 
 Sample first reply, made-up business
 
-Hi Dana, this is Westbrook Roofing. We got your request. What time works for a quick call today?
+Hi Dana, this is ACME Roofing. We got your request. What time works for a quick call today?
 
 ### Checklist: a good first reply
 
@@ -107,19 +107,19 @@ Two rows of made-up data show the format. Once a week, sort the minutes column a
 
 Web form, trades
 
-Hi Priya, it’s Westbrook Roofing. Got your request about the leak. Is a call in the next hour OK, or is later better?
+Hi Priya, it’s ACME Roofing. Got your request about the leak. Is a call in the next hour OK, or is later better?
 
 Missed call
 
-Hi, this is Westbrook Roofing. Sorry we missed your call. What do you need help with? We’ll call you as soon as we can. Reply STOP to opt out.
+Hi, this is ACME Roofing. Sorry we missed your call. What do you need help with? We’ll call you as soon as we can. Reply STOP to opt out.
 
 After hours
 
-Hi Dan, this is Westbrook Roofing. We got your message tonight. A person will reply before 9 tomorrow morning. If it is an emergency, call 911 or your local emergency number.
+Hi Dan, this is ACME Roofing. We got your message tonight. A person will reply before 9 tomorrow morning. If it is an emergency, call 911 or your local emergency number.
 
 Salon or clinic enquiry
 
-Hi Maya, thanks for contacting Rosewood Hair Studio. Which day suits you for a colour appointment? We’ll check the book and come back to you.
+Hi Maya, thanks for contacting ACME Hair Salon. Which day suits you for a colour appointment? We’ll check the book and come back to you.
 
 ## What mistakes slow down a first reply?
 

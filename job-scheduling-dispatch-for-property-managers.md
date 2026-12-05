@@ -17,9 +17,9 @@ Get maintenance jobs to your vendors without the back-and-forth.
 
 Cancel anytime. No contracts, no cancellation fees.
 
-M
+A
 
-Maple Row Property Management
+ACME Property Management
 
 Sample schedule for today
 
@@ -71,7 +71,7 @@ Example
 
 Made-up business and made-up job. Scheduling and sending only.
 
-Maple Row Property Management
+ACME Property Management
 
 Sample job
 

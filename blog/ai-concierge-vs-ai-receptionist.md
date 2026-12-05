@@ -44,7 +44,7 @@ Just a sample. The property and the residents are made up.
 
 **Resident:** What are the gym hours?
 
-**AI concierge:** Here are the gym hours for Maple Row Apartments.
+**AI concierge:** Here are the gym hours for ACME Apartments.
 
 **Resident:** My faucet in 3B is dripping.
 

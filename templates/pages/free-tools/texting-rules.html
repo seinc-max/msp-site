@@ -244,7 +244,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <section class="tool-section">
 <h2>Worked example</h2>
 <div class="tool-example-box">
-<p><strong>Made-up business.</strong> &ldquo;Northside Dental&rdquo; texts appointment reminders to patients in the US and Canada. It picks &ldquo;Both&rdquo; and &ldquo;Reminders&rdquo;, and a web form opt-in.</p>
+<p><strong>Made-up business.</strong> &ldquo;ACME Dental&rdquo; texts appointment reminders to patients in the US and Canada. It picks &ldquo;Both&rdquo; and &ldquo;Reminders&rdquo;, and a web form opt-in.</p>
 <ul>
 <li>The kit gives a form checkbox line for each country, a front-desk script, and STOP and HELP replies.</li>
 <li>The 10DLC checklist has a sample campaign description and two sample reminder messages to adapt.</li>
@@ -304,13 +304,13 @@ var OPTIN = {
 };
 function list(a) { return a.length < 2 ? (a[0] || '') : a.slice(0, -1).join(', ') + ' and ' + a[a.length - 1]; }
 TL.mount({
-  examples: [{ label: 'Small shop', values: { biz: 'Example Shop', contact: '222-333-4444', addr: '123 Example Street, Toronto, ON' } }, { label: 'Clinic', values: { biz: 'Example Clinic', contact: '222-333-4444', addr: '45 Example Avenue, Toronto, ON' } }],
+  examples: [{ label: 'Small shop', values: { biz: 'Example Shop', contact: '222-333-4444', addr: '123 Example Street, Toronto, ON' } }, { label: 'Clinic', values: { biz: 'ACME Clinic', contact: '222-333-4444', addr: '45 Example Avenue, Toronto, ON' } }],
   form: '#tool-form', out: '#tool-out', filename: 'texting-rules-kit',
   fields: [
     { id: 'country', type: 'radio', label: 'Where are your customers?', value: 'both', options: [{ v: 'CA', l: 'Canada' }, { v: 'US', l: 'United States' }, { v: 'both', l: 'Both' }] },
     { id: 'uses', type: 'checks', label: 'What do you text about?', value: ['rem', 'miss'], options: [{ v: 'rem', l: 'Reminders' }, { v: 'miss', l: 'Missed-call replies' }, { v: 'mkt', l: 'Marketing' }] },
     { id: 'optin', type: 'radio', label: 'How do people agree?', value: 'web', options: [{ v: 'web', l: 'Web form box' }, { v: 'desk', l: 'In person or on paper' }, { v: 'text', l: 'Text a keyword' }] },
-    { id: 'biz', type: 'text', label: 'Business name', maxlength: 60, placeholder: 'For example: Northside Dental' },
+    { id: 'biz', type: 'text', label: 'Business name', maxlength: 60, placeholder: 'For example: ACME Dental' },
     { id: 'contact', type: 'text', label: 'Phone number or email for help', maxlength: 60, placeholder: '(555) 555-0100' },
     { id: 'addr', type: 'text', label: 'Mailing address (needed for CASL)', maxlength: 100, placeholder: 'Street, city, province or state', showIf: function (v) { return v.country !== 'US'; } },
     { id: 'sample', type: 'textarea', label: 'Count a message (segment counter)', rows: 4, maxlength: 1600, placeholder: 'Type or paste a text message here.' }

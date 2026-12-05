@@ -17,9 +17,9 @@ See what makes you money, and do more of it.
 
 Cancel anytime. No contracts, no cancellation fees.
 
-S
+A
 
-Summit Electrical
+ACME Electric
 
 This week vs last week
 
@@ -77,7 +77,7 @@ Switch between this week and last week. The numbers are made up. Yours come from
 
 Example
 
-### Sample Electrical Co.
+### ACME Electric
 
 New leads**18***▲ 4*
 

@@ -101,7 +101,7 @@ A made-up firm. It shows the kind of rule a written AI policy holds.
 
 Example
 
-Sample Law Office · sample policy excerpt
+ACME Law Group · sample policy excerpt
 
 Staff may use approved AI tools only.
 

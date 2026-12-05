@@ -19,7 +19,7 @@ Turn your quiet website visitors into booked jobs.
 
 Cancel anytime. No contracts, no cancellation fees.
 
-L
+A
 
 ACME Heating Co.
 

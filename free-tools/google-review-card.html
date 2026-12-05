@@ -302,10 +302,10 @@ Thanks again,
 <section class="tool-section">
 <h2>Worked example</h2>
 <div class="tool-example-box">
-<p><strong>Made-up numbers and names.</strong> Maple Ridge Plumbing pastes the made-up link <em>https://g.page/r/EXAMPLE-ONLY</em>. This is not a real review link, so it would not open a real page.</p>
+<p><strong>Made-up numbers and names.</strong> ACME Plumbing pastes the made-up link <em>https://g.page/r/EXAMPLE-ONLY</em>. This is not a real review link, so it would not open a real page.</p>
 <ul>
 <li>The tool builds a card with the business name, a QR code and the line &ldquo;Scan to leave a Google review&rdquo;.</li>
-<li>The invoice line reads: &ldquo;Happy with the work? An honest Google review helps other customers find Maple Ridge Plumbing: [link]&rdquo;.</li>
+<li>The invoice line reads: &ldquo;Happy with the work? An honest Google review helps other customers find ACME Plumbing: [link]&rdquo;.</li>
 <li>After a job, the owner sends the text script with the customer&rsquo;s first name filled in. Once, with no discount offered.</li>
 </ul>
 </div>
@@ -369,11 +369,11 @@ function prep(raw) {
   return { url: s, warn: warn };
 }
 TL.mount({
-  examples: [{ label: 'Small shop', values: { link: 'https://g.page/r/EXAMPLE/review', biz: 'Example Plumbing', sender: 'Sam' } }, { label: 'Two-person crew', values: { link: 'https://g.page/r/EXAMPLE2/review', biz: 'Example Electric', sender: 'Alex' } }],
+  examples: [{ label: 'Small shop', values: { link: 'https://g.page/r/EXAMPLE/review', biz: 'ACME Plumbing', sender: 'Sam' } }, { label: 'Two-person crew', values: { link: 'https://g.page/r/EXAMPLE2/review', biz: 'ACME Electric', sender: 'Alex' } }],
   form: '#tool-form', out: '#tool-out', filename: 'google-review-kit', pageSize: 'letter',
   fields: [
     { id: 'link', type: 'text', label: 'Your Google review link', maxlength: 500, placeholder: 'https://g.page/r/...', hint: 'Paste the link you copied from your Business Profile. It is not sent anywhere.' },
-    { id: 'biz', type: 'text', label: 'Business name', maxlength: 60, placeholder: 'For example: Maple Ridge Plumbing' },
+    { id: 'biz', type: 'text', label: 'Business name', maxlength: 60, placeholder: 'For example: ACME Plumbing' },
     { id: 'kind', type: 'select', label: 'What kind of business?', value: 'trades', options: [{ v: 'trades', l: 'Trades and home services' }, { v: 'salon', l: 'Salon, spa or esthetics' }, { v: 'clinic', l: 'Clinic or practice' }, { v: 'pro', l: 'Professional firm' }] },
     { id: 'sender', type: 'text', label: 'Your first name (for the scripts)', maxlength: 30, placeholder: 'For example: Dana' }
   ],

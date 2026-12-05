@@ -30,7 +30,7 @@ The customer sees a short text from your business with a link. The link opens a 
 
 Sample text, made-up business
 
-Ridgeview Electric: Hi Dana, thanks for having us out today. Your invoice for the panel repair is ready: Pay invoice › Reply STOP to opt out.
+ACME Electric: Hi Dana, thanks for having us out today. Your invoice for the panel repair is ready: Pay invoice › Reply STOP to opt out.
 
 The text names the business first, says what the invoice is for and gives one link. It does not ask for card details by text. The opt-out line is there because texting rules expect a way to stop messages.
 
@@ -75,7 +75,7 @@ Send one short reminder a few days later, with the same link. Keep it friendly a
 
 Sample reminder, made-up business
 
-Ridgeview Electric: Hi Dana, a quick reminder that your invoice for the panel repair is still open: Pay invoice › Reply STOP to opt out.
+ACME Electric: Hi Dana, a quick reminder that your invoice for the panel repair is still open: Pay invoice › Reply STOP to opt out.
 
 For what to say after that, see [how to send an overdue invoice reminder](/blog/how-to-send-an-overdue-invoice-reminder).
 

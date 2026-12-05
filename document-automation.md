@@ -13,7 +13,7 @@ $299/mo plus a $299 setup.
 
 Every monthly service has a 30-day money-back guarantee. Cancel anytime. No contracts, no cancellation fees.
 
-Sample engagement letter, Sample law office
+Sample engagement letter, ACME Law Group
 
 **You enter:** The client's name, the matter and the fee.
 
@@ -79,7 +79,7 @@ Example
 
 ### Engagement letter
 
-Sample Law Office
+ACME Law Group
 
 **You enter:** The client’s name, the matter and the fee.
 

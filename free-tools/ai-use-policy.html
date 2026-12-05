@@ -387,7 +387,7 @@ var BAN = [
 ];
 var BANTXT = { final: 'Give advice or work product to a client without a person checking it first.', free: 'Put confidential information into free or personal AI accounts.', facts: 'Treat AI answers, quotes or citations as true without checking them against a reliable source.', decide: 'Let AI alone make a decision about a person, such as hiring or credit.', record: 'Use AI note-takers or recorders on client calls without permission from everyone on the call.', third: 'Enter other people\'s confidential or copyrighted material unless we have the right to.' };
 TL.mount({
-  examples: [{ label: 'Small firm', values: { org: 'Example Firm', region: 'Ontario' } }, { label: 'Clinic', values: { org: 'Example Clinic', region: 'Ontario' } }],
+  examples: [{ label: 'Small firm', values: { org: 'Example Firm', region: 'Ontario' } }, { label: 'Clinic', values: { org: 'ACME Clinic', region: 'Ontario' } }],
   form: '#tool-form', out: '#tool-out', filename: 'ai-use-policy', pageSize: 'letter',
   fields: [
     { id: 'org', type: 'text', label: 'Business or firm name', maxlength: 60, placeholder: 'For example: Harbour Bookkeeping' },

@@ -114,7 +114,7 @@ No problem, Priya. If it comes up again, we’re here. We’ll check back in a f
 
 Salon or clinic enquiry
 
-Hi Maya, it’s Rosewood Hair Studio. Thanks for asking about a colour appointment. Which day suits you? We’ll find a time.
+Hi Maya, it’s ACME Hair Salon. Thanks for asking about a colour appointment. Which day suits you? We’ll find a time.
 
 ## Worked example: one lead, three weeks
 

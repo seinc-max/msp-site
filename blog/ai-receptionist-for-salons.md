@@ -51,9 +51,9 @@ At Trueline IT, the AI voice answers in your business name, callers are told it 
 
 ## What does a booking call sound like?
 
-**Made-up call, Rosewood Hair Studio.**
+**Made-up call, ACME Hair Salon.**
 
-**AI:** Thanks for calling Rosewood Hair Studio. I’m an AI assistant. The stylists are with clients right now. Can I take your name?
+**AI:** Thanks for calling ACME Hair Salon. I’m an AI assistant. The stylists are with clients right now. Can I take your name?
 
 **Caller:** Maya.
 

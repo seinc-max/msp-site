@@ -17,9 +17,9 @@ Give people searching Google Maps a reason to book you.
 
 Cancel anytime. No contracts, no cancellation fees.
 
-N
+A
 
-North Nail Salon
+ACME Nail Salon
 
 Sample Google Business Profile
 
@@ -105,10 +105,10 @@ Example
 
 ### What people see on Google Maps
 
-Sample Hair Salon A
+ACME Hair Salon A
 Hours: not listed
 
-North Nail Salon
+ACME Nail Salon
 Current hours · services listed · 222-333-4444 Your business
 
 Sample Nail Bar B
