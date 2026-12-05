@@ -361,7 +361,7 @@
     }
     root.innerHTML =
       '<h3>Your business (all optional)</h3>' +
-      '<div class="tool-field"><label for="' + id('biz') + '">Business name</label><input type="text" id="' + id('biz') + '" maxlength="80" autocomplete="organization" placeholder="Example Plumbing Ltd."></div>' +
+      '<div class="tool-field"><label for="' + id('biz') + '">Business name</label><input type="text" id="' + id('biz') + '" maxlength="80" autocomplete="organization" placeholder="ACME Plumbing"></div>' +
       '<div class="tool-field"><label for="' + id('trade') + '">Trade</label><select id="' + id('trade') + '"><option value="">Choose a trade</option>' + TRADES.map(function (t) { return '<option>' + TL.esc(t) + '</option>'; }).join('') + '</select></div>' +
       '<div class="tool-field"><label for="' + id('phone') + '">Phone on the document</label><input type="text" id="' + id('phone') + '" maxlength="30" autocomplete="tel" inputmode="tel" placeholder="(555) 555-0100"></div>' +
       '<div class="tool-field"><label for="' + id('jur') + '">Province or state (sets the tax)</label><select id="' + id('jur') + '">' + opts + '</select></div>' +

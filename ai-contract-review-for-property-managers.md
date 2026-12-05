@@ -17,9 +17,9 @@ Sign your leases and agreements knowing what is in them.
 
 Cancel anytime. No contracts, no cancellation fees.
 
-M
+A
 
-Maple Row Property Management
+ACME Property Management
 
 Sample contract check
 
@@ -73,7 +73,7 @@ Example
 
 Made-up business and made-up clause. This shows what a flag looks like.
 
-Maple Row Property Management
+ACME Property Management
 
 Sample contract check
 

@@ -1,4 +1,4 @@
-Example Plumbing Co.
+ACME Plumbing
 222-333-4444
 PROPOSAL
 No. INV-001

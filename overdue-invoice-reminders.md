@@ -21,17 +21,17 @@ Cancel anytime. No contracts, no cancellation fees.
 
 A
 
-Ashcroft Heating
+ACME Heating Co.
 
 555-0100
 
 **Customer replied** · 9:12 AM
 
-Ashcroft Heating: Hi Mark, a reminder from Ashcroft Heating. Invoice 1042 for $640 is still open. Questions? Call us at 555-0100. Reply STOP to opt out.Sent after you approved · 9:00 AM
+ACME Heating Co.: Hi Mark, a reminder from ACME Heating Co. Invoice 1042 for $640 is still open. Questions? Call us at 555-0100. Reply STOP to opt out.Sent after you approved · 9:00 AM
 
 Customer: Sorry, I missed it. I'll pay today.9:12 AM
 
-Ashcroft Heating: Thanks, Mark. We'll mark it paid when it arrives.You sent this · 9:14 AM
+ACME Heating Co.: Thanks, Mark. We'll mark it paid when it arrives.You sent this · 9:14 AM
 
 *Just a sample reminder. You approve it before it goes.*
 
@@ -81,9 +81,9 @@ Example
 
 ### Reminder waiting for you
 
-Sample Roofing Co. · 222-333-4444
+ACME Roofing · 222-333-4444
 
-Hi Alex, a reminder from Sample Roofing Co. Invoice 2087 for $1,250 is still open. Questions? Call us at 222-333-4444. Reply STOP to opt out.
+Hi Alex, a reminder from ACME Roofing. Invoice 2087 for $1,250 is still open. Questions? Call us at 222-333-4444. Reply STOP to opt out.
 
 Approve Not yet
 

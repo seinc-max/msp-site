@@ -126,7 +126,7 @@ Type a message in the box above to count its segments.
 
 ## Worked example
 
-**Made-up business.** “Northside Dental” texts appointment reminders to patients in the US and Canada. It picks “Both” and “Reminders”, and a web form opt-in.
+**Made-up business.** “ACME Dental” texts appointment reminders to patients in the US and Canada. It picks “Both” and “Reminders”, and a web form opt-in.
 
 - The kit gives a form checkbox line for each country, a front-desk script, and STOP and HELP replies.
 

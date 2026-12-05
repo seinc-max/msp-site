@@ -19,9 +19,9 @@ Win the lead because you answered first.
 
 Cancel anytime. No contracts, no cancellation fees.
 
-W
+A
 
-Westbrook Roofing
+ACME Roofing
 
 Sample first reply
 
@@ -31,7 +31,7 @@ To: Dana · sent 2:06 PM
 
 Your roof leak request
 
-Hi Dana, this is Westbrook Roofing. We got your request. What time works for a quick call today?
+Hi Dana, this is ACME Roofing. We got your request. What time works for a quick call today?
 
 *Just a sample first reply. The business and the lead are made up.*
 
@@ -103,9 +103,9 @@ In minutes, so a hot lead doesn't wait.
 
 Example first reply
 
-Westbrook Roofing · New CRM lead: Omar 4:10 PM · To: Omar · sent 4:12 PM
+ACME Roofing · New CRM lead: Omar 4:10 PM · To: Omar · sent 4:12 PM
 
-Hi Omar, this is Westbrook Roofing. We got your request. What time works for a quick call today?
+Hi Omar, this is ACME Roofing. We got your request. What time works for a quick call today?
 
 Example business and leads. Both are made up.
 

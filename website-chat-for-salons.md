@@ -19,9 +19,9 @@ Turn your late-night website visitors into booked appointments.
 
 Cancel anytime. No contracts, no cancellation fees.
 
-N
+A
 
-North Nail Salon
+ACME Nail Salon
 
 555-0100
 
@@ -29,11 +29,11 @@ North Nail Salon
 
 Visitor: Do you have a gel manicure open this Saturday?From your website box · 9:04 PM
 
-Mia, North Nail Salon: Hi, it’s Mia at North Nail Salon. Yes, we have 11 AM and 2 PM on Saturday. Which one works? Reply STOP to opt out.You sent this · 9:06 PM
+Mia, ACME Nail Salon: Hi, it’s Mia at ACME Nail Salon. Yes, we have 11 AM and 2 PM on Saturday. Which one works? Reply STOP to opt out.You sent this · 9:06 PM
 
 Visitor: 2 PM please.9:07 PM
 
-Mia, North Nail Salon: You’re booked for Saturday at 2 PM. See you then! MiaYou sent this · 9:08 PM
+Mia, ACME Nail Salon: You’re booked for Saturday at 2 PM. See you then! MiaYou sent this · 9:08 PM
 
 *Just a sample. You approve the wording.*
 
@@ -85,9 +85,9 @@ Example
 
 - **Your reply** You reply by text and book them in.
 
-northnailsalon.example
+acmenailsalon.example
 
-North Nail Salon
+ACME Nail Salon
 
 Book a visit
 

@@ -377,7 +377,7 @@ function addDays(iso, n) {
   return d.getFullYear() + '-' + z(d.getMonth() + 1) + '-' + z(d.getDate());
 }
 TL.mount({
-  remember: false, examples: [{ label: 'Small shop', values: { job: 'kitchen faucet replacement', biz: 'Example Plumbing', me: 'Sam' } }, { label: 'Two-person crew', values: { job: 'bathroom update', amount: '4500', biz: 'Example Renovations', me: 'Alex' } }],
+  remember: false, examples: [{ label: 'Small shop', values: { job: 'kitchen faucet replacement', biz: 'ACME Plumbing', me: 'Sam' } }, { label: 'Two-person crew', values: { job: 'bathroom update', amount: '4500', biz: 'ACME Renovations', me: 'Alex' } }],
   form: '#tool-form', out: '#tool-out', filename: 'quote-follow-ups', pageSize: 'letter',
   fields: [
     { id: 'job', type: 'text', label: 'Job type', maxlength: 60, value: 'bathroom update', hint: 'For example: water heater replacement, roof repair, deep clean.' },
@@ -386,7 +386,7 @@ TL.mount({
     { id: 'valid', type: 'text', label: 'Price holds until (optional)', maxlength: 30, placeholder: 'For example: the 20th' },
     { id: 'add', type: 'select', label: 'What can you add in the second message?', value: 'scope', options: Object.keys(ADDS).map(function (k) { return { v: k, l: ADDS[k].label }; }) },
     { id: 'first', type: 'text', label: 'Customer first name (optional)', maxlength: 30, placeholder: 'Leave blank to get [first name]' },
-    { id: 'biz', type: 'text', label: 'Your business name', maxlength: 60, placeholder: 'For example: Cedar Renovations' },
+    { id: 'biz', type: 'text', label: 'Your business name', maxlength: 60, placeholder: 'For example: ACME Renovations' },
     { id: 'me', type: 'text', label: 'Your first name', maxlength: 30, placeholder: 'For example: Sam' },
     { id: 'sent', type: 'date', label: 'Date you sent the quote (for the calendar file)', hint: 'Leave blank to use today.' },
     { id: 'chan', type: 'select', label: 'Channel', value: 'both', options: [{ v: 'both', l: 'Text and email' }, { v: 'text', l: 'Text only' }, { v: 'email', l: 'Email only' }] }

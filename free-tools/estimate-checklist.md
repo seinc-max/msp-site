@@ -19,7 +19,7 @@ Free · Nothing to sign up for · Runs in your browser
 
 Example result from made-up numbers. Change the boxes above to use yours.
 
-**Example Plumbing Co.**222-333-4444
+**ACME Plumbing**222-333-4444
 
 **ESTIMATE**No. INV-001 Estimate date: Dec 1, 2026 Valid until: Dec 31, 2026
 

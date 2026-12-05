@@ -121,7 +121,7 @@ A made-up firm, a made-up client. It shows the kind of exchange the agent handle
 
 Example
 
-Sample Accounting Co. · sample client · sample answers
+ACME Accounting · sample client · sample answers
 
 **Client:** Did my return get filed?
 

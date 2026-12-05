@@ -15,9 +15,9 @@ Fill your openings without stepping away from your client.
 
 Cancel anytime. No contracts, no cancellation fees.
 
-N
+A
 
-North Nail Salon · AI receptionist
+ACME Nail Salon · AI receptionist
 
 555-0100
 
@@ -27,7 +27,7 @@ Text to Jess · 2:16 PM: New booking request: Maya, gel set, Saturday afternoon.
 
 AI assistant
 
-Thanks for calling North Nail Salon. I'm the AI assistant. How can I help?
+Thanks for calling ACME Nail Salon. I'm the AI assistant. How can I help?
 
 Caller
 

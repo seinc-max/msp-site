@@ -92,7 +92,7 @@ Example sites
 
 Three made-up sites, shown on a phone. Each has a call button, a headline for the job, and your services. Not clients.
 
-Sample Roofing Co.
+ACME Roofing
 
 **Roof leaking? We fix it right.**Call 222-333-4444
 
@@ -102,7 +102,7 @@ Same number and hours as the Google listing
 
 Roofing
 
-Sample Plumbing Co.
+ACME Plumbing
 
 **Burst pipe? Call now.**Call 222-333-4444
 
@@ -112,7 +112,7 @@ Same number and hours as the Google listing
 
 Plumbing
 
-Sample HVAC Co.
+ACME Heating Co.
 
 **No heat? Call now.**Call 222-333-4444
 

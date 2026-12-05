@@ -105,11 +105,11 @@ A Google review card is a small printed card, or a sign, with a QR code that ope
 
 ## Worked example
 
-**Made-up numbers and names.** Maple Ridge Plumbing pastes the made-up link *https://g.page/r/EXAMPLE-ONLY*. This is not a real review link, so it would not open a real page.
+**Made-up numbers and names.** ACME Plumbing pastes the made-up link *https://g.page/r/EXAMPLE-ONLY*. This is not a real review link, so it would not open a real page.
 
 - The tool builds a card with the business name, a QR code and the line “Scan to leave a Google review”.
 
-- The invoice line reads: “Happy with the work? An honest Google review helps other customers find Maple Ridge Plumbing: [link]”.
+- The invoice line reads: “Happy with the work? An honest Google review helps other customers find ACME Plumbing: [link]”.
 
 - After a job, the owner sends the text script with the customer’s first name filled in. Once, with no discount offered.
 

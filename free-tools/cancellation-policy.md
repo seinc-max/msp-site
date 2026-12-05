@@ -102,7 +102,7 @@ The notice you need, what happens if a client cancels late or does not show, whe
 
 ## Worked example
 
-**Made-up salon.** “Linden Salon” chooses a $25 deposit, 24 hours’ notice, a late cancellation that keeps the deposit, a no-show that charges 50% of the service price, and a first-time grace.
+**Made-up salon.** “ACME Salon” chooses a $25 deposit, 24 hours’ notice, a late cancellation that keeps the deposit, a no-show that charges 50% of the service price, and a first-time grace.
 
 - The policy says the deposit is returned or moved to a new time if the client gives 24 hours’ notice.
 

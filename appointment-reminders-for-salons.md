@@ -19,19 +19,19 @@ Fill your day with clients who remember.
 
 Cancel anytime. No contracts, no cancellation fees.
 
-N
+A
 
-North Nail Salon
+ACME Nail Salon
 
 555-0100
 
 **Client confirmed** · 10:06 AM
 
-North Nail Salon: Hi Maya, it's North Nail Salon. Reminder: gel set tomorrow at 2 PM. Reply C to confirm or R to pick a new time. Reply STOP to opt out.10:00 AM
+ACME Nail Salon: Hi Maya, it's ACME Nail Salon. Reminder: gel set tomorrow at 2 PM. Reply C to confirm or R to pick a new time. Reply STOP to opt out.10:00 AM
 
 Client: C10:06 AM
 
-North Nail Salon: You're confirmed. See you tomorrow, Maya!10:06 AM
+ACME Nail Salon: You're confirmed. See you tomorrow, Maya!10:06 AM
 
 *Just a sample. You approve the wording.*
 
@@ -97,11 +97,11 @@ Example
 
 ### Two ways a client can reply
 
-North Nail Salon · 222-333-4444 Reminder: gel set tomorrow at 2 PM. Reply C to confirm or R to pick a new time. Reply STOP to opt out.
+ACME Nail Salon · 222-333-4444 Reminder: gel set tomorrow at 2 PM. Reply C to confirm or R to pick a new time. Reply STOP to opt out.
 
 Client replies C C
 
-North Nail Salon You're confirmed. See you tomorrow, Maya!
+ACME Nail Salon You're confirmed. See you tomorrow, Maya!
 
 Or client replies R R
 
