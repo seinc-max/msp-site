@@ -7,7 +7,7 @@ canonical: https://truelineit.com/terms
 
 Every monthly service comes with a **30-day money-back guarantee.**
 
-- If you're not happy, email or call us within 30 days of your **first payment**. **We refund what you've paid us in your first 30 days, in full.** No questions asked.
+- If you're not happy, email or call us within 30 days of your **first payment**. **We refund what you've paid us in your first 30 days, in full.**
 - The 30 days are calendar days, and the clock ends at the **end of day (Eastern Time) on day 30**.
 - **AI Support Agent:** the guarantee covers the $2,000 build fee and your first month.
 - Refunds go back to the way you paid.
