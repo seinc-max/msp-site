@@ -36,7 +36,6 @@ These tools may collect data about site visitors:
 | **HubSpot** | Stores contact information submitted through our inquiry forms. It also uses cookies to record which pages visitors view. |
 | **PostHog** | Collects usage data, such as page views and clicks, on our AI Margin Leakage Calculator page. |
 | **Google Ads** | Serves ads and tracks conversions via cookies. |
-| **ElevenLabs** | Provides the voice for our AI Receptionist calls. |
 | **Twilio** | Sends our texts and connects our calls. |
 | **Stripe** | Processes card payments. |
 
