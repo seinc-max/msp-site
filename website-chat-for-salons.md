@@ -1,11 +1,11 @@
 <!-- Markdown copy of https://truelineit.com/website-chat-for-salons. Built from the page HTML. Do not edit; do not index. -->
-title: Website Chat for Salons and Clinics | Trueline IT
-description: Website chat that catches visitors by text, even after hours, so new clients book instead of leaving. $79/mo + $99 setup. Call (647) 360-5774.
+title: Website Chat-to-Text for Salons and Clinics | Trueline IT
+description: Website Chat-to-Text that catches visitors by text, even after hours, so new clients book instead of leaving. $79/mo + $99 setup. Call (647) 360-5774.
 canonical: https://truelineit.com/website-chat-for-salons
 
 # A visitor’s question arrives as a text.
 
-Website chat: they leave a number and a question, even after hours. You reply by text and book them in.
+Website Chat-to-Text: they leave a number and a question, even after hours. You reply by text and book them in.
 
 Texts come from a dedicated number for your business, with your name at the start, so they know it's you.
 
@@ -107,13 +107,13 @@ Evening visitors have nobody to ask, so they try the next salon or clinic.
 
 ### Forms go cold
 
-A contact form waits in your inbox until you check it. Website chat sends the question to your phone as a text, and you answer it like any other text.
+A contact form waits in your inbox until you check it. Website Chat-to-Text sends the question to your phone as a text, and you answer it like any other text.
 
 [Call (647) 360-5774](tel:+16473605774)
 
 How it works
 
-## We set up the website chat and run it in three steps
+## We set up Website Chat-to-Text and run it in three steps
 
 1
 
@@ -179,7 +179,7 @@ Price
 
 ## Answer visitors after hours, from your phone.
 
-Website Chat
+Website Chat-to-Text
 
 $79/mo
 
@@ -219,7 +219,7 @@ Questions
 
 ### Do I have to set this up myself?
 
-No. We set up the website chat and run it for you. You do not have to configure anything yourself. We handle the setup and the running, so you can carry on with your clients.
+No. We set up Website Chat-to-Text and run it for you. You do not have to configure anything yourself. We handle the setup and the running, so you can carry on with your clients.
 
 ### Does it work on any website?
 
@@ -249,4 +249,4 @@ You look after your clients. We turn every chat into a text. Call and we’ll lo
 
 [Call (647) 360-5774](tel:+16473605774)
 
-Also useful: [For Salons & Clinics](/for-appointment-businesses), [AI Receptionist](/ai-receptionist-for-salons), and [Appointment Reminders](/appointment-reminders-for-salons). The standard version is [Website Chat](/website-chat-to-text).
+Also useful: [For Salons & Clinics](/for-appointment-businesses), [AI Receptionist](/ai-receptionist-for-salons), and [Appointment Reminders](/appointment-reminders-for-salons). The standard version is [Website Chat-to-Text](/website-chat-to-text).

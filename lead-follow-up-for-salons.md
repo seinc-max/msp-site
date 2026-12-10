@@ -264,4 +264,4 @@ You look after your clients. Every new request hears from you in minutes. Call a
 
 [Call (647) 360-5774](tel:+16473605774)
 
-Also useful: [For Salons & Clinics](/for-appointment-businesses), [AI Receptionist](/ai-receptionist-for-salons), and [Website Chat](/website-chat-for-salons). The standard version is [Lead Follow-Up](/lead-follow-up).
+Also useful: [For Salons & Clinics](/for-appointment-businesses), [AI Receptionist](/ai-receptionist-for-salons), and [Website Chat-to-Text](/website-chat-for-salons). The standard version is [Lead Follow-Up](/lead-follow-up).

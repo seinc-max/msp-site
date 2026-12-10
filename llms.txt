@@ -32,7 +32,7 @@ Call (647) 360-5774. No forms on these services.
 - Google Review Requests: $99/mo plus $99 setup. Covers requests and replies. https://truelineit.com/google-review-requests-for-salons
 - Appointment Reminders: $99/mo plus $149 setup. Online booking and text reminders; clients confirm or reschedule with one tap. https://truelineit.com/appointment-reminders-for-salons
 - Speed-to-Lead: $299/mo plus a one-time $299 setup. Every web, CRM and email new-client request gets a first reply in minutes, so hot requests stop going cold. https://truelineit.com/speed-to-lead-for-salons
-- Website Chat: $79/mo plus a one-time $99 setup. Website visitors are caught by text, even after hours, so they book instead of leaving. https://truelineit.com/website-chat-for-salons
+- Website Chat-to-Text: $79/mo plus a one-time $99 setup. Website visitors are caught by text, even after hours, so they book instead of leaving. https://truelineit.com/website-chat-for-salons
 - Google Business Profile Optimization: $499/mo plus a one-time $299 setup. Your Google Business Profile fixed and kept fresh, so people who find you on Google Maps see current hours and services. https://truelineit.com/google-business-profile-for-salons
 - Lead Follow-Up: $199/mo plus a one-time $299 setup. New-client requests from your website, Google or Facebook get a first text and email automatically, then follow-ups for 7 days if they don't reply. https://truelineit.com/lead-follow-up-for-salons
 
@@ -223,5 +223,5 @@ Same content as the pages. Not for search results: these files are marked noinde
 - Speed-to-Lead for Trades: https://truelineit.com/speed-to-lead.md
 - Terms of Service: https://truelineit.com/terms.md
 - Get paid by text — the customer pays from the message: https://truelineit.com/text-to-pay.md
-- Website Chat for Salons and Clinics: https://truelineit.com/website-chat-for-salons.md
+- Website Chat-to-Text for Salons and Clinics: https://truelineit.com/website-chat-for-salons.md
 - Website Chat-to-Text for Trades & Contractors: https://truelineit.com/website-chat-to-text.md

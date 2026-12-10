@@ -178,7 +178,7 @@ Same sample call as on the [AI Receptionist](/ai-receptionist) page.
 
 [Google Review Requests](/google-review-requests) — $99/mo plus a one-time $99 setup. Covers requests and replies.
 
-[Website Chat](/website-chat-to-text) — $79/mo plus a one-time $99 setup.
+[Website Chat-to-Text](/website-chat-to-text) — $79/mo plus a one-time $99 setup.
 
 [Text-to-Pay](/text-to-pay) — $49/mo plus a one-time $49 setup.
 

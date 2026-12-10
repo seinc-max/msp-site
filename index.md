@@ -40,7 +40,7 @@ Every open quote gets a text on a schedule you approve.
 
 $199/mo plus a one-time $199 setup
 
-### [Website Chat](/website-chat-to-text)
+### [Website Chat-to-Text](/website-chat-to-text)
 
 A small chat button collects their number and question.
 
@@ -141,7 +141,7 @@ Requests from your website, your CRM and your email get a first reply. We do it 
 
 $299/mo + $299 setup.
 
-### [Website Chat](/website-chat-for-salons)
+### [Website Chat-to-Text](/website-chat-for-salons)
 
 They leave a number and a question, even after hours. You reply by text and book them in.
 
@@ -258,7 +258,7 @@ Questions
 
 We set up and run missed-call text-back, AI receptionists, Google Review Requests, quote follow-up, text-to-pay and contractor websites for your trade or contracting business.
 
-Run a salon or clinic? You get an AI receptionist, Google Review Requests, appointment reminders, Speed-to-Lead, Website Chat, Google Business Profile and Lead Follow-Up, and callers still dial the number you already use.
+Run a salon or clinic? You get an AI receptionist, Google Review Requests, appointment reminders, Speed-to-Lead, Website Chat-to-Text, Google Business Profile and Lead Follow-Up, and callers still dial the number you already use.
 
 Run a law firm, accounting practice, bookkeeping, tax or advisory business, an insurance agency, a consulting firm, or an architecture or engineering firm? You get a written AI policy, staff training and monitoring.
 
