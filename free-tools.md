@@ -114,9 +114,9 @@ These 33 calculators sit on the page for the service they relate to. Each page e
 
 - [Website-calls calculator](/contractor-websites) Shows what the calls your website misses could be worth. (Trades; on the Contractor Websites page)
 
-- [Leaving-visitors calculator](/website-chat-to-text) Shows what visitors who leave with a question could be worth. (Trades; on the Website Chat page)
+- [Leaving-visitors calculator](/website-chat-to-text) Shows what visitors who leave with a question could be worth. (Trades; on the Website Chat-to-Text page)
 
-- [Leaving-visitors calculator](/website-chat-for-salons) Shows what visitors who leave with a question could be worth. (Salons and clinics; on the Website Chat for salons and clinics page)
+- [Leaving-visitors calculator](/website-chat-for-salons) Shows what visitors who leave with a question could be worth. (Salons and clinics; on the Website Chat-to-Text for salons and clinics page)
 
 ### Google reviews and Maps
 

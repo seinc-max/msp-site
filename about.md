@@ -93,7 +93,7 @@ Jump to: Trades and contractors · Salons and clinics · Professional Services �
 
 - [Google Review Requests](/google-review-requests) — $99/mo plus a one-time $99 setup. Covers requests and replies.
 
-- [Website Chat](/website-chat-to-text) — $79/mo plus a one-time $99 setup.
+- [Website Chat-to-Text](/website-chat-to-text) — $79/mo plus a one-time $99 setup.
 
 - [Text-to-Pay](/text-to-pay) — $49/mo plus a one-time $49 setup. Card processing fees are separate.
 
@@ -125,7 +125,7 @@ Jump to: Trades and contractors · Salons and clinics · Professional Services �
 
 - [Speed-to-Lead](/speed-to-lead-for-salons) — $299/mo plus a one-time $299 setup.
 
-- [Website Chat](/website-chat-for-salons) — $79/mo plus a one-time $99 setup.
+- [Website Chat-to-Text](/website-chat-for-salons) — $79/mo plus a one-time $99 setup.
 
 - [Google Business Profile](/google-business-profile-for-salons) — $499/mo plus a one-time $299 setup.
 

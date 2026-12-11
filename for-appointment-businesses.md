@@ -176,7 +176,7 @@ Texts go out the day before. Clients reply C to confirm or R to reschedule. $99/
 
 [Speed-to-Lead](/speed-to-lead-for-salons) — $299/mo plus a one-time $299 setup.
 
-[Website Chat](/website-chat-for-salons) — $79/mo plus a one-time $99 setup.
+[Website Chat-to-Text](/website-chat-for-salons) — $79/mo plus a one-time $99 setup.
 
 [Google Business Profile](/google-business-profile-for-salons) — $499/mo plus a one-time $299 setup.
 
