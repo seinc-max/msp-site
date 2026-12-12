@@ -194,7 +194,7 @@ Plus a one-time $199 setup.
 
 **$199/mo, flat. No per-contact or per-minute charges.**
 
-30-day money-back guarantee. If it's not right, tell us within 30 days of your first payment. We refund what you've paid us in your first 30 days, in full. No questions asked.
+30-day money-back guarantee. If it's not right, tell us within 30 days of your first payment. We refund what you've paid us in your first 30 days, in full.
 
 Cancel anytime. No contracts, no cancellation fees.
 
@@ -246,7 +246,7 @@ Cancel anytime. No contracts, no cancellation fees.
 
 ### Is there a money-back guarantee?
 
-30-day money-back guarantee. If it's not right, tell us within 30 days of your first payment. We refund what you've paid us in your first 30 days, in full. No questions asked. Cancel anytime. No contracts, no cancellation fees.
+30-day money-back guarantee. If it's not right, tell us within 30 days of your first payment. We refund what you've paid us in your first 30 days, in full. Cancel anytime. No contracts, no cancellation fees.
 
 ### What if they already hired someone?
 

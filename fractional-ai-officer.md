@@ -163,7 +163,7 @@ Book My AI Consultation
 
 ## You see the work before the next invoice lands.
 
-- 30-day money-back guarantee. If you are not happy, tell us within 30 days of your first payment. We refund what you've paid us in your first 30 days, in full. No questions asked. The 30 days are calendar days; the clock ends at the end of day (Eastern Time) on day 30.
+- 30-day money-back guarantee. If you are not happy, tell us within 30 days of your first payment. We refund what you've paid us in your first 30 days, in full. The 30 days are calendar days; the clock ends at the end of day (Eastern Time) on day 30.
 
 - For architecture, engineering and HR firms, we scope the work inside the retainer.
 

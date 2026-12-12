@@ -196,7 +196,7 @@ Plus a one-time $299 setup.
 
 **Cancel anytime.** No contracts, no cancellation fees.
 
-30-day money-back guarantee. If it's not right, tell us within 30 days of your first payment. We refund what you've paid us in your first 30 days, in full. No questions asked.
+30-day money-back guarantee. If it's not right, tell us within 30 days of your first payment. We refund what you've paid us in your first 30 days, in full.
 
 - A text and an email to every new request, in minutes
 
@@ -250,7 +250,7 @@ Cancel anytime. No contracts, no cancellation fees.
 
 ### Is there a money-back guarantee?
 
-30-day money-back guarantee. If it's not right, tell us within 30 days of your first payment. We refund what you've paid us in your first 30 days, in full. No questions asked.
+30-day money-back guarantee. If it's not right, tell us within 30 days of your first payment. We refund what you've paid us in your first 30 days, in full.
 
 ### Do I have to set this up myself?
 

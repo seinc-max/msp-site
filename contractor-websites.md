@@ -276,7 +276,7 @@ $249/mo
 
 Design, copy, hosting, click-to-call, Google tie-in, and edits — done for you. No setup fee. One good job can cover the month.
 
-30-day money-back guarantee. Not right within 30 days of your first payment? We refund what you've paid us in your first 30 days, in full. No questions asked. Cancel anytime. No contracts, no cancellation fees.
+30-day money-back guarantee. Not right within 30 days of your first payment? We refund what you've paid us in your first 30 days, in full. Cancel anytime. No contracts, no cancellation fees.
 
 [Call (647) 360-5774](tel:+16473605774)
 
@@ -292,7 +292,7 @@ If you're a plumber, you could get the water-heater replacement when the old one
 
 Those could be the calls going to the phone number on someone else's page. Just one of them could pay for the month. Now they call yours.
 
-30-day money-back guarantee. Not right within 30 days of your first payment? We refund what you've paid us in your first 30 days, in full. No questions asked. Cancel anytime. No contracts, no cancellation fees.
+30-day money-back guarantee. Not right within 30 days of your first payment? We refund what you've paid us in your first 30 days, in full. Cancel anytime. No contracts, no cancellation fees.
 
 Call [(647) 360-5774](tel:+16473605774). Tell us your trade. Your site is live within a week.
 

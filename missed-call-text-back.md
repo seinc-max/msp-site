@@ -239,7 +239,7 @@ $149/mo
 
 Cancel anytime. No contracts, no cancellation fees.
 
-30-day money-back guarantee. Not right for you within 30 days of your first payment? We refund what you've paid us in your first 30 days, in full. No questions asked.
+30-day money-back guarantee. Not right for you within 30 days of your first payment? We refund what you've paid us in your first 30 days, in full.
 
 - Missed-call text-back, sent from a separate text-back number, not yours.
 

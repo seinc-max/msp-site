@@ -169,7 +169,7 @@ We refund what you've paid us in your first 30 days, in full. That includes the 
 
 The written policy still lives on [AI governance](/ai-governance).
 
-Every monthly service has a 30-day money-back guarantee. If you are not happy, tell us within 30 days of your first payment. We refund what you've paid us in your first 30 days, in full. No questions asked. Cancel anytime. No contracts, no cancellation fees. Full terms on [/terms](/terms).
+Every monthly service has a 30-day money-back guarantee. If you are not happy, tell us within 30 days of your first payment. We refund what you've paid us in your first 30 days, in full. Cancel anytime. No contracts, no cancellation fees. Full terms on [/terms](/terms).
 
 The agent does not give legal advice, does not move money, and does not post to a client file outside the rule you set.
 
@@ -197,7 +197,7 @@ $2,000 build fee + $500/mo. We refund what you've paid us in your first 30 days,
 
 ### Is there a money-back guarantee?
 
-Every monthly service has a 30-day money-back guarantee. If you are not happy, tell us within 30 days of your first payment. We refund what you've paid us in your first 30 days, in full. No questions asked. Full terms are on [/terms](/terms).
+Every monthly service has a 30-day money-back guarantee. If you are not happy, tell us within 30 days of your first payment. We refund what you've paid us in your first 30 days, in full. Full terms are on [/terms](/terms).
 
 ### Which questions does it answer?
 
