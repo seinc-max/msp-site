@@ -111,7 +111,7 @@ function main() {
   }
   console.log('No built page contains "[[".');
 
-  // Free Tools hub counts must match the lists on the page (Atlas PR 613 review, 2 Dec 2026).
+  // Free Tools hub counts must match the lists on the page (PR 613 review, 2 Dec 2026).
   {
     const hub = pages.find((page) => page.rel === 'free-tools.html');
     const { hubCounts } = require('./build-pages');

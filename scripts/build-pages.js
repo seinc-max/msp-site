@@ -133,7 +133,7 @@ const INFO = new Set(['about.html', 'terms.html', 'privacy.html']);
 const PAGE = new Set([
   '404.html',
   'thank-you.html',
-  // 2026-11-30: Cold Email Outreach is on hold; short notice page, no sticky call bar (Atlas 6:26 PM ET brief)
+  // 2026-11-30: Cold Email Outreach is on hold; short notice page, no sticky call bar
   'cold-outreach.html',
 ]);
 
@@ -170,7 +170,7 @@ function headerPartial(variant) {
 const GATED_NAV = new Set([]);
 
 // Salon pages (rel ends in -for-salons.html) do not list Missed-Call Text-Back under Trades & Contractors.
-// Every other page keeps it. (Ben/Atlas audit L12, 2026-11-30)
+// Every other page keeps it. (Ben's audit L12, 2026-11-30)
 const SALON_PAGE = /-for-salons\.html$/;
 const SALON_NAV_DROP = '\n          <a class="nav-services-sub" href="/missed-call-text-back">Missed-Call Text-Back</a>';
 
@@ -712,7 +712,7 @@ function buildOne(rel) {
     if (hrefMatch && hrefMatch[1] === '#discovery-form') {
       sticky = sticky.replace('href="/fractional-ai-officer#discovery-form"', 'href="#discovery-form"');
     }
-    // Blog posts only (Atlas brief 2026-11-30): follow the post's own sticky target when it is /ai-governance.
+    // Blog posts only (2026-11-30): follow the post's own sticky target when it is /ai-governance.
     // The shared partial and every non-blog page keep /fractional-ai-officer.
     if (rel.startsWith('blog/') && hrefMatch && hrefMatch[1] === '/ai-governance#discovery-form') {
       sticky = sticky.replace('href="/fractional-ai-officer#discovery-form"', 'href="/ai-governance#discovery-form"');

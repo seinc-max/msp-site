@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // No packs or bundles anywhere on the site.
 // Ben 2026-11-25 6:41 PM ET: no packs or bundles anywhere on the site.
-// RCA: /workspace/trueline-atlas/rca/no-packs-bundles-20261126/RCA.md.
+// RCA written 26 Nov 2026 (no packs or bundles).
 //
 // Fails (exit 1) if any scanned file contains:
 // - $179
