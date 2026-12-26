@@ -90,7 +90,7 @@ for (const file of files) {
     if (n.includes('nav-services') || n.includes('class="nav-links"')) fail(file + ' landing nav still shows the Services menu');
     if (!n.includes('class="nav-cta"') && !n.includes('class="nav-logo"')) fail(file + ' gated nav missing logo or CTA');
   }
-  // 2026-12-03 (Atlas): the per-audience "nav missing <offer>" rules are retired. Nav gating ended 2026-11-19, salon pages
+  // 2026-12-03: the per-audience "nav missing <offer>" rules are retired. Nav gating ended 2026-11-19, salon pages
   // must not link Missed-Call Text-Back, and law/accounting is a small background link. Only the professional offers are checked.
 }
 pass('every page nav lists the professional offers (nav gating retired 2026-11-19)');
@@ -120,7 +120,7 @@ for (const f of [
 pass('table scroll regions are focusable and labelled');
 
 const calc = read('margin-leakage-calculator.html');
-// 2026-12-03 (Atlas): the page ships a static worked example (#614) and its script calls calc() on load, as the last line of the IIFE.
+// 2026-12-03: the page ships a static worked example (#614) and its script calls calc() on load, as the last line of the IIFE.
 if (!/\bcalc\(\);\s*\}\)\(\);\s*<\/script>/.test(calc)) fail('calculator does not run on load');
 else pass('calculator calls calc() on load');
 if (calc.includes('id="out-leakage">—')) pass('calculator placeholder remains until the script runs');
