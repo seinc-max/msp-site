@@ -1,6 +1,5 @@
 /* Free tool pages: one shared look.
-   v1 Ben t2195u (29 Nov 2026). Visual redesign: Ben t2236u (30 Nov 2026), spec in
-   /workspace/trueline-atlas/free-tools-visual-redesign-20261130/CLAUDE-REVIEW.md.
+   v1 Ben t2195u (29 Nov 2026). Visual redesign: Ben t2236u (30 Nov 2026).
    Used only by /free-tools, /ai-exposure-score, /margin-leakage-calculator and /free-tools/*.
    Linked after site.css. Nothing here applies to any other page.
    Colours come from the live --tl-* tokens in site.css. The --tool-* names below are aliases (mixes), not new brand colours.
