@@ -13,6 +13,8 @@ Some of our pages, guides and calculators have a short inquiry form that asks fo
 
 When you submit the form, your name and email are sent to HubSpot, the customer relationship management (CRM) tool we use to manage inquiries. We use them to reply to your inquiry and to follow up about our services. By submitting the form, you consent to this collection and use.
 
+If HubSpot can't receive the form when you send it, a backup copy of your name and email is kept with Cloudflare, our website host, for up to 30 days so we can still reply. We move it into HubSpot and then delete the backup.
+
 ### Calls, texts and emails with us
 
 If you call, text or email us, we keep the details you share, such as your name, phone number, email and messages. We use them to reply and to follow up about our services. Reply STOP to any text and we stop texting you.
