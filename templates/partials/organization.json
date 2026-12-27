@@ -8,6 +8,9 @@
   "image": "https://truelineit.com/og-image-trades.jpg",
   "telephone": "+16473605774",
   "email": "hello@truelineit.com",
+  "sameAs": [
+    "https://www.instagram.com/truelineit/"
+  ],
   "founder": {
     "@type": "Person",
     "name": "Ben Sathi"
