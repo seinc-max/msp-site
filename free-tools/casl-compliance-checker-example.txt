@@ -3,7 +3,7 @@ WHAT IS AT RISK
 
 [Fix first] You do not keep the date of each contact's last purchase or question, so you cannot tell when their implied consent ends.
 
-[Fix first] Your emails do not show your mailing address. Every commercial email must show these clearly and prominently (Act section 6(2), Regulations sections 2 and 3).
+[Fix first] Your emails do not show your mailing address. Every commercial email must show this information clearly and prominently (Act section 6(2), Regulations sections 2 and 3).
 
 [Fix soon] You do not keep the wording they saw. You must be able to prove consent, and the CRTC gives a stored record of the date, time, purpose and manner of consent as an example of proof (Act section 13, CRTC bulletin 2012-548).
 
