@@ -121,6 +121,8 @@ const TOOLS = new Set([
   'free-tools/ai-use-policy.html',
   'free-tools/quote-follow-up-messages.html',
   'free-tools/texting-rules.html',
+  // Ben 2026-12-28: free CASL compliance checker for email senders.
+  'free-tools/casl-compliance-checker.html',
   // Ben t2319u/t2321u 1 Dec 2026: document builders that make a finished PDF (assets/doc-builder.js).
   'free-tools/invoice-template.html',
   'free-tools/work-order-template.html',

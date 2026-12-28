@@ -44,6 +44,7 @@ const KEYWORDS = {
   'free-tools/ai-use-policy.html': 'ai use policy',
   'free-tools/quote-follow-up-messages.html': 'quote follow up',
   'free-tools/texting-rules.html': 'texting rules',
+  'free-tools/casl-compliance-checker.html': 'casl compliance',
   'free-tools/invoice-template.html': 'invoice template',
   'free-tools/work-order-template.html': 'work order template',
   'free-tools/receipt-generator.html': 'receipt generator',
