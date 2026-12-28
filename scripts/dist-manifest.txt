@@ -112,6 +112,7 @@ free-tools/intake-consent-forms.html
 free-tools/ai-use-policy.html
 free-tools/quote-follow-up-messages.html
 free-tools/texting-rules.html
+free-tools/casl-compliance-checker.html
 google-review-requests-for-salons.html
 google-review-requests.html
 index.html
@@ -234,7 +235,10 @@ free-tools/quote-follow-up-messages.md
 free-tools/receipt-generator-example.txt
 free-tools/receipt-generator.md
 free-tools/texting-rules-example.txt
+free-tools/casl-compliance-checker-example.txt
+free-tools/casl-compliance-checker-example.csv
 free-tools/texting-rules.md
+free-tools/casl-compliance-checker.md
 free-tools/voicemail-greeting-example.txt
 free-tools/voicemail-greeting.md
 free-tools/work-order-template-example.txt
@@ -332,6 +336,7 @@ assets/og/free-tools-proposal-template.jpg
 assets/og/free-tools-quote-follow-up-messages.jpg
 assets/og/free-tools-receipt-generator.jpg
 assets/og/free-tools-texting-rules.jpg
+assets/og/free-tools-casl-compliance-checker.jpg
 assets/og/free-tools-voicemail-greeting.jpg
 assets/og/free-tools-work-order-template.jpg
 assets/og/free-tools.jpg

@@ -1,6 +1,6 @@
 <!-- Markdown copy of https://truelineit.com/free-tools. Built from the page HTML. Do not edit; do not index. -->
 title: Free Tools | Trueline IT
-description: Seventeen free tools for trades, salons, clinics and professional firms. Each gives you something to copy, print or keep, plus calculators on service pages.
+description: Eighteen free tools for trades, salons, clinics and professional firms. Each gives you something to copy, print or keep, plus calculators on service pages.
 canonical: https://truelineit.com/free-tools
 
 - [Home](/)
@@ -8,7 +8,7 @@ canonical: https://truelineit.com/free-tools
 
 # Free Tools
 
-Seventeen free tools you can use right here. There is nothing to sign up for. Each one gives you something to copy, print or keep.
+Eighteen free tools you can use right here. There is nothing to sign up for. Each one gives you something to copy, print or keep.
 
 ## Not sure which tool fits?
 
@@ -33,6 +33,8 @@ Pick what you need to get done. Each link opens the tool.
 - [Get intake and consent forms](/free-tools/intake-consent-forms)
 
 - [Text customers legally](/free-tools/texting-rules)
+
+- [Check my email for CASL](/free-tools/casl-compliance-checker)
 
 - [Write an AI use policy](/free-tools/ai-use-policy)
 
@@ -71,6 +73,8 @@ Pick what you need to get done. Each link opens the tool.
 - [Trades and service businesses ### Quote follow-up messages Get three follow-ups for text and email that each add something new, plus calendar reminders.Use this tool](/free-tools/quote-follow-up-messages)
 
 - [Everyone who texts customers ### Texting rules kit: 10DLC, CASL and TCPA Get opt-in wording, STOP and HELP replies, a 10DLC checklist and an SMS segment counter.Use this tool](/free-tools/texting-rules)
+
+- [Everyone who emails customers ### CASL compliance checker for email Answer a few questions. See what looks fine, what is at risk and your next steps, with implied consent end dates and a consent record.Use this tool](/free-tools/casl-compliance-checker)
 
 ## More calculators, on service pages
 

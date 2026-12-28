@@ -112,6 +112,7 @@ Plain-English guides. Each links to the matching service page.
 - AI Use Policy Generator: https://truelineit.com/free-tools/ai-use-policy
 - Quote Follow-Up Message Builder: https://truelineit.com/free-tools/quote-follow-up-messages
 - Texting Rules Kit (10DLC, CASL, TCPA): https://truelineit.com/free-tools/texting-rules
+- CASL Compliance Checker for Email: https://truelineit.com/free-tools/casl-compliance-checker
 - Blog index: https://truelineit.com/blog
 - AI Automation ROI: Shadow AI and Admin Costs: https://truelineit.com/blog/ai-automation-roi-guide
 - Staff Using ChatGPT With Client Files: A Policy Checklist: https://truelineit.com/blog/staff-use-chatgpt-with-client-files
@@ -189,6 +190,7 @@ Same content as the pages. Not for search results: these files are marked noinde
 - AI Use Policy Generator: https://truelineit.com/free-tools/ai-use-policy.md
 - Check your appointment reminder before sending: https://truelineit.com/free-tools/appointment-reminder-checker.md
 - Salon Cancellation Policy Maker: https://truelineit.com/free-tools/cancellation-policy.md
+- CASL Compliance Checker for Email: https://truelineit.com/free-tools/casl-compliance-checker.md
 - Job Estimate Template: Free PDF Estimate Maker: https://truelineit.com/free-tools/estimate-checklist.md
 - Google Review Card Maker: https://truelineit.com/free-tools/google-review-card.md
 - Photo Release Form Builder: https://truelineit.com/free-tools/intake-consent-forms.md

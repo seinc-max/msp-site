@@ -1,0 +1,3 @@
+Email,Consent type (express or implied),How they agreed,Date and time agreed,Wording they saw,Last purchase date,Last question date,Implied consent ends,Unsubscribed on
+jo@example.com,Express,Website sign-up box,2026-11-03 14:22,"Yes, send me emails from ACME Renovations about news and offers",,,,
+sam@example.com,Implied,Purchase,,,2025-03-15,,2027-03-15,
