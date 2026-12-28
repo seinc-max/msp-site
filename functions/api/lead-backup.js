@@ -1,6 +1,8 @@
 /* Same-site backup for the lead form (board card #191).
-   The page calls this only when the HubSpot send fails. It keeps the lead in a
-   private KV store (binding LEAD_BACKUP) for 30 days so nobody's message is lost.
+   The page calls this only when the HubSpot send fails. It keeps the lead in the
+   existing private R2 bucket trueline-relay (binding LEAD_BACKUP), under the
+   lead-backup/ folder, so nobody's message is lost. A bucket rule deletes
+   anything in lead-backup/ after 30 days.
    No binding means no backup: it answers 503 and the page shows its usual
    "call or email us" message. */
 const MAX = { firstname: 100, email: 254, page: 500, gclid: 200 };
@@ -30,8 +32,10 @@ export async function onRequestPost({ request, env }) {
   if (!clean.firstname || !EMAIL.test(clean.email)) return json(400, { ok: false, error: "name and email needed" });
 
   const rec = { ...clean, received: new Date().toISOString() };
-  const key = "lead:" + rec.received + ":" + crypto.randomUUID();
-  await env.LEAD_BACKUP.put(key, JSON.stringify(rec), { expirationTtl: 60 * 60 * 24 * 30 });
+  const key = "lead-backup/" + rec.received + "-" + crypto.randomUUID() + ".json";
+  await env.LEAD_BACKUP.put(key, JSON.stringify(rec), {
+    httpMetadata: { contentType: "application/json" },
+  });
   return json(200, { ok: true });
 }
 
