@@ -155,7 +155,7 @@ No. It is a plain-English checker based on the Act, its regulations and CRTC gui
 
 ### Is anything I type saved or sent?
 
-No. Everything is made in your browser and is gone when you close the page.
+Nothing is sent to us. Your answers stay in your browser and are gone when you close the page, unless you tick Remember my answers on this device.
 
 ## Sources
 
