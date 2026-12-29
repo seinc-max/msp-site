@@ -145,6 +145,12 @@ Jump to: Trades and contractors · Salons and clinics · Professional Services �
 
 - [Google Business Profile](/google-business-profile-for-professionals) — $499/mo plus a one-time $299 setup.
 
+- AI Contract Review, for law firms — $499/mo plus a one-time $499 setup.
+
+- Divorce Bank Statement Analysis, for family law firms — $349 per case. No setup fee. Your firm checks every number before it is used.
+
+- Lead Follow-Up, for financial advisors — $199/mo plus a one-time $299 setup.
+
 ### Property managers
 
 - [AI Contract Review](/ai-contract-review-for-property-managers) — $499/mo plus a one-time $499 setup.

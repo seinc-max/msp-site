@@ -99,6 +99,12 @@ Book My AI Consultation
 
 [Google Business Profile](/google-business-profile-for-professionals) is $499/mo plus a $299 setup.
 
+For law firms, AI Contract Review is $499/mo plus a $499 setup.
+
+For family law firms, Divorce Bank Statement Analysis is $349 per case, with no setup fee. Your firm checks every number before it is used.
+
+For financial advisors, Lead Follow-Up is $199/mo plus a $299 setup.
+
 The step up is Fractional AI Officer at $7,500/mo flat, for an HR consultancy or a larger firm that wants a named Fractional AI Officer on the team. See the [Fractional AI Officer](/fractional-ai-officer) page.
 
 ## Is this just for law firms?
