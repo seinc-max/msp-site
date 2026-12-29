@@ -144,6 +144,7 @@ google-business-profile-optimization.html
 google-business-profile-for-professionals.html
 document-automation.html
 inbox-management.html
+casl-consent-cleanup.html
 for-property-managers.html
 website-chat-for-salons.html
 lead-follow-up-for-salons.html
@@ -251,6 +252,7 @@ google-business-profile-optimization.md
 google-review-requests-for-salons.md
 google-review-requests.md
 inbox-management.md
+casl-consent-cleanup.md
 index.md
 job-scheduling-dispatch-for-property-managers.md
 job-scheduling-dispatch.md
@@ -347,6 +349,7 @@ assets/og/google-business-profile-optimization.jpg
 assets/og/google-review-requests-for-salons.jpg
 assets/og/google-review-requests.jpg
 assets/og/inbox-management.jpg
+assets/og/casl-consent-cleanup.jpg
 assets/og/index.jpg
 assets/og/job-scheduling-dispatch-for-property-managers.jpg
 assets/og/job-scheduling-dispatch.jpg
