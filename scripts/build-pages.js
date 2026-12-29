@@ -84,6 +84,8 @@ const LANDING = new Set([
   'google-business-profile-for-professionals.html',
   'document-automation.html',
   'inbox-management.html',
+  // Ben 2026-12-29 ("3. Build it"): CASL consent clean-up test page, staging first.
+  'casl-consent-cleanup.html',
   // 2026-11-26 salon versions (Ben t1834u)
   'website-chat-for-salons.html',
   'lead-follow-up-for-salons.html',
